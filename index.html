@@ -232,7 +232,7 @@ input[type=range]:focus-visible::-moz-range-thumb{outline:3px solid var(--color-
 </div></section>
 
 <style>
-.tl{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 18px;margin-top:20px;background:linear-gradient(var(--color-ampas),var(--color-ampas)) 0 calc(50% - 4px)/100% 1.5px no-repeat local}
+.tl{scrollbar-width:thin;scrollbar-color:var(--color-garis) transparent;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 18px;margin-top:20px;background:linear-gradient(var(--color-ampas),var(--color-ampas)) 0 calc(50% - 4px)/100% 1.5px no-repeat local}
 .tl button{flex:none;scroll-snap-align:start;font:500 15px/1 var(--font-angka);font-variant-numeric:tabular-nums;padding:8px 14px;min-height:40px;box-shadow:none}
 .tl button:hover{transform:none;background:var(--color-busa)}
 .tl button.cur,.tl button.cur:hover{background:var(--babak);color:var(--color-kertas)}
@@ -328,7 +328,7 @@ input[type=range]:focus-visible::-moz-range-thumb{outline:3px solid var(--color-
 
 <style>
 .fam{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:22px}
-.vcard{display:block;background:var(--color-krema);color:var(--color-ampas);border-radius:var(--radius-card);padding:20px;border:var(--border-ink);text-align:left;font:inherit;font-weight:400;min-height:0}
+.vcard{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;background:var(--color-krema);color:var(--color-ampas);border-radius:var(--radius-card);padding:20px;border:var(--border-ink);text-align:left;font:inherit;font-weight:400;min-height:0}
 .vcard h4{font:600 24px/1.15 var(--font-display);font-variation-settings:"SOFT" 100,"WONK" 1;margin:10px 0 4px}
 .tag{display:inline-block;font:500 11px/1.3 var(--font-angka);letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:var(--radius-pill);color:var(--color-kertas);border:1.5px solid var(--color-ampas)}
 .vmodal{position:fixed;inset:0;background:rgb(35 25 18 / .55);display:none;align-items:center;justify-content:center;z-index:90;padding:16px}
@@ -386,10 +386,10 @@ input[type=range]:focus-visible::-moz-range-thumb{outline:3px solid var(--color-
 </div></section>
 
 <style>
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px;margin-top:24px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px;margin-top:24px}
 .tile{background:var(--color-krema);border:var(--border-ink);border-radius:var(--radius-card);padding:20px 20px 18px}
-.tile b{display:block;font:500 var(--text-stat)/1 var(--font-angka);letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--color-tubruk);margin-bottom:10px}
-.tile span{font-size:14px;color:var(--color-seduh)}
+.tile b{display:block;font:500 clamp(2rem,1.5rem + 1.2vw,2.5rem)/1 var(--font-angka);white-space:nowrap;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--color-tubruk);margin-bottom:10px}
+.tile span{display:block;font-size:14px;line-height:1.45;color:var(--color-seduh)}
 .tile::after{content:"";display:block;height:4px;width:40px;margin-top:14px;border-radius:2px;background:var(--babak)}
 .hbars .row{display:grid;grid-template-columns:minmax(0,160px) 1fr 100px;gap:12px;align-items:center;margin:10px 0;font-size:14px}
 .hbars .bar{height:22px;border-radius:6px}
@@ -785,7 +785,10 @@ input[type=range]:focus-visible::-moz-range-thumb{outline:3px solid var(--color-
 .rcard .small{font:500 11px/1.4 var(--font-angka);letter-spacing:.08em;text-transform:uppercase}
 .rcard ul{padding-left:18px;margin:8px 0;font-size:14px}
 .rcard details{font-size:14px;border-top:1px dashed var(--color-garis);margin-top:10px}
-.rcard summary{cursor:pointer;font-weight:600;color:var(--color-ceri);min-height:44px;display:flex;align-items:center}
+.rcard summary{cursor:pointer;font-weight:600;color:var(--color-ceri);min-height:44px;display:flex;align-items:center;gap:8px;list-style:none}
+.rcard summary::-webkit-details-marker{display:none}
+.rcard summary::before{content:"+";font:500 18px/1 var(--font-angka)}
+.rcard details[open] summary::before{content:"−"}
 .rcard ol{padding-left:18px;margin:4px 0}
 </style>
 <section class="band busa" id="resep" data-babak="5"><div class="wrap">
@@ -1116,7 +1119,7 @@ const TR=[["Negara","“Kopi Sumatra”","Ribuan petani dicampur jadi satu grade
 ["Petani","“Wildan Mustofa & Atieq Mustikaningtyas”","Nama orang di label. Konsumen bisa kenal ceritanya, roaster bisa balik tiap tahun ke petani yang sama."],
 ["Micro-lot","“Blok 3 · Ateng Super · Lactic Natural · panen Juni”","Satu blok, satu varietas, satu hari panen, satu resep proses. Volume kecil (kadang cuma 20–200 kg), dijual mahal, sering lewat lelang."]];
 let trI=4;
-const trR=()=>{$("#trace").innerHTML=TR.map((t,i)=>`<button class="${i===trI?"on":""}" data-i="${i}">${i+1}. ${t[0]}</button>`).join("");$("#traceBox").innerHTML=`<div class="k">Contoh label</div><h3>${TR[trI][1]}</h3><p style="margin:0">${TR[trI][2]}</p><div class="bar" style="margin-top:14px;color:var(--cherry)"><i style="width:${(trI+1)/6*100}%"></i></div><div class="small" style="margin-top:4px">Tingkat keterlacakan</div>`};
+const trR=()=>{$("#trace").innerHTML=TR.map((t,i)=>`<button class="${i===trI?"on":""}" data-i="${i}">${i+1}. ${t[0]}</button>`).join("");$("#traceBox").innerHTML=`<div class="k">Contoh label</div><h3>${TR[trI][1]}</h3><p style="margin:0">${TR[trI][2]}</p><div class="bar" style="margin-top:14px"><i style="width:${(trI+1)/6*100}%"></i></div><div class="small" style="margin-top:4px">Tingkat keterlacakan</div>`};
 $("#trace").addEventListener("click",e=>{const b=e.target.closest("button");if(b){trI=+b.dataset.i;trR()}});trR();
 const PR=[["Harga komoditas Arabika (Agustus 2025)",6.57],["Best of Panama 2004 · Esmeralda Gesha ($21/lb)",46],["Best of Panama 2024 · Elida (Lamastus) Gesha",10013],["Best of Panama 2025 · Esmeralda washed Gesha, 98 poin",30204]];
 const lg=v=>Math.log10(v)/Math.log10(30204)*100;
@@ -1226,7 +1229,7 @@ const W=[["Fruity","#c0392b",["Berry (blueberry, stroberi)","Dried fruit (kismis
 ["Other","#7b8794",["Kertas/kardus","Kayu","Karet","Obat/kimia"],"Biasanya tanda cacat atau green bean tua"]];
 const arc=(a0,a1,r0,r1)=>{const p=(a,r)=>[Math.cos(a)*r,Math.sin(a)*r],[x0,y0]=p(a0,r1),[x1,y1]=p(a1,r1),[x2,y2]=p(a1,r0),[x3,y3]=p(a0,r0),l=a1-a0>Math.PI?1:0;return `M${x0} ${y0}A${r1} ${r1} 0 ${l} 1 ${x1} ${y1}L${x2} ${y2}A${r0} ${r0} 0 ${l} 0 ${x3} ${y3}Z`};
 {let s="",st=-Math.PI/2,step=Math.PI*2/W.length;W.forEach((w,i)=>{const a0=st+i*step,a1=a0+step,m=(a0+a1)/2;s+=`<path d="${arc(a0,a1,48,150)}" fill="${w[1]}" data-i="${i}"/>`;
-const tx=Math.cos(m)*100,ty=Math.sin(m)*100;s+=`<text x="${tx}" y="${ty}" fill="#FFFDF9" font-size="11" font-weight="600" font-family="Geist, system-ui, sans-serif" text-anchor="middle" dominant-baseline="middle" pointer-events="none">${w[0].split("/")[0]}</text>`});
+const tx=Math.cos(m)*100,ty=Math.sin(m)*100;s+=`<text x="${tx}" y="${ty}" fill="#FFFDF9" stroke="#231912" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-size="11" font-weight="600" font-family="Geist, system-ui, sans-serif" text-anchor="middle" dominant-baseline="middle" pointer-events="none">${w[0].split("/")[0]}</text>`});
 s+=`<circle r="46" style="fill:var(--color-busa)" stroke="#231912" stroke-width="1.5"/><text text-anchor="middle" dominant-baseline="middle" font-family="Fraunces, Georgia, serif" font-size="17" font-weight="600" fill="#2B1A0E">rasa</text>`;$("#wheel").innerHTML=s;}
 const wS=i=>{const w=W[i];$("#wInfo").innerHTML=`<h3 style="color:${w[1]}">${w[0]}</h3><div style="display:flex;flex-wrap:wrap;gap:6px">${w[2].map(x=>`<span style="background:${w[1]}22;padding:5px 10px;border-radius:999px;font-size:14px">${x}</span>`).join("")}</div><p class="small" style="margin:10px 0 0">Sering muncul di: ${w[3]}</p>`};
 $("#wheel").addEventListener("click",e=>{const p=e.target.closest("path");if(p)wS(+p.dataset.i)});wS(0);

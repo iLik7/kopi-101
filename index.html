@@ -79,7 +79,7 @@ button.on{background:var(--babak);color:var(--color-kertas)}
 .chips button:hover{transform:none;box-shadow:none;background:var(--color-busa)}
 .chips button:active{transform:none}
 .chips button.on,.chips button.on:hover{background:var(--babak);color:var(--color-kertas)}
-@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;padding:2px 2px 6px;margin-inline:-2px;scrollbar-width:thin}.chips button{flex:none}}
+@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;padding:2px 2px 6px;margin-inline:-2px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chips button{flex:none}}
 /* kartu */
 .card{background:var(--color-krema);color:var(--color-ampas);border-radius:var(--radius-card);padding:28px;border:var(--border-ink)}
 .g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;align-items:start}
@@ -169,7 +169,7 @@ input[type=range]:focus-visible::-moz-range-thumb{outline:3px solid var(--color-
 .chend{margin-top:56px;padding-top:20px;border-top:1.5px dashed var(--color-ampas);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
 .chend .share{box-shadow:none;background:transparent}
 .chend .share:hover{transform:none;background:var(--color-krema)}
-.chend .done.ok{background:var(--babak-1);color:var(--color-kertas)}
+.chend .done.ok{background:var(--babak);color:var(--color-kertas)}
 .chend a{color:var(--color-ceri);font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}
 .chend a:hover{text-decoration:underline}
 .partband{margin:var(--space-12) max(5vw,16px) var(--space-6);background:var(--babak);color:var(--color-kertas);border-radius:var(--radius-band);padding:var(--space-16) clamp(24px,5vw,64px);overflow:hidden}

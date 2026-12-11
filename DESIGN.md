@@ -272,6 +272,51 @@ Left border 4px `var(--babak)`, Busa background, `--radius-input`, mono label "C
 **Role:** close the page.
 Espresso (`--babak-6`) fill, Kertas text, top corners `--radius-footer`. Large "kopi 101" in Fraunces 700 64px, line "Dibuat oleh Pakis 1919", "Kopi 101 · Dari kebun ke cangkir · 2026" in mono caption, link to "Sumber & catatan". One Caveat note ("makasih udah mampir, ngopi dulu.").
 
+### Komponen turunan (dipakai di situs, diturunkan dari token di atas)
+
+#### Kartu babak (peta belajar)
+**Role:** overview of the six babak in "Mulai di sini".
+Krema card, 1.5px Ampas border, `--radius-card`, padding 28px 24px 20px, an 8px top stripe in `var(--babak)` (set `data-babak` on the card). Mono label "BABAK 01" in `var(--babak)`, title Fraunces 600 26px, one-line summary Geist 15px Seduh, then a `.bar` progress ("0/3 bab") and the chapter links as rows separated by Garis hairlines. 3 columns desktop, 1 column mobile.
+
+#### Jalur cepat
+**Role:** suggested reading routes ("Baru banget", "Mau buka kedai").
+Kertas card on the Busa band, 1.5px Ampas border, `--radius-card`, padding 28px. Route choices are chips; the chosen route renders as text links joined by "→" in Seduh.
+
+#### Akhir bab
+**Role:** the row at the end of every chapter.
+Top border 1.5px dashed Ampas, 56px above. Left: primary button "Tandai udah paham" (becomes `var(--babak)` fill with Kertas text once done) and a ghost-style "Salin link bab". Right: text link "Lanjut: {bab berikutnya} →" in Ceri.
+
+#### Daftar isi (drawer)
+**Role:** full chapter list and site search from the top bar.
+Kertas panel from the left, max 440px, 1.5px Ampas right border, over an Ampas scrim at 50%. Search input on top (input spec) with a "Tutup" button. Group headings are mono uppercase "BABAK 1 · KENALAN" in Seduh; links are Geist 500 16px rows, current one underlined in `var(--babak)`. Closes on Esc and scrim click.
+
+#### Bar statistik bertumpuk
+**Role:** "Ke mana uangnya?" price breakdown and similar parts-of-a-whole bars.
+56px tall, 1.5px Ampas border, `--radius-input`, segments in roast ramp colours (data colours, not decoration), 1.5px Kertas gaps between segments. Legend below with square swatches and Geist Mono amounts.
+
+#### Meter (skala 1–5)
+**Role:** acidity/body/bitterness ratings and similar.
+Grid row: label Geist 14px, a 10px pill `.bar` (Busa track, 1px Ampas border, fill `var(--babak)`), value in Geist Mono 13px right-aligned ("4.5/5").
+
+#### Label kemasan (bedah label)
+**Role:** an annotated coffee bag label.
+Krema card, 1.5px Ampas border, `--radius-input`, hard shadow 6px 6px 0 Ampas (like a sticker on the page). Tappable parts get a dotted underline; the explanation panel beside it is `var(--babak)` fill with Kertas text, `--radius-card`.
+
+#### Kartu varietas + detail
+**Role:** variety grid and its detail popup.
+Krema card, 1.5px Ampas border, `--radius-card`, padding 20px, content top-aligned. Group as a small pill tag, name Fraunces 600 20px, origin Geist 14px Seduh, altitude and flavour in Geist 14px. Detail opens as a Krema dialog (`--radius-card`, `--shadow-float`) over an Ampas scrim at 55%, closes on Esc.
+
+#### Gelas (isi minuman)
+**Role:** drink build-up in "Menu espresso".
+Glass outline 3px Ampas, open top, bottom radius 34px. Layers stack from the bottom in real drink colours (espresso, milk, foam) with labels in Geist 600 13px; text is Ampas on light layers and Kertas on dark ones.
+
+#### Toast
+**Role:** short confirmation ("Link bab disalin").
+Ampas pill, Kertas text Geist 600, bottom centre, `--shadow-float`, slides up 300ms and hides after ~2.6s.
+
+#### Tabel di HP (stack)
+On screens ≤600px, comparison tables may stack: each row becomes a block, each cell shows its column name as a mono uppercase label on the left (Seduh 11px). Use this when cells hold sentences; use the sticky-first-column scroll version when cells are short numbers.
+
 ---
 
 ## Surfaces

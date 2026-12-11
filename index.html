@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kopi 101: Dari Kebun ke Cangkir</title>
+<meta name="claude:search" content="Situs belajar kopi interaktif berbahasa Indonesia, disusun dalam enam babak dengan daftar isi, pencarian, dan progres belajar: sejarah, mitos vs fakta, kuis selera, varietas dan peta dunia, data kopi Indonesia, rantai harga, merek dan alat, roasting, seduh, latte art, resep, pairing, kalkulator kafein dan HPP kedai. Warna tiap bab mengikuti perjalanan biji kopi, mirip buku panduan barista.">
+<meta name="description" content="Situs belajar kopi interaktif berbahasa Indonesia oleh Pakis 1919: sejarah, varietas, peta dunia, proses, roasting, seduh, latte art, resep, sampai kalkulator HPP kedai.">
+<meta property="og:title" content="Kopi 101: Dari Kebun ke Cangkir">
+<meta property="og:description" content="6 babak, 30 bab. Belajar kopi dari pohon, nama petani, sampai cangkir lu. Interaktif dan gratis.">
+<meta property="og:image" content="https://ilik7.github.io/kopi-101/og.png">
+<meta property="og:url" content="https://ilik7.github.io/kopi-101/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Pakis 1919">
+<meta name="theme-color" content="#1f4a32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsvectormap@1.6.0/dist/jsvectormap.min.css">
+<style>
+/* VOICE: kawan barista yang ngajak jalan-jalan, santai tapi akurat.
+   IDEA: buku perjalanan biji kopi — tiap bab berwarna seperti tahap biji itu.
+   PICTURE: ranting kopi dengan cherry hijau→merah; peta dunia sabuk kopi; gelas berlapis.
+   COLOUR & TYPE: daun #1f4a32, cherry #b3202c, perkamen #efe3c8, roast #6b3b21, espresso #1a110c, crema #d39a52. Young Serif + Plus Jakarta Sans.
+   LAYOUT: band penuh per bab, konten maks 1180px, nav chip sticky + progress biji. */
+:root{color-scheme:light dark;--bg:light-dark(#fbf7ef,#14100d);--ink:light-dark(#22170f,#efe5d6);--mute:light-dark(#6c5b4b,#b3a28f);--card:light-dark(#fff,#211913);--line:light-dark(#e4d8c4,#3a2d23);--leaf:#1f4a32;--cherry:#b3202c;--parch:#efe3c8;--roast:#6b3b21;--esp:#1a110c;--crema:#d39a52}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(30px,4.4vw,48px)}h3{font-size:22px}
+p{margin:0 0 1em;max-width:68ch}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.lead{font-size:18px;color:inherit;opacity:.88}
+.k{font-size:13px;font-weight:600;letter-spacing:.02em;opacity:.75;margin-bottom:6px}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:999px;border:1.5px solid currentColor;background:transparent;padding:8px 16px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--crema);outline-offset:2px}
+.on{background:currentColor}.on>span{filter:invert(1)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.card{background:var(--card);color:var(--ink);border-radius:18px;padding:20px;border:1px solid var(--line)}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;align-items:start}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.bar{height:10px;border-radius:9px;background:color-mix(in srgb,currentColor 15%,transparent);overflow:hidden}.bar i{display:block;height:100%;background:currentColor;border-radius:9px;transition:width .5s}
+.small{font-size:13px;color:var(--mute)}
+input[type=range]{width:100%;accent-color:var(--crema);height:44px}
+.scroll{overflow-x:auto}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:7.5em!important}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:700;font-size:13px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:6px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+.nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:8px 13px;border-radius:999px;min-height:40px;display:flex;align-items:center}
+.nav a.act{background:var(--ink);color:var(--bg)}
+.prog{height:4px;background:var(--line)}.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3f8a4f,#c9b23a,#b3202c,#6b3b21,#1a110c)}
+.hero{background:var(--leaf);color:#f3ecdc;display:grid;grid-template-columns:1.05fr .95fr;gap:20px;align-items:center;min-height:min(84vh,720px)}
+.hero h1{font-size:clamp(42px,7vw,86px);margin-bottom:.25em}
+.hero p{font-size:18px;opacity:.9}
+.hero svg{width:100%;height:auto;max-height:560px}
+.steps{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:22px;font-size:14px;opacity:.85}
+.steps b{color:var(--crema);font-weight:600}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero svg{max-height:340px;order:-1}}
+</style>
+<style>
+.nav{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.prog{height:4px;background:var(--line)}.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3f8a4f,#c9b23a,#b3202c,#6b3b21,#1a110c)}
+.navbar{display:flex;align-items:center;gap:12px;padding:8px max(5vw,16px)}
+#tocBtn{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700;flex:none}
+.where{flex:1;display:flex;flex-direction:column;line-height:1.25;overflow:hidden}
+.where span{font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.where b{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#wDone{flex:none;font-weight:700;font-size:13px;background:var(--card);border:1px solid var(--line);padding:6px 10px;border-radius:999px}
+.drawer{position:fixed;inset:0;z-index:95;background:rgba(10,8,6,.55);display:none}
+.drawer.show{display:block}
+.dpanel{position:absolute;left:0;top:0;bottom:0;width:min(440px,100%);background:var(--bg);color:var(--ink);overflow:auto;padding:18px 18px 40px}
+.dhead{display:flex;gap:8px;position:sticky;top:-18px;background:var(--bg);padding:6px 0 12px;z-index:2}
+.dhead input{flex:1;padding:11px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-size:16px}
+.dpart{margin-top:16px}.dpart h4{margin:0 0 6px;font-size:13px;color:var(--mute);font-weight:700}
+.dpart a{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:12px;text-decoration:none;color:var(--ink);font-weight:500}
+.dpart a:hover,.dpart a.cur{background:var(--card)}
+.dpart a i{font-style:normal;color:#3d8a5a;font-weight:700}
+.sres a{display:block;padding:10px 12px;border-radius:12px;background:var(--card);margin:6px 0;text-decoration:none;color:var(--ink);font-size:14px}
+.sres a b{display:block}.sres mark{background:var(--crema);color:#1a110c}
+.chend{margin-top:36px;padding-top:18px;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.chend .done{color:inherit}.chend .done.ok{background:#3d8a5a;color:#fff;border-color:#3d8a5a}
+.chend a{color:inherit;font-weight:700;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.partband{background:var(--esp);color:#f2e4d2;padding:clamp(28px,4vw,48px) max(5vw,16px)}
+.partband .n{font-family:"Young Serif",serif;font-size:clamp(46px,8vw,90px);line-height:.9;color:var(--crema)}
+.partband .row{max-width:1180px;margin:0 auto;display:flex;gap:24px;align-items:end;flex-wrap:wrap}
+.partband h2{margin:0}.partband p{margin:6px 0 0;opacity:.8;font-size:15px}
+</style>
+<nav class="nav" aria-label="Navigasi">
+  <div class="prog"><i id="prog"></i></div>
+  <div class="navbar"><button id="tocBtn" aria-controls="drawer">Daftar isi</button><div class="where"><span id="wPart">Kopi 101</span><b id="wCh">Mulai di sini</b></div><span id="wDone">0 paham</span></div>
+</nav>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Daftar isi"><div class="dpanel"><div class="dhead"><input id="gsearch" type="search" placeholder="Cari di seluruh situs…" aria-label="Cari di seluruh situs"><button id="dClose">Tutup</button></div><div class="sres" id="sres"></div><div id="dlist"></div><div class="dpart"><a href="#sumber"><span>Sumber & catatan</span></a></div></div></div>
+
+<header class="band hero" id="top">
+  <div class="wrap" style="max-width:600px;margin:0">
+    <div class="k">Kopi 101</div>
+    <h1>Dari kebun<br>ke cangkir.</h1>
+    <p>Satu tempat buat lu yang mau ngerti kopi beneran: dari pohon di lereng gunung, nama petaninya, sampai kenapa espresso lu kok asem. Scroll aja, warnanya ikut berubah kayak biji kopi.</p>
+    <div class="steps"><a href="#mulai" style="color:inherit"><b>→</b> Lihat peta belajar</a><span><b>1</b> Kenalan</span><span><b>2</b> Dari kebun</span><span><b>3</b> Industri</span><span><b>4</b> Sangrai & seduh</span><span><b>5</b> Di cangkir</span><span><b>6</b> Buka usaha</span></div>
+  </div>
+  <svg viewBox="0 0 420 460" role="img" aria-label="Ranting kopi dengan buah dari hijau sampai merah matang">
+    <defs><radialGradient id="cg" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="lf" x1="0" x2="1"><stop offset="0" stop-color="#3e8a52"/><stop offset="1" stop-color="#2a6b3d"/></linearGradient></defs>
+    <path d="M30 60 C140 120 230 190 400 420" stroke="#5b3a22" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <g id="leaves"></g><g id="cherries"></g>
+  </svg>
+</header>
+
+<style>
+#mulai{background:var(--bg);color:var(--ink)}
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.part{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;border-top:6px solid var(--pc)}
+.part .pn{font-family:"Young Serif",serif;font-size:34px;line-height:1;color:var(--pc)}
+.part h3{margin:6px 0 2px}.part p{font-size:14px;color:var(--mute);margin:0 0 10px}
+.part a{display:flex;justify-content:space-between;padding:7px 0;border-top:1px dashed var(--line);text-decoration:none;color:var(--ink);font-size:15px}
+.part a i{font-style:normal;color:#3d8a5a;font-weight:700}
+.pbar{height:6px;border-radius:6px;background:var(--line);margin:10px 0 4px;overflow:hidden}.pbar i{display:block;height:100%;background:var(--pc);width:0;transition:width .4s}
+.routes{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.routes .chips button{color:var(--ink)}
+.rpath{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+.rpath a{background:var(--ink);color:var(--bg);text-decoration:none;padding:8px 13px;border-radius:999px;font-size:14px;font-weight:600}
+.rpath em{font-style:normal;color:var(--mute)}
+</style>
+<section class="band" id="mulai"><div class="wrap">
+  <div class="k">Mulai di sini</div>
+  <h2>Peta belajar: 6 babak, dari kenalan sampai buka kedai</h2>
+  <p class="lead">Baru mulai? Baca urut dari atas. Udah ngerti dasar? Lompat ke babak yang lu butuh. Di akhir tiap bab ada tombol “udah paham” dan progresnya kesimpan di browser lu.</p>
+  <div class="parts" id="parts"></div>
+  <div class="routes"><h3>Atau pilih jalur cepat</h3><div class="chips" id="routeTabs"></div><div class="rpath" id="rpath"></div></div>
+</div></section>
+
+<style>
+#sejarah{background:#0f4c4a;color:#f1ead9}
+.tl{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 12px;margin-top:18px}
+.tl button{flex:none;scroll-snap-align:start;color:#f1ead9;border-color:rgba(241,234,217,.35);font-weight:700}
+.tl button.cur{background:#f1ead9;color:#0f4c4a;border-color:#f1ead9}
+.tlcard{background:#f1ead9;color:#15302f;border-radius:22px;padding:24px;display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:start}
+.tlcard .yr{font-family:"Young Serif",serif;font-size:clamp(40px,7vw,72px);line-height:1;color:#0f4c4a;grid-row:span 3}
+.tlnav{display:flex;gap:10px;margin-top:12px}.tlnav button{color:#f1ead9}
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:16px}
+.flip{border-radius:18px;border:1.5px solid rgba(241,234,217,.35);background:rgba(255,255,255,.06);color:#f1ead9;padding:18px;text-align:left;min-height:130px;display:flex;flex-direction:column;justify-content:space-between}
+.flip b{font-family:"Young Serif",serif;font-weight:400;font-size:22px}
+.flip.open{background:#f1ead9;color:#15302f}
+.flip small{opacity:.7;font-size:12px}
+.cult{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:16px}
+.cult div{border-left:3px solid #e2b866;padding:4px 0 4px 14px;font-size:15px}
+@media(max-width:600px){.tlcard{grid-template-columns:1fr}.tlcard .yr{grid-row:auto}}
+</style>
+<section class="band" id="sejarah"><div class="wrap">
+  <div class="k">Sejarah & budaya</div>
+  <h2>1.000 tahun perjalanan secangkir kopi</h2>
+  <p class="lead">Dari biarawan Sufi yang begadang zikir, kedai kopi Istanbul, tanam paksa di Jawa, sampai antrean es kopi susu. Tap tahunnya.</p>
+  <div class="tl" id="tl"></div>
+  <div class="tlcard" id="tlc"></div>
+  <div class="tlnav"><button id="tlp" aria-label="Sebelumnya">‹ Sebelumnya</button><button id="tln" aria-label="Berikutnya">Berikutnya ›</button></div>
+
+  <h3 style="margin-top:44px">Asal-usul nama minuman</h3>
+  <p class="small" style="color:#c9dcd6">Tap kartunya buat dibalik.</p>
+  <div class="flips" id="flips"></div>
+
+  <h3 style="margin-top:44px">Budaya ngopi di Indonesia</h3>
+  <div class="cult" id="cult"></div>
+</div></section>
+
+<style>
+#mitos{background:#3a1f2b;color:#f6e9e2}
+.mwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.mstack{position:relative;height:300px;touch-action:pan-y}
+.mycard{position:absolute;inset:0;background:#f6e9e2;color:#2a1520;border-radius:24px;padding:28px;display:flex;flex-direction:column;justify-content:center;cursor:grab;user-select:none;transition:transform .25s;box-shadow:0 14px 0 -6px #5a3343}
+.mycard .q{font-family:"Young Serif",serif;font-size:clamp(24px,3.2vw,32px);line-height:1.15}
+.mycard .hint{font-size:13px;color:#7a5a66;margin-top:16px}
+.mbtns{display:flex;gap:10px;margin-top:16px}.mbtns button{flex:1;color:#f6e9e2;font-weight:700}
+.mres{background:rgba(255,255,255,.07);border-radius:20px;padding:20px;min-height:180px}
+.mres .v{font-family:"Young Serif",serif;font-size:28px}
+@media(max-width:760px){.mwrap{grid-template-columns:1fr}}
+</style>
+<section class="band" id="mitos"><div class="wrap">
+  <div class="k">Pemanasan</div>
+  <h2>Mitos atau fakta?</h2>
+  <p class="lead">Geser kartu ke kiri kalau menurut lu mitos, ke kanan kalau fakta. Atau tekan tombolnya.</p>
+  <div class="mwrap"><div><div class="mstack" id="mstack"></div><div class="mbtns"><button id="mM">← Mitos</button><button id="mF">Fakta →</button></div></div><div class="mres" id="mres" aria-live="polite"></div></div>
+</div></section>
+
+<style>
+#selera{background:#fbe3c6;color:#2a1a0c}
+.sbox{background:#fff8ef;border-radius:24px;padding:24px;max-width:760px}
+.sopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin:16px 0}
+.sopts button{color:#2a1a0c;border-color:#e6c9a2;border-radius:16px;text-align:left;padding:14px}
+.sopts button:hover{background:#fbe3c6}
+.dots{display:flex;gap:6px}.dots i{width:28px;height:6px;border-radius:6px;background:#e6c9a2}.dots i.on{background:#b3202c}
+.resgrid{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px;margin:14px 0}.resgrid dt{color:#8a6a48;font-weight:700}.resgrid dd{margin:0}
+</style>
+<section class="band" id="selera"><div class="wrap">
+  <div class="k">Kenalan sama lidah sendiri</div>
+  <h2>Kopi lu yang mana?</h2>
+  <p class="lead">Lima pertanyaan, 30 detik. Hasilnya rekomendasi origin, proses, roast, dan cara seduh yang kemungkinan besar cocok.</p>
+  <div class="sbox" id="sbox"></div>
+</div></section>
+
+<style>
+#spesies{background:var(--parch);color:#2a1d12}
+#spesies table{width:100%;border-collapse:collapse;font-size:15px;background:#fffaf0;border-radius:16px;overflow:hidden}
+#spesies th,#spesies td{padding:12px 14px;border-bottom:1px solid #e6d7b8;text-align:left;vertical-align:top}
+#spesies th{background:#2a1d12;color:#f6ecd8;font-weight:600}
+.sp-tabs button{color:#2a1d12}
+.sp-detail{margin-top:18px;background:#fffaf0;border-radius:18px;padding:22px;border:1px solid #e6d7b8}
+.meter{display:grid;grid-template-columns:120px 1fr 64px;gap:10px;align-items:center;font-size:14px;margin:6px 0}
+.meter .bar{color:var(--roast)}
+</style>
+<section class="band" id="spesies"><div class="wrap">
+  <div class="k">Hulu</div>
+  <h2>Empat spesies yang lu minum</h2>
+  <p class="lead">Ada lebih dari 130 spesies <i>Coffea</i>, tapi pasar dunia praktis cuma minum dua: Arabika dan Robusta. Liberika dan Excelsa makin naik daun, dan ada satu spesies "kuda hitam" buat masa depan iklim.</p>
+  <div class="chips sp-tabs" id="spTabs"></div>
+  <div class="sp-detail" id="spDetail"></div>
+  <div class="scroll" style="margin-top:22px"><table class="stack">
+    <thead><tr><th>Spesies</th><th>Ketinggian ideal</th><th>Kafein</th><th>Kromosom</th><th>Karakter</th></tr></thead>
+    <tbody id="spTable"></tbody></table></div>
+</div></section>
+
+<style>
+#varietas{background:#173a27;color:#eef3e6}
+.fam{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:20px}
+.vcard{background:#f6f1e4;color:#1d2a20;border-radius:16px;padding:16px 16px 14px;cursor:pointer;border:2px solid transparent;text-align:left;font:inherit;min-height:0}
+.vcard:hover,.vcard:focus-visible{border-color:var(--crema)}
+.vcard h4{font-family:"Young Serif",serif;font-weight:400;font-size:21px;margin:4px 0 2px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;color:#fff}
+.vmodal{position:fixed;inset:0;background:rgba(10,8,6,.6);display:none;align-items:center;justify-content:center;z-index:90;padding:16px}
+.vmodal.show{display:flex}
+.vbox{background:#fbf7ef;color:#1d2a20;max-width:560px;width:100%;border-radius:22px;padding:26px;max-height:88vh;overflow:auto}
+.tree{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;margin:18px 0 4px;background:rgba(255,255,255,.06);padding:14px;border-radius:16px}
+.tree span{background:rgba(255,255,255,.12);padding:6px 10px;border-radius:10px}
+.tree em{font-style:normal;opacity:.6}
+#vSearch{width:100%;max-width:360px;padding:12px 16px;border-radius:999px;border:0;font-size:16px;background:#f6f1e4;color:#1d2a20}
+</style>
+<section class="band" id="varietas"><div class="wrap">
+  <div class="k">Genetika</div>
+  <h2>Varietas: silsilah keluarga Arabika</h2>
+  <p class="lead">Hampir semua Arabika di luar Ethiopia turun dari segelintir pohon yang dibawa dari Yaman. Dari situ pecah dua jalur besar, <b>Typica</b> dan <b>Bourbon</b>. Lalu manusia nyilangin keduanya, dan ketika jamur karat daun menghancurkan kebun-kebun, ditambahkan gen Robusta lewat <b>Hibrido de Timor</b>. Klik kartu buat detail lengkap.</p>
+  <div class="tree"><span>Ethiopia (liar)</span><em>→</em><span>Yaman</span><em>→</em><span>Jawa 1696 → <b>Typica</b></span><em>+</em><span>Pulau Bourbon 1715 → <b>Bourbon</b></span><em>→</em><span>Mundo Novo, Catuai, Pacamara</span><em>+ Robusta</em><span>Timor Hybrid → Catimor, Sarchimor</span></div>
+  <div class="chips" id="vFilter"></div>
+  <input id="vSearch" type="search" placeholder="Cari varietas, mis. Gesha, Sigararutang…" aria-label="Cari varietas">
+  <div class="fam" id="vGrid"></div>
+  <p class="small" style="color:#bfd0c0;margin-top:16px">Ketinggian = rentang umum tempat varietas itu tampil terbaik; di lapangan bisa beda tergantung lintang & iklim mikro.</p>
+</div></section>
+<div class="vmodal" id="vModal" role="dialog" aria-modal="true"><div class="vbox" id="vBox"></div></div>
+
+<style>
+#peta{background:#0f2a2e;color:#e8f0ec}
+.mapwrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;margin-top:16px}
+#map{height:470px;background:#0b2024;border-radius:20px;position:relative}
+.mapfall{display:none;padding:20px;font-size:14px}
+.panel{background:#f5efe2;color:#1c1712;border-radius:20px;padding:20px;min-height:470px}
+.alt{position:relative;height:150px;margin:14px 0 6px;border-radius:12px;overflow:hidden;background:linear-gradient(180deg,#dfe9f0 0%,#cfe0c6 45%,#b9cf9f 70%,#d8c79a 100%)}
+.alt .rng{position:absolute;left:0;right:0;background:rgba(179,32,44,.82);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;transition:all .5s}
+.alt .tick{position:absolute;left:6px;font-size:11px;color:#3e352b;transform:translateY(50%)}
+.alt .tick::after{content:"";position:absolute;left:44px;top:50%;width:900px;border-top:1px dashed rgba(0,0,0,.18)}
+.rlist{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.rlist button{font-size:13px;min-height:36px;padding:5px 11px;color:#e8f0ec;border-color:rgba(232,240,236,.35)}
+.rlist button.cur{background:var(--crema);color:#1a110c;border-color:var(--crema)}
+.dl{display:grid;grid-template-columns:96px 1fr;gap:6px 10px;font-size:14px;margin:10px 0}.dl dt{color:#7a6a58;font-weight:600}.dl dd{margin:0}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin-top:8px;opacity:.85}.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.jvm-tooltip{font-family:"Plus Jakarta Sans",sans-serif!important;background:#1a110c!important;font-size:13px!important}
+@media(max-width:860px){.mapwrap{grid-template-columns:1fr}#map{height:340px}.panel{min-height:0}}
+</style>
+<section class="band" id="peta"><div class="wrap">
+  <div class="k">Geografi</div>
+  <h2>Sabuk kopi dunia & ketinggiannya</h2>
+  <p class="lead">Kopi tumbuh di "bean belt", kira-kira antara 25°LU dan 25°LS. Makin tinggi kebunnya, makin dingin; buah matang lebih lambat, biji lebih padat, dan acidity lebih cerah. Klik titik di peta atau nama region di bawah.</p>
+  <div class="chips" id="zoneBtns"></div>
+  <div class="mapwrap">
+    <div><div id="map"><div class="mapfall" id="mapFall">Peta gagal dimuat di perangkat ini; pakai daftar region di bawah.</div></div>
+      <div class="legend"><span><i style="background:#d39a52"></i>Arabika dominan</span><span><i style="background:#e05a4f"></i>Robusta/Liberika/Excelsa</span><span><i style="background:#3d6f5c"></i>Negara produsen</span></div></div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+  <div class="rlist" id="rList"></div>
+  <p class="small" style="color:#a9c0b8;margin-top:14px">Aturan praktis: tiap naik 100 m suhu turun ±0,6°C. Makin jauh dari khatulistiwa, ketinggian yang dibutuhkan makin rendah. Kona di Hawaii (±19°LU) sudah bagus di 600 m, sementara Nariño di dekat khatulistiwa butuh 2.000 m.</p>
+</div></section>
+
+<style>
+#indonesia{background:#fbf8f3;color:#231a14}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:20px}
+.tile{background:#fff;border:1px solid #eadfd0;border-radius:18px;padding:16px;border-top:5px solid #c8102e}
+.tile b{display:block;font-family:"Young Serif",serif;font-weight:400;font-size:clamp(28px,4vw,38px);line-height:1.05;color:#c8102e}
+.tile span{font-size:14px}
+.hbars .row{display:grid;grid-template-columns:minmax(0,150px) 1fr 90px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.hbars .bar{height:22px;color:#c8102e;border-radius:6px}.hbars .bar i{border-radius:6px}
+.hbars .v{text-align:right;font-weight:700;white-space:nowrap}
+#indonesia .chips button{color:#231a14}
+</style>
+<section class="band" id="indonesia"><div class="wrap">
+  <div class="k">Kopi kita</div>
+  <h2>Indonesia dalam angka</h2>
+  <p class="lead">Indonesia masuk lima besar produsen kopi dunia, tapi mayoritas kopinya Robusta dari dataran rendah Sumatra bagian selatan dan Jawa. Arabika spesialti yang sering kita bahas itu porsinya kecil.</p>
+  <div class="tiles" id="tiles"></div>
+  <h3 style="margin-top:30px">Provinsi juara</h3>
+  <div class="chips" id="provTabs"></div>
+  <div class="hbars" id="hbars"></div>
+  <p class="small">Sumber: USDA FAS (Coffee: World Markets and Trade & Indonesia Coffee Semi-annual, via Katadata & Daily Coffee News), BPS via Antara & Katadata. Satu karung = 60 kg biji hijau. Tahun kopi USDA untuk Indonesia: April–Maret.</p>
+</div></section>
+
+<style>
+#panen{background:#7a1820;color:#fbeee6}
+.cherry-row{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.cherry-row button{border:0;background:rgba(255,255,255,.08);border-radius:18px;padding:12px;display:flex;flex-direction:column;align-items:center;gap:6px;color:#fbeee6;min-width:96px}
+.cherry-row button.on{background:#fbeee6;color:#7a1820}
+.cherry-row i{width:42px;height:46px;border-radius:50% 50% 48% 48%;display:block;box-shadow:inset -6px -6px 0 rgba(0,0,0,.18),inset 6px 6px 0 rgba(255,255,255,.25)}
+.anat svg{width:100%;max-width:360px;height:auto}
+.anat .part{cursor:pointer}
+.anat .part:hover{filter:brightness(1.15)}
+</style>
+<section class="band" id="panen"><div class="wrap">
+  <div class="k">Panen</div>
+  <h2>Petik merah atau petik semua?</h2>
+  <div class="g2">
+    <div>
+      <p class="lead">Satu ranting bisa punya buah hijau, kuning, merah, dan kehitaman sekaligus. Kopi spesialti dipetik selektif, cuma yang merah matang, berulang 3 sampai 7 kali per musim. Kopi komoditas sering dipetik "racutan" (strip picking): semua buah disapu sekali jalan.</p>
+      <div class="cherry-row" id="cRow"></div>
+      <div class="card" style="background:rgba(255,255,255,.08);color:#fbeee6;border-color:rgba(255,255,255,.2)" id="cInfo"></div>
+    </div>
+    <div class="anat">
+      <h3>Anatomi buah kopi</h3>
+      <svg viewBox="0 0 300 300" id="anat" role="img" aria-label="Penampang buah kopi">
+        <ellipse class="part" data-p="0" cx="150" cy="150" rx="130" ry="138" fill="#c0262f"/>
+        <ellipse class="part" data-p="1" cx="150" cy="150" rx="114" ry="122" fill="#f2b8a6"/>
+        <ellipse class="part" data-p="2" cx="150" cy="150" rx="96" ry="104" fill="#f6dccb" opacity=".95"/>
+        <path class="part" data-p="3" d="M150 56 C88 60 66 110 70 150 C74 200 100 238 146 244 L146 56Z M154 56 C212 60 234 110 230 150 C226 200 200 238 154 244Z" fill="#ead9a8"/>
+        <path class="part" data-p="4" d="M146 66 C96 72 80 112 82 150 C86 196 108 228 142 234Z M154 66 C204 72 220 112 218 150 C214 196 192 228 158 234Z" fill="#cfd6b0"/>
+        <path class="part" data-p="5" d="M140 76 C100 84 92 118 94 150 C98 192 114 216 138 222Z M160 76 C200 84 208 118 206 150 C202 192 186 216 162 222Z" fill="#9fb38a"/>
+      </svg>
+      <div id="aInfo" class="small" style="color:#fbeee6;font-size:15px"></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#proses{background:#efe3c8;color:#2a1d12}
+.ptabs button{color:#2a1d12}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px;margin-top:10px}
+.psteps{counter-reset:s;list-style:none;padding:0;margin:0}
+.psteps li{counter-increment:s;padding:10px 0 10px 44px;position:relative;border-bottom:1px solid #dccaa5}
+.psteps li::before{content:counter(s);position:absolute;left:0;top:9px;width:30px;height:30px;border-radius:50%;background:#2a1d12;color:#efe3c8;display:grid;place-items:center;font-size:14px;font-weight:700}
+.pflav .meter .bar{color:var(--cherry)}
+@media(max-width:760px){.pgrid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="proses"><div class="wrap">
+  <div class="k">Pascapanen</div>
+  <h2>Proses: tempat rasa dibentuk ulang</h2>
+  <p class="lead">Setelah dipetik, buah harus diubah jadi biji hijau (green bean) yang kering, kadar air ±10–12%. Caranya menentukan rasa: makin lama biji "bergaul" dengan daging buah, makin fruity dan tebal; makin cepat dibersihkan, makin bersih dan cerah.</p>
+  <div class="chips ptabs" id="pTabs"></div>
+  <div class="pgrid"><div><h3 id="pTitle"></h3><p id="pDesc"></p><ol class="psteps" id="pSteps"></ol></div>
+  <div class="card pflav" style="background:#fffaf0;border-color:#dccaa5;color:#2a1d12"><div class="k">Dampak ke rasa</div><div id="pFlav"></div><p class="small" id="pWhere" style="color:#6c5b4b;margin-top:12px"></p></div></div>
+</div></section>
+
+<style>
+#idealis{background:#f2ece0;color:#1f1712}
+#idealis .waves{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin:22px 0 34px}
+.wave{border-top:4px solid var(--roast);padding-top:12px}.wave b{font-family:"Young Serif",serif;font-weight:400;font-size:20px;display:block}
+.label{background:#fffdf7;border:2px solid #1f1712;border-radius:6px;padding:22px;font-size:15px;box-shadow:8px 8px 0 #1f1712}
+.label h4{font-family:"Young Serif",serif;font-weight:400;font-size:26px;margin:0 0 12px}
+.lrow{display:flex;justify-content:space-between;gap:12px;padding:9px 6px;border-top:1px dashed #b9a98f;cursor:pointer;border-radius:6px}
+.lrow:hover,.lrow.sel{background:#f3e4c4}.lrow span:first-child{color:#7a6a58;font-weight:600}.lrow span:last-child{text-align:right}
+.lexp{background:#1f1712;color:#f2ece0;border-radius:18px;padding:22px;min-height:180px}
+.trace{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.trace button{color:#1f1712;font-size:14px}
+.trace button.on{background:#1f1712;color:#f2ece0}
+.tracebox{background:#fff;border-radius:16px;padding:18px;border:1px solid #e0d2b8}
+.price .row{display:grid;grid-template-columns:minmax(0,230px) 1fr;gap:12px;align-items:center;margin:10px 0;font-size:14px}
+.price .bar{height:26px;color:var(--cherry);border-radius:6px}.price .bar i{border-radius:6px}
+.price .v{font-weight:700;white-space:nowrap}
+.prod{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:18px}
+.prod .card{background:#fff;color:#1f1712;border-color:#e0d2b8}
+.prod .who{font-weight:700;color:var(--cherry);font-size:14px}
+.exp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:16px}
+.exp div{background:#fff;border-left:4px solid var(--crema);padding:12px 14px;border-radius:8px;font-size:14px}
+@media(max-width:600px){.price .row{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band" id="idealis"><div class="wrap">
+  <div class="k">Fenomena sekarang</div>
+  <h2>Era kopi idealis: dari karung anonim ke nama petani</h2>
+  <p class="lead">Dulu kopi dijual per negara dalam karung 60 kg yang dicampur jadi satu. Sekarang satu kantong 200 gram bisa menyebut nama petaninya, blok kebunnya, varietas tunggal, ketinggian, tanggal panen, sampai berapa jam difermentasi. Petani berubah dari pemasok anonim jadi "brand".</p>
+  <div class="waves">
+    <div class="wave"><b>Gelombang 1</b>Kopi sebagai komoditas: kaleng, sachet, instan. Yang penting murah dan konsisten.</div>
+    <div class="wave"><b>Gelombang 2</b>Kopi sebagai pengalaman kafe: espresso bar, latte, rantai kedai global. Roast cenderung gelap.</div>
+    <div class="wave"><b>Gelombang 3</b>Kopi sebagai produk origin: single origin, light roast, manual brew, direct trade.</div>
+    <div class="wave"><b>Sekarang</b>Petani sebagai brand: micro-lot, lelang ratusan dolar per kg, varietas langka, proses eksperimental, sains fermentasi.</div>
+  </div>
+
+  <div class="g2">
+    <div>
+      <h3>Bedah label kantong kopi</h3>
+      <p class="small">Klik tiap baris. Contoh diambil dari listing roaster untuk kopi Java Frinsa.</p>
+      <div class="label" id="label"><h4>Java Frinsa — Ateng Super</h4></div>
+    </div>
+    <div class="lexp" id="lexp"><div class="k">Artinya</div><p>Pilih salah satu baris di label buat lihat kenapa info itu penting.</p></div>
+  </div>
+
+  <h3 style="margin-top:40px">Zoom traceability: seberapa dekat lu ke petaninya?</h3>
+  <div class="trace" id="trace"></div>
+  <div class="tracebox" id="traceBox"></div>
+
+  <h3 style="margin-top:40px">Harga yang bikin geleng-geleng</h3>
+  <p>Skala logaritmik, karena bedanya ribuan kali lipat. Lot juara Best of Panama 2025 cuma 20 kg tapi tembus lebih dari US$600 ribu.</p>
+  <div class="price" id="price"></div>
+  <p class="small">Sumber: Best of Panama 2025 & 2024 via GCR, Perfect Daily Grind, Fresh Cup. Harga komoditas per 7 Agustus 2025.</p>
+
+  <h3 style="margin-top:40px">Wajah-wajah di balik micro-lot</h3>
+  <div class="prod" id="prod"></div>
+
+  <h3 style="margin-top:40px">Proses eksperimental yang lagi rame</h3>
+  <div class="exp" id="exp"></div>
+  <p style="margin-top:22px"><b>Sisi yang perlu dikritisi:</b> harga lelang selangit cuma menyentuh sebagian kecil petani; mayoritas masih dibayar mengikuti harga komoditas. Proses <i>infused/co-ferment</i> bikin debat soal kejujuran label. Perubahan iklim diperkirakan bikin lahan cocok Arabika menyusut drastis dalam beberapa dekade, makanya riset varietas tahan panas (F1 hybrid, <i>C. stenophylla</i>) jadi penting.</p>
+</div></section>
+
+<style>
+#rantai{background:#22313a;color:#e9eef1}
+.stackbar{display:flex;height:56px;border-radius:14px;overflow:hidden;margin:18px 0 10px}
+.stackbar div{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;text-align:center;overflow:hidden;transition:flex .4s}
+.chain{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.chain div{background:rgba(255,255,255,.06);border-radius:14px;padding:12px 14px;border-left:5px solid var(--c);font-size:14px}
+.chain b{display:block;font-size:18px}
+#rantai input[type=range]{accent-color:#e2b866}
+</style>
+<section class="band" id="rantai"><div class="wrap">
+  <div class="k">Ekonomi secangkir kopi</div>
+  <h2>Ke mana uang segelas kopi lu pergi?</h2>
+  <p class="lead">Riset rantai nilai menemukan petani cuma kebagian porsi kecil dari harga eceran: kira-kira sepersepuluh harga flat white di kafe Inggris, dan sekitar 5% dari harga kopi bubuk di supermarket Jerman. Geser harga segelas es kopi susu buat lihat ilustrasinya.</p>
+  <label for="rpr" class="small" style="color:#b9c6cd">Harga segelas: <b id="rprv" style="color:#e9eef1;font-size:18px">Rp25.000</b></label>
+  <input type="range" id="rpr" min="10000" max="70000" step="1000" value="25000">
+  <div class="stackbar" id="sbar"></div>
+  <div class="chain" id="chain"></div>
+  <p class="small" style="color:#b9c6cd;margin-top:14px">Ilustrasi kasar struktur biaya kedai di Indonesia, bukan data satu usaha tertentu. Patokan porsi petani: SOAS (±10% harga flat white di Inggris) dan Coffee Barometer 2026 (€0,41 dari €8,06 per kg kopi bubuk di Jerman).</p>
+</div></section>
+
+<style>
+#merek{background:#fbfaf7;color:#1c1712}
+.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin-top:18px}
+.bag{background:#fff;border:1px solid #e6dfd2;border-radius:14px 14px 18px 18px;overflow:hidden;display:flex;flex-direction:column}
+.bag .top{height:14px;background:var(--c)}
+.bag .in{padding:14px 16px 16px}
+.bag h4{font-family:"Young Serif",serif;font-weight:400;font-size:21px;margin:0 0 2px}
+.bag .meta{font-size:13px;color:#7a6a58;margin-bottom:8px}
+.bag p{font-size:14px;margin:0}
+#merek .chips button{color:#1c1712}
+.tip{background:#1c1712;color:#f3ead9;border-radius:18px;padding:20px;margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;font-size:14px}
+.tip b{display:block;color:var(--crema);font-size:15px}
+</style>
+<section class="band" id="merek"><div class="wrap">
+  <div class="k">Rak kopi</div>
+  <h2>Merek beans: dari warisan sampai roaster idealis</h2>
+  <p class="lead">Pilih rak. Dari kopi bubuk legendaris yang jadi teman sarapan, sampai roaster yang nulis nama petani di kantongnya.</p>
+  <div class="chips" id="mkTabs"></div>
+  <div class="shelf" id="shelf"></div>
+  <div class="tip"><div><b>Cek roast date</b>Bukan cuma tanggal kedaluwarsa. Ideal diseduh 1–4 minggu setelah roasting.</div><div><b>Beli biji utuh</b>Bubuk kehilangan aroma dalam hitungan hari. Giling sebelum seduh.</div><div><b>Makin detail, makin jujur</b>Ada region, varietas, proses, ketinggian? Tanda roaster tahu asal kopinya.</div><div><b>Kantong ber-valve</b>Katup satu arah biar CO₂ keluar tapi oksigen ga masuk.</div></div>
+  <p class="small" style="margin-top:12px">Daftar ini contoh merek yang dikenal luas, bukan peringkat atau endorse.</p>
+</div></section>
+
+<style>
+#karier{background:#e8dcc8;color:#241a10}
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:18px}
+.job{background:#fffaf2;border-radius:16px;padding:16px;border:1px solid #d8c6a8}
+.job h4{margin:0 0 4px;font-size:18px}.job .s{font-size:13px;color:#7a6346;margin-top:8px}
+.ladder{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}
+.ladder span{background:#241a10;color:#f3e7d3;padding:8px 13px;border-radius:999px;font-size:14px;font-weight:600}
+.ladder em{font-style:normal;color:#7a6346}
+</style>
+<section class="band" id="karier"><div class="wrap">
+  <div class="k">Kerja di dunia kopi</div>
+  <h2>Karier: bukan cuma barista</h2>
+  <div class="jobs" id="jobs"></div>
+  <h3 style="margin-top:34px">Jalur kompetisi</h3>
+  <div class="ladder"><span>Kompetisi lokal/regional</span><em>→</em><span>Kejuaraan nasional (mis. Indonesia Barista Championship)</span><em>→</em><span>World Barista Championship</span></div>
+  <p>Selain barista, ada juga cabang Brewers Cup (manual brew), Latte Art, Cup Tasters, Coffee in Good Spirits, dan Roasting. Tahun 2024, Mikael Jasin jadi orang Indonesia pertama yang menjuarai World Barista Championship.</p>
+  <h3 style="margin-top:26px">Sertifikasi yang umum</h3>
+  <p><b>SCA Coffee Skills Program</b>: modul Barista, Brewing, Roasting, Green Coffee, dan Sensory, masing-masing level Foundation, Intermediate, Professional. <b>CQI Q Arabica / Q Robusta Grader</b>: lisensi penguji mutu kopi yang dipakai di perdagangan biji.</p>
+</div></section>
+
+<style>
+#roasting{background:var(--roast);color:#f6e6d3;transition:background .4s}
+.rgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:center}
+.bean{width:100%;max-width:330px;margin:auto;display:block}
+.rbig{font-family:"Young Serif",serif;font-size:clamp(34px,5vw,52px);line-height:1}
+.temp{display:flex;gap:22px;flex-wrap:wrap;margin:12px 0}.temp b{display:block;font-size:24px;font-family:"Young Serif",serif;font-weight:400}
+.rscale{display:flex;justify-content:space-between;font-size:12px;opacity:.75}
+#roasting .meter .bar{color:var(--crema)}
+@media(max-width:760px){.rgrid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="roasting"><div class="wrap">
+  <div class="k">Roasting</div>
+  <h2>Geser, lihat bijinya matang</h2>
+  <div class="rgrid">
+    <svg class="bean" viewBox="0 0 200 260" aria-label="Biji kopi"><ellipse id="beanBody" cx="100" cy="130" rx="78" ry="112" fill="#9fb38a"/><path d="M100 24 C70 80 130 150 100 236" stroke="#000" stroke-opacity=".35" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="70" cy="85" rx="18" ry="34" fill="#fff" opacity=".18"/><ellipse id="oil" cx="132" cy="150" rx="10" ry="22" fill="#fff" opacity="0"/></svg>
+    <div>
+      <div class="rbig" id="rName"></div>
+      <div class="temp"><div><span class="small" style="color:inherit;opacity:.7">Suhu biji</span><b id="rTemp"></b></div><div><span class="small" style="color:inherit;opacity:.7">Momen</span><b id="rMoment" style="font-size:18px"></b></div></div>
+      <input type="range" id="rSlider" min="0" max="8" value="4" aria-label="Tingkat roasting">
+      <div class="rscale"><span>Green bean</span><span>Light</span><span>Medium</span><span>Dark</span></div>
+      <p id="rDesc" style="margin-top:14px"></p>
+      <div id="rMeters"></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#simpan{background:#f3e9dc;color:#2a1d12}
+.fresh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:center}
+.fbig{font-family:"Young Serif",serif;font-size:clamp(40px,6vw,64px);line-height:1}
+.fzone{display:flex;height:18px;border-radius:9px;overflow:hidden;margin:8px 0 2px}
+.fzone div{height:100%}
+.dodont{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.dodont div{background:#fffaf2;border-radius:16px;padding:16px;font-size:15px}
+.dodont ul{margin:6px 0 0;padding-left:18px}
+@media(max-width:760px){.fresh,.dodont{grid-template-columns:1fr}}
+</style>
+<section class="band" id="simpan"><div class="wrap">
+  <div class="k">Kesegaran</div>
+  <h2>Umur biji: kapan paling enak?</h2>
+  <p class="lead">Biji baru di-roast justru belum enak, karena masih banyak CO₂ yang bikin ekstraksi nggak rata. Geser jumlah hari sejak roasting.</p>
+  <div class="fresh">
+    <div><div class="small" style="color:#6c5b4b">Hari ke-<b id="fdv">10</b> setelah roasting</div><input type="range" id="fd" min="0" max="90" value="10" aria-label="Hari setelah roasting">
+    <div class="fzone"><div style="flex:4;background:#c9b23a"></div><div style="flex:26;background:#3d8a5a"></div><div style="flex:30;background:#c47a2a"></div><div style="flex:30;background:#8a6a58"></div></div>
+    <div class="rscale" style="display:flex;justify-content:space-between;font-size:12px;color:#6c5b4b"><span>0</span><span>30 hari</span><span>60</span><span>90</span></div></div>
+    <div><div class="fbig" id="fst"></div><p id="fdesc" style="margin-top:10px"></p></div>
+  </div>
+  <div class="dodont"><div><b style="color:#3d8a5a">Lakukan</b><ul><li>Wadah kedap udara, gelap, suhu ruang</li><li>Pakai kantong asli yang ada valve-nya, tekan udaranya keluar</li><li>Beli secukupnya untuk 2–4 minggu</li><li>Kalau mau simpan lama: bagi per porsi, bekukan di freezer, jangan bolak-balik</li></ul></div>
+  <div><b style="color:#b3202c">Hindari</b><ul><li>Kulkas (lembap & menyerap bau makanan)</li><li>Toples kaca bening di dekat jendela</li><li>Menggiling semua sekaligus</li><li>Wadah dekat kompor atau mesin yang panas</li></ul></div></div>
+</div></section>
+
+<style>
+#grind{background:#4a2a18;color:#f6e6d3}
+.gdots{height:120px;display:flex;align-items:center;justify-content:center;gap:var(--gap,6px);flex-wrap:wrap;overflow:hidden;background:rgba(0,0,0,.18);border-radius:16px;padding:12px;margin:14px 0}
+.gdots i{width:var(--s);height:var(--s);background:#c8915a;border-radius:30%;display:block;transform:rotate(var(--r))}
+</style>
+<section class="band" id="grind"><div class="wrap">
+  <div class="k">Gilingan</div>
+  <h2>Ukuran gilingan = kecepatan ekstraksi</h2>
+  <p class="lead">Makin halus, makin luas permukaannya, makin cepat rasa larut. Kontak air yang singkat (espresso) butuh halus; kontak lama (cold brew) butuh kasar.</p>
+  <div class="gdots" id="gDots"></div>
+  <input type="range" id="gSlider" min="0" max="6" value="2" aria-label="Ukuran gilingan">
+  <div class="g2" style="margin-top:8px"><div><h3 id="gName"></h3><p id="gDesc"></p></div><div><div class="k">Cocok untuk</div><div id="gFor" style="font-size:20px;font-family:'Young Serif',serif"></div></div></div>
+</div></section>
+
+<style>
+#seduh{background:#2b1a10;color:#f2e4d2}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:20px}
+.mcard{background:#3a2518;border-radius:18px;padding:18px;border:1px solid #4d3324}
+.mcard h3{font-size:22px;margin-bottom:4px}
+.specs{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;margin:12px 0}.specs dt{opacity:.65}.specs dd{margin:0;font-weight:600}
+.mtype{font-size:12px;font-weight:700;color:var(--crema)}
+</style>
+<section class="band" id="seduh"><div class="wrap">
+  <div class="k">Seduh</div>
+  <h2>Delapan cara bikin kopi</h2>
+  <p class="lead">Semua metode cuma variasi dari empat hal: rasio, suhu air, ukuran gilingan, dan waktu kontak. Patokan SCA buat filter: ±55 g kopi per liter air (sekitar 1:18) dengan air 90–96°C. Banyak barista Indonesia pakai 1:15–1:16 biar lebih nendang.</p>
+  <div class="chips" id="mFilter"></div>
+  <div class="mgrid" id="mGrid"></div>
+</div></section>
+
+<style>
+#alat{background:#dfe2e4;color:#1b1f22}
+#alat .chips button{color:#1b1f22}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-top:16px}
+.tool{background:#f6f7f8;border-radius:16px;padding:16px;border:1px solid #c9ced2}
+.tool h4{margin:0;font-size:18px}
+.tool .meta{font-size:13px;color:#59626a;margin:2px 0 8px}
+.tier{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:#1b1f22;color:#f6f7f8;margin-bottom:8px}
+.tier.t1{background:#3d8a5a}.tier.t2{background:#c47a2a}.tier.t3{background:#b3202c}
+.kit{background:#1b1f22;color:#eef0f1;border-radius:22px;padding:24px;margin-top:34px}
+.kit .chips button{color:#eef0f1}
+.kit ol{margin:12px 0 0;padding-left:22px}.kit li{margin:6px 0}
+</style>
+<section class="band" id="alat"><div class="wrap">
+  <div class="k">Peralatan</div>
+  <h2>Alat & mesin: siapa bikin apa</h2>
+  <p class="lead">Label warna: <b style="color:#3d8a5a">pemula</b>, <b style="color:#c47a2a">hobi serius</b>, <b style="color:#b3202c">kafe/pro</b>.</p>
+  <div class="chips" id="alTabs"></div>
+  <div class="tools" id="tools"></div>
+  <div class="kit"><h3>Bikin starter kit lu</h3><p style="opacity:.8">Mau mulai dari mana?</p><div class="chips" id="kitTabs"></div><div id="kit"></div></div>
+</div></section>
+
+<style>
+#rasio{background:#1a110c;color:#f2e4d2}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:center}
+.field{margin:12px 0}.field label{display:block;font-size:14px;opacity:.8;margin-bottom:4px}
+.num{display:flex;align-items:center;gap:10px}.num input[type=number]{width:110px;padding:10px 12px;border-radius:12px;border:1.5px solid #4d3324;background:#2b1a10;font-size:18px}
+.out{text-align:center;background:#2b1a10;border-radius:22px;padding:28px}
+.out .big{font-family:"Young Serif",serif;font-size:clamp(56px,9vw,96px);line-height:1;color:var(--crema)}
+#rasio .chips button{color:#f2e4d2;font-size:14px;min-height:38px}
+@media(max-width:760px){.calc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="rasio"><div class="wrap">
+  <div class="k">Kalkulator</div>
+  <h2>Hitung air buat seduhan lu</h2>
+  <div class="calc">
+    <div>
+      <div class="chips" id="preset"></div>
+      <div class="field"><label for="cG">Kopi (gram)</label><div class="num"><input type="number" id="cG" value="15" min="1" max="200" step="0.5"><input type="range" id="cGr" min="5" max="60" value="15" step="0.5" aria-label="Gram kopi"></div></div>
+      <div class="field"><label for="cR">Rasio 1 : <b id="cRv">15</b></label><input type="range" id="cR" min="2" max="20" value="15" step="0.5"></div>
+      <div class="field"><label for="cC">Jumlah cangkir</label><div class="num"><input type="number" id="cC" value="1" min="1" max="12"></div></div>
+    </div>
+    <div class="out"><div class="k">Air yang dibutuhkan</div><div class="big" id="cOut">225</div><div>ml (≈ gram) air</div><p class="small" id="cNote" style="color:#b3a28f;margin:14px auto 0"></p></div>
+  </div>
+</div></section>
+
+<style>
+#dokter{background:#22382f;color:#eaf2ec}
+.sym button{color:#eaf2ec}
+.rx{background:#eaf2ec;color:#16251f;border-radius:20px;padding:22px;margin-top:12px}
+.rx ul{margin:8px 0 0;padding-left:20px}
+.extr{display:flex;height:40px;border-radius:12px;overflow:hidden;margin:18px 0 6px;font-size:12px;font-weight:700}
+.extr div{display:flex;align-items:center;justify-content:center;color:#fff;text-align:center}
+</style>
+<section class="band" id="dokter"><div class="wrap">
+  <div class="k">Troubleshooting</div>
+  <h2>Dokter ekstraksi: kopinya kenapa?</h2>
+  <p class="lead">Ekstraksi ideal sekitar 18–22% dari berat bubuk larut ke air. Kurang (under) = asam tajam, asin, tipis. Lebih (over) = pahit, kering, sepet.</p>
+  <div class="extr"><div style="flex:18;background:#c6a43a">Under &lt;18%: asam, asin</div><div style="flex:4;background:#3d8a5a">Ideal 18–22%</div><div style="flex:10;background:#7a2b1e">Over &gt;22%: pahit, sepet</div></div>
+  <div class="chips sym" id="sym"></div>
+  <div class="rx" id="rx"></div>
+</div></section>
+
+<style>
+#minuman{background:#f6efe4;color:#2a1d12}
+.dgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;align-items:center}
+.glass{width:200px;height:280px;margin:auto;border:5px solid #2a1d12;border-top:0;border-radius:0 0 34px 34px;display:flex;flex-direction:column-reverse;overflow:hidden;position:relative;background:#fff}
+.glass div{transition:height .5s;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;text-align:center;overflow:hidden}
+.dlist button{color:#2a1d12;font-size:14px;min-height:40px}
+.lg{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;margin-top:10px}.lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+@media(max-width:760px){.dgrid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="minuman"><div class="wrap">
+  <div class="k">Menu kafe</div>
+  <h2>Isi gelas yang sebenarnya</h2>
+  <p class="lead">Cappuccino, latte, flat white: bahannya sama, bedanya cuma proporsi espresso, susu, dan foam. Pilih minumannya.</p>
+  <div class="dgrid"><div><div class="glass" id="glass"></div><div class="lg" id="lg"></div></div>
+  <div><div class="chips dlist" id="dList"></div><h3 id="dName"></h3><p id="dDesc"></p><p class="small" id="dSize" style="color:#6c5b4b"></p></div></div>
+</div></section>
+
+<style>
+#latteart{background:#6b3b21;color:#f6e6d3}
+#latteart .chips button{color:#f6e6d3}
+.la{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;align-items:center}
+.la svg{width:100%;max-width:300px;display:block;margin:auto}
+.la ol{padding-left:22px;margin:0}.la li{margin:8px 0}
+.milk{background:rgba(0,0,0,.18);border-radius:18px;padding:18px;margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;font-size:15px}
+.milk b{display:block;color:var(--crema)}
+@media(max-width:760px){.la{grid-template-columns:1fr}}
+</style>
+<section class="band" id="latteart"><div class="wrap">
+  <div class="k">Seni di atas crema</div>
+  <h2>Latte art dasar</h2>
+  <p class="lead">Semua pola dimulai dari dua hal: susu dengan microfoam halus seperti cat, dan espresso dengan crema yang segar.</p>
+  <div class="chips" id="laTabs"></div>
+  <div class="la"><svg viewBox="0 0 200 200" id="laSvg" role="img" aria-label="Pola latte art"></svg><div><h3 id="laName"></h3><ol id="laSteps"></ol></div></div>
+  <div class="milk"><div><b>Suhu susu</b>55–65°C. Lebih dari itu manisnya hilang dan foam pecah.</div><div><b>Stretching</b>Ujung steam wand dekat permukaan sampai terdengar “cis-cis”, cuma 3–5 detik.</div><div><b>Texturing</b>Masukkan ujung wand sedikit lebih dalam, bikin pusaran sampai susu mengilap.</div><div><b>Sebelum tuang</b>Ketuk pitcher ke meja & putar-putar biar foam menyatu, nggak ada gelembung besar.</div></div>
+</div></section>
+
+<style>
+#dunia{background:#f3c94f;color:#2a1d0c}
+#dunia .chips button{color:#2a1d0c}
+.stamps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:16px}
+.stamp{background:#fffaf0;border:2px dashed #2a1d0c;border-radius:14px;padding:16px;transition:transform .3s,box-shadow .3s}
+.stamp.hit{transform:scale(1.03);box-shadow:0 0 0 4px #b3202c}
+.stamp .ctry{font-size:12px;font-weight:700;color:#b3202c}
+.stamp h4{font-family:"Young Serif",serif;font-weight:400;font-size:22px;margin:2px 0 6px}
+.stamp p{font-size:14px;margin:0}
+.stamp .fun{font-size:13px;color:#6b5a3a;margin-top:8px}
+.rnd{background:#2a1d0c!important;color:#f3c94f!important;border-color:#2a1d0c!important}
+</style>
+<section class="band" id="dunia"><div class="wrap">
+  <div class="k">Paspor kopi</div>
+  <h2>Ngopi keliling dunia</h2>
+  <p class="lead">Tiap negara punya cara sendiri: ada yang pakai telur, keju, arang, sampai rempah. Filter per benua atau tekan Acak.</p>
+  <div class="chips" id="duTabs"></div>
+  <div class="stamps" id="stamps"></div>
+</div></section>
+
+<style>
+#resep{background:#fbf7ef;color:#22170f}
+.rgrid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:18px}
+.rcard{background:#fff;border:1px solid #eadfcd;border-radius:18px;padding:18px;border-top:6px solid var(--c)}
+.rcard h4{font-family:"Young Serif",serif;font-weight:400;font-size:22px;margin:0 0 4px}
+.rcard ul{padding-left:18px;margin:8px 0;font-size:14px}
+.rcard details{font-size:14px}.rcard summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.rcard ol{padding-left:18px;margin:4px 0}
+</style>
+<section class="band" id="resep"><div class="wrap">
+  <div class="k">Eksperimen di rumah</div>
+  <h2>Resep signature yang gampang ditiru</h2>
+  <p class="lead">Bahan ada di supermarket. Tap “cara bikin” buat lihat langkahnya.</p>
+  <div class="rgrid2" id="rgrid"></div>
+</div></section>
+
+<style>
+#pairing{background:#2b1a10;color:#f2e4d2}
+#pairing .chips button{color:#f2e4d2}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:14px}
+.pair div{background:#3a2518;border-radius:16px;padding:14px 16px;font-size:14px}
+.pair b{display:block;font-size:17px;margin-bottom:2px}
+.pair .tag2{font-size:12px;color:var(--crema);font-weight:700}
+</style>
+<section class="band" id="pairing"><div class="wrap">
+  <div class="k">Teman ngopi</div>
+  <h2>Pairing kopi & makanan</h2>
+  <p class="lead">Dua prinsip: <b>selaras</b> (cokelat ketemu cokelat) atau <b>kontras</b> (asam segar memotong manis-lemak). Pilih karakter kopinya.</p>
+  <div class="chips" id="paTabs"></div>
+  <p id="paIntro" style="margin-top:6px"></p>
+  <div class="pair" id="pair"></div>
+</div></section>
+
+<style>
+#cupping{background:#fbf7ef;color:#22170f}
+.wheel svg{width:100%;max-width:420px;display:block;margin:auto}
+.wheel path{cursor:pointer;stroke:#fbf7ef;stroke-width:2}
+.wheel path:hover{opacity:.85}
+.cform .meter{grid-template-columns:150px 1fr 40px}
+.cform input[type=range]{height:32px}
+.score{font-family:"Young Serif",serif;font-size:64px;line-height:1;color:var(--cherry)}
+</style>
+<section class="band" id="cupping"><div class="wrap">
+  <div class="k">Lidah</div>
+  <h2>Belajar mencicip seperti Q-grader</h2>
+  <div class="g2">
+    <div class="wheel"><h3>Roda rasa (sederhana)</h3><p class="small">Klik irisan buat lihat turunan rasanya. Mulai dari kategori besar dulu; "fruity" lebih gampang dikenali daripada langsung nebak "lychee".</p><svg viewBox="-160 -160 320 320" id="wheel" role="img" aria-label="Roda rasa kopi"></svg><div class="card" id="wInfo" style="margin-top:14px"></div></div>
+    <div class="cform"><h3>Coba isi form cupping</h3><p class="small">Versi sederhana dari form klasik SCA. Uniformity, clean cup, dan sweetness dianggap sempurna (10). Total 80+ berarti specialty.</p><div id="cForm"></div>
+      <div style="display:flex;gap:18px;align-items:end;margin-top:14px"><div class="score" id="cScore">80</div><div id="cGrade" style="font-weight:700;padding-bottom:8px"></div></div>
+      <h3 style="margin-top:26px">Kosakata wajib</h3><div id="attr"></div></div>
+  </div>
+</div></section>
+
+<style>
+#kafein{background:#1f2a2e;color:#e7eef0}
+.kgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:26px;align-items:start}
+.krow{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px}
+.krow small{display:block;color:#9fb0b6}
+.kctl{display:flex;align-items:center;gap:6px}
+.kctl button{width:44px;padding:0;color:#e7eef0;font-size:20px}
+.kctl b{min-width:22px;text-align:center}
+.ktot{background:#2b393e;border-radius:22px;padding:22px;position:sticky;top:90px}
+.ktot .big{font-family:"Young Serif",serif;font-size:clamp(48px,8vw,80px);line-height:1}
+.kmeter{height:16px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden;margin:12px 0 6px}.kmeter i{display:block;height:100%;transition:width .4s,background .4s}
+@media(max-width:760px){.kgrid{grid-template-columns:1fr}.ktot{position:static}}
+</style>
+<section class="band" id="kafein"><div class="wrap">
+  <div class="k">Takaran</div>
+  <h2>Hari ini udah berapa miligram kafein?</h2>
+  <p class="lead">Tambahin minuman yang lu minum hari ini. Patokan umum: untuk orang dewasa sehat, sampai sekitar 400 mg per hari biasanya dianggap aman. Ibu hamil, anak, dan yang punya kondisi tertentu sebaiknya jauh lebih sedikit; tanya dokter.</p>
+  <div class="kgrid"><div id="klist"></div>
+  <div class="ktot"><div class="k">Total perkiraan</div><div class="big" id="ktv">0</div><div>mg kafein</div><div class="kmeter"><i id="kbar"></i></div><p id="kmsg" style="margin:8px 0 0"></p><button id="kreset" style="color:#e7eef0;margin-top:12px">Reset</button></div></div>
+  <p class="small" style="color:#9fb0b6;margin-top:14px">Angka adalah perkiraan rata-rata; kafein nyata tergantung biji (Robusta ±2× Arabika), dosis, dan cara seduh.</p>
+</div></section>
+
+<style>
+#hpp{background:#1a110c;color:#f2e4d2}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:26px;align-items:start}
+.hf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.hf label{display:block;font-size:13px;opacity:.75;margin-bottom:4px}
+.hf input{width:100%;padding:11px 12px;border-radius:12px;border:1.5px solid #4d3324;background:#2b1a10;font-size:16px}
+#hpp .chips button{color:#f2e4d2;font-size:14px}
+.hout{background:#2b1a10;border-radius:22px;padding:22px}
+.hout .big{font-family:"Young Serif",serif;font-size:clamp(44px,7vw,72px);line-height:1;color:var(--crema)}
+.hl{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid #3a2518;font-size:14px}
+.hl b{white-space:nowrap}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="hpp"><div class="wrap">
+  <div class="k">Buat yang mau buka kedai</div>
+  <h2>Kalkulator HPP per gelas</h2>
+  <p class="lead">Masukin harga bahan, nanti keluar modal per gelas dan saran harga jual. Angka awal cuma contoh; ganti dengan harga belanja lu sendiri. Input lu kesimpan di browser.</p>
+  <div class="chips" id="hpTabs"></div>
+  <div class="hgrid"><div class="hf" id="hf"></div>
+  <div class="hout"><div class="k">HPP bahan per gelas</div><div class="big" id="hpv"></div><div id="hpl" style="margin-top:12px"></div>
+  <div style="margin-top:16px"><label for="fc" class="small" style="color:#b3a28f">Target food cost: <b id="fcv">30</b>% dari harga jual</label><input type="range" id="fc" min="15" max="50" value="30"></div>
+  <div class="hl" style="font-size:16px"><span>Saran harga jual</span><b id="hsell"></b></div><div class="hl"><span>Margin kotor per gelas</span><b id="hgm"></b></div>
+  <p class="small" style="color:#b3a28f;margin:10px 0 0">HPP di sini baru bahan + kemasan + overhead per gelas yang lu isi. Sewa, gaji, dan listrik bulanan dibagi rata ke perkiraan gelas terjual per bulan.</p></div></div>
+</div></section>
+
+<style>
+#kuis{background:var(--crema);color:#1a110c}
+.qbox{background:#fff8ec;border-radius:22px;padding:24px;max-width:720px}
+.qopts{display:grid;gap:10px;margin:16px 0}
+.qopts button{text-align:left;border-radius:14px;color:#1a110c;border-color:#d8c1a0}
+.qopts button.ok{background:#2f7a4c;color:#fff;border-color:#2f7a4c}.qopts button.no{background:#b3202c;color:#fff;border-color:#b3202c}
+.qbtn{background:#1a110c;color:#fff8ec;border-color:#1a110c}
+</style>
+<section class="band" id="kuis"><div class="wrap">
+  <div class="k">Ujian</div>
+  <h2>Udah nyantol belum?</h2>
+  <div class="qbox" id="qbox"></div>
+</div></section>
+
+<style>
+#glosarium{background:var(--bg);color:var(--ink)}
+#gq{width:100%;max-width:420px;padding:12px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-size:16px}
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:4px 28px;margin-top:18px}
+.gl div{padding:10px 0;border-bottom:1px solid var(--line)}.gl b{display:block}
+footer{background:var(--esp);color:#b3a28f;padding:28px max(5vw,16px);font-size:13px}
+</style>
+<section class="band" id="glosarium"><div class="wrap">
+  <div class="k">Kamus</div>
+  <h2>Glosarium barista</h2>
+  <input id="gq" type="search" placeholder="Cari istilah…" aria-label="Cari istilah">
+  <div class="gl" id="gl"></div>
+</div></section>
+
+<style>
+footer{background:var(--esp);color:#cdbca8;padding:clamp(36px,5vw,64px) max(5vw,16px) 28px;font-size:14px}
+footer .fg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr);gap:32px}
+footer h3{color:#f2e4d2;font-size:22px}
+footer a{color:var(--crema)}
+footer ul{margin:0;padding-left:18px}footer li{margin:5px 0}
+.credit{margin-top:34px;padding-top:18px;border-top:1px solid #3a2518;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center}
+.credit b{font-family:"Young Serif",serif;font-weight:400;font-size:24px;color:#f2e4d2}
+@media(max-width:760px){footer .fg{grid-template-columns:1fr}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:999px;font-weight:600;z-index:99;transition:transform .3s;max-width:90vw;text-align:center}
+.toast.show{transform:translateX(-50%) translateY(0)}
+</style>
+<footer id="sumber"><div class="wrap">
+  <div class="fg">
+    <div><h3>Catatan</h3>
+      <p>Angka seduh mengacu ke panduan umum Specialty Coffee Association (SCA). Rentang ketinggian adalah kisaran umum per region dan bisa beda per kebun.</p>
+      <p>Tahun berdiri merek dan beberapa cerita asal nama minuman (Americano, Sanger, Kaldi) adalah versi populer yang beredar, bukan catatan sejarah yang pasti.</p>
+      <p>Rincian biaya di bab “Ke mana uangnya?” dan angka awal kalkulator HPP adalah ilustrasi, bukan data satu usaha. Daftar merek dan alat adalah contoh, bukan peringkat atau endorse.</p>
+      <p>Progres belajar dan isian kalkulator cuma tersimpan di browser lu sendiri.</p></div>
+    <div><h3>Sumber data</h3><ul>
+      <li>USDA Foreign Agricultural Service: <a href="https://www.fas.usda.gov/data/indonesia-coffee-annual-8">Indonesia Coffee Annual</a> & laporan semi-annual 2024–2025</li>
+      <li>Katadata Databoks (olahan data USDA & BPS): <a href="https://databoks.katadata.co.id/en/agroindustry/statistics/6861f215ec541/indonesia-enters-the-list-of-the-worlds-largest-coffee-producers-20242025">produsen kopi dunia 2024/25</a>, <a href="https://databoks.katadata.co.id/en/agroindustry/multiple/669e9045e017a/luas-tanaman-kopi-menurut-provinsi">luas tanaman kopi per provinsi</a></li>
+      <li>BPS via <a href="https://www.antaranews.com/berita/4864081/bps-ekspor-kopi-indonesia-meningkat-7633-persen-pada-2024">Antara: ekspor kopi Indonesia 2024</a></li>
+      <li>Daily Coffee News: <a href="https://dailycoffeenews.com/2026/01/06/indonesia-coffee-report-robusta-booming-as-demand-builds/">proyeksi Indonesia 2025/26</a></li>
+      <li>Best of Panama 2024–2025: <a href="https://www.gcrmag.com/best-of-panama-auction-sees-world-record-price">GCR</a>, <a href="https://perfectdailygrind.com/2025/08/roasting-at-coffee-competitions-auctions/">Perfect Daily Grind</a>, <a href="https://freshcup.com/record-breaking-panama-gesha-stirs-praise-and-criticism-at-auction/">Fresh Cup</a></li>
+      <li>Rantai nilai: <a href="https://www.soas.ac.uk/about/blogs/hidden-cost-your-ps4-coffee-explained-soas-economist">SOAS</a>, Coffee Barometer 2026, <a href="https://idhsustainabletrade.com/uploaded/2024/06/The-Grounds-for-Sharing_A-Study-of-Value-Distribution-in-the-Coffee-Industry.pdf">IDH: The Grounds for Sharing</a></li>
+      <li>Java Frinsa Estate: <a href="https://www.ipb.ac.id/?p=71201">IPB</a>, <a href="https://kompas.id/baca/english/2018/05/28/best-coffee-with-flavor-of-happiness/">Kompas</a></li>
+      <li>Varietas: katalog World Coffee Research</li>
+    </ul></div>
+  </div>
+  <div class="credit"><div><span class="small" style="color:#a8957f">Dibuat oleh</span><br><b>Pakis 1919</b></div><div>Kopi 101 · Dari kebun ke cangkir · 2026</div></div>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/jsvectormap@1.6.0/dist/jsvectormap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsvectormap@1.6.0/dist/maps/world.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const meter=(l,v,max=5,txt)=>`<div class="meter"><span>${l}</span><div class="bar"><i style="width:${v/max*100}%"></i></div><span>${txt??v+"/"+max}</span></div>`;
+
+/* hero */
+{const L=[[90,95,-30],[150,140,20],[210,180,-25],[260,240,25],[310,300,-20],[120,80,40],[340,360,30]];
+$("#leaves").innerHTML=L.map(([x,y,r],i)=>`<path d="M0 0 C30 -40 90 -40 120 0 C90 40 30 40 0 0Z" fill="url(#lf)" transform="translate(${x} ${y}) rotate(${r+(i%2?160:-20)}) scale(.9)"/><path d="M0 0 L118 0" stroke="#1d4d2c" stroke-width="2" transform="translate(${x} ${y}) rotate(${r+(i%2?160:-20)}) scale(.9)"/>`).join("");
+const C=["#6aa84f","#8fb54a","#c9b23a","#e0862f","#d2432f","#b3202c","#8e1622","#b3202c","#d2432f","#6aa84f"];
+const P=[[118,128],[136,118],[150,138],[176,160],[190,148],[200,170],[232,214],[250,202],[262,224],[280,250]];
+$("#cherries").innerHTML=P.map(([x,y],i)=>`<g><ellipse cx="${x}" cy="${y}" rx="15" ry="17" fill="${C[i]}"/><ellipse cx="${x}" cy="${y}" rx="15" ry="17" fill="url(#cg)"/><circle cx="${x+2}" cy="${y+13}" r="2.5" fill="#000" opacity=".25"/></g>`).join("");}
+
+/* nav */
+{const links=[...document.querySelectorAll("#navs a")],secs=links.map(a=>$(a.getAttribute("href")));
+const onS=()=>{const h=document.documentElement;$("#prog").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";
+let cur=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<160)cur=i});links.forEach((a,i)=>a.classList.toggle("act",i===cur&&window.scrollY>300))};
+addEventListener("scroll",onS,{passive:true});onS();}
+
+/* species */
+const SP=[
+{n:"Arabika",l:"Coffea arabica",alt:"1.000–2.200 mdpl",kaf:"1,2–1,5%",kr:"44 (tetraploid, bisa menyerbuk sendiri)",kar:"Asam cerah, aroma kompleks, manis",share:60,ac:4.5,bo:3,bi:2,res:1.5,d:"Asal dataran tinggi Ethiopia barat daya & Sudan Selatan. Hasil persilangan alami C. canephora × C. eugenioides. Rewel: butuh suhu sejuk 15–24°C dan rentan karat daun, tapi rasanya paling kompleks. Hampir semua kopi spesialti adalah Arabika."},
+{n:"Robusta",l:"Coffea canephora",alt:"0–800 mdpl",kaf:"2,2–2,7%",kr:"22 (diploid, wajib serbuk silang)",kar:"Pahit tegas, cokelat, kacang, body tebal",share:38,ac:1.5,bo:4.5,bi:4.5,res:4.5,d:"Asal Afrika Tengah & Barat. Tahan panas, tahan penyakit, panen lebih banyak. Kafein dua kali Arabika (kafein itu pestisida alami tanaman). Tulang punggung kopi instan & blend espresso. Indonesia termasuk produsen Robusta terbesar dunia. Sekarang ada gerakan <b>fine robusta</b>: petik merah + proses rapi, hasilnya manis dan bersih."},
+{n:"Liberika",l:"Coffea liberica",alt:"0–600 mdpl",kaf:"1,2–1,5%",kr:"22",kar:"Nangka, smoky, kayu, unik",share:1.5,ac:2.5,bo:4,bi:3,res:4,d:"Pohonnya tinggi sampai 10+ m, buah & biji besar, bentuk biji asimetris. Tahan di lahan gambut dekat permukaan laut. Di Indonesia terkenal Liberika Tungkal Komposit (Jambi) dan Liberika Meranti (Riau). Di Filipina dikenal sebagai Barako."},
+{n:"Excelsa",l:"C. liberica var. dewevrei",alt:"500–1.000 mdpl",kaf:"±1%",kr:"22",kar:"Tart, buah gelap, tropis, sedikit asam",share:.5,ac:3.5,bo:3,bi:2.5,res:4,d:"Dulu dianggap spesies sendiri, kini diklasifikasikan sebagai varietas Liberika. Tahan kering & penyakit. Di Jawa Timur ada sentra Excelsa di Wonosalam, Jombang. Sering dipakai untuk menambah kompleksitas blend."},
+{n:"Stenophylla",l:"Coffea stenophylla",alt:"Dataran rendah, suhu lebih panas",kaf:"Mirip Arabika",kr:"22",kar:"Mirip Arabika berkualitas: manis, floral",share:0,ac:4,bo:3,bi:2,res:3.5,d:"Spesies dari Sierra Leone yang sempat dianggap punah lalu ditemukan lagi. Riset tahun 2021 menunjukkan rasanya mirip Arabika tapi tahan suhu rata-rata ±6°C lebih tinggi. Calon penyelamat kopi enak di era pemanasan global. Belum diproduksi komersial skala besar."}];
+let spI=0;
+const spR=()=>{$("#spTabs").innerHTML=SP.map((s,i)=>`<button class="${i===spI?"on":""}" data-i="${i}"><span>${s.n}</span></button>`).join("");
+const s=SP[spI];$("#spDetail").innerHTML=`<div class="g2"><div><h3>${s.n} <i style="font-family:Plus Jakarta Sans;font-size:15px;opacity:.7">${s.l}</i></h3><p>${s.d}</p></div><div>${meter("Acidity",s.ac)}${meter("Body",s.bo)}${meter("Pahit",s.bi)}${meter("Tahan penyakit",s.res)}${meter("Porsi pasar",s.share,100,s.share?"±"+s.share+"%":"riset")}</div></div>`};
+$("#spTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){spI=+b.dataset.i;spR()}});spR();
+$("#spTable").innerHTML=SP.map(s=>`<tr><td data-l="Spesies"><b>${s.n}</b></td><td data-l="Ketinggian">${s.alt}</td><td data-l="Kafein">${s.kaf}</td><td data-l="Kromosom">${s.kr}</td><td data-l="Karakter">${s.kar}</td></tr>`).join("");
+
+/* varieties */
+const GR={typ:["Typica","#3b7d8c"],bou:["Bourbon","#b3202c"],sil:["Silangan Typica × Bourbon","#c47a2a"],eth:["Landrace Ethiopia","#7b4fa0"],hyb:["Hybrid tahan karat","#2f7a4c"],oth:["Robusta & lainnya","#5b3a22"]};
+const V=[
+["Typica","typ","Yaman → Jawa (1696) → Karibia & Amerika","1.200–2.000","Bersih, manis, body lembut, floral halus","Rentan karat daun & hama","Rendah","Leluhur sebagian besar Arabika di Asia & Amerika. Pohon yang dibawa Belanda ke Jawa lalu ke Amsterdam jadi induk kopi di Amerika Latin. Seleksi lokalnya ada di mana-mana: Blue Mountain, Kona, Typica Toraja."],
+["Bourbon","bou","Pulau Bourbon (kini Réunion), abad ke-18","1.200–2.000","Manis karamel, acidity cerah, kompleks","Rentan karat","Sedang, lebih tinggi dari Typica","Dibawa Prancis dari Yaman ke Pulau Bourbon. Varian warnanya: Red, Yellow, Orange Bourbon. Banyak kopi Rwanda & Burundi masih Bourbon."],
+["Caturra","bou","Mutasi kerdil Bourbon, Brasil (awal 1900-an)","1.000–1.800","Acidity cerah, body sedang","Rentan karat","Tinggi (pohon pendek, bisa ditanam rapat)","Mutasi alami yang bikin pohon pendek. Tulang punggung kebun Kolombia & Amerika Tengah sebelum era hybrid."],
+["Villa Sarchi","bou","Mutasi kerdil Bourbon, Kosta Rika","1.200–1.800","Fruity, acidity tinggi","Tahan angin, rentan karat","Sedang","Induk dari Sarchimor saat disilangkan dengan Timor Hybrid."],
+["Pacas","bou","Mutasi kerdil Bourbon, El Salvador (1949)","1.000–1.600","Manis, lembut","Tahan angin & kering","Sedang","Ditemukan di kebun keluarga Pacas. Induk Pacamara."],
+["SL28","bou","Scott Laboratories, Kenya (1930-an)","1.400–2.000","Blackcurrant, tomat, juicy","Tahan kering, rentan karat & CBD","Sedang","Diseleksi dari pohon tahan kering asal Tanzania. Sumber rasa “Kenya banget” yang jus dan asam berry."],
+["SL34","typ","Scott Laboratories, Kenya","1.400–2.000","Body tebal, acidity bersih","Tahan curah hujan tinggi","Tinggi","Seleksi dari kebun misi Prancis di Kenya; riset genetik menunjukkan kerabat Typica. Sering ditanam bareng SL28."],
+["Maragogype","typ","Mutasi Typica, Brasil (1870)","1.000–1.700","Lembut, floral, kadang tipis","Rentan","Rendah","Dijuluki “elephant bean” karena bijinya raksasa. Induk Pacamara & Maracaturra."],
+["Mundo Novo","sil","Silangan alami Typica (Sumatra) × Red Bourbon, Brasil (1940-an)","900–1.400","Cokelat, kacang, low acid","Tahan & kuat","Tinggi","Nama artinya “dunia baru”. Salah satu varietas paling luas di Brasil."],
+["Catuai","sil","Mundo Novo × Caturra, IAC Brasil","900–1.700","Manis, kacang, acidity sedang","Tahan angin, rentan karat","Sangat tinggi","Pohon pendek, buah kuat nempel di ranting (ga gampang rontok). Raja Brasil & Amerika Tengah."],
+["Pacamara","sil","Pacas × Maragogype, El Salvador (1958)","1.200–1.800","Kompleks, herbal, tropis, floral","Rentan","Sedang","Biji besar, rasa ekspresif. Sering menang di Cup of Excellence El Salvador & Guatemala."],
+["Laurina (Bourbon Pointu)","bou","Mutasi Bourbon, Réunion","1.000–1.500","Lembut, manis, rendah pahit","Rentan & lemah","Rendah","Kafeinnya kira-kira setengah Arabika biasa. Langka, mahal, dan lagi dicari lagi oleh roaster Jepang & Eropa."],
+["Gesha / Geisha","eth","Hutan Gori Gesha, Ethiopia barat daya → Kenya → CATIE Kosta Rika → Panama","1.500–2.000","Melati, bergamot, teh, peach, sangat bersih","Cukup toleran karat, produktivitas rendah","Rendah","Dikoleksi dari hutan Ethiopia tahun 1930-an, sempat ditanam di Panama sebagai pohon tahan penyakit yang hasilnya “biasa saja”. Tahun 2004 Hacienda La Esmeralda memisahkan lot Gesha dan rasanya mengguncang dunia. Sekarang ditanam juga di Kolombia, Ethiopia (Gesha Village), sampai Indonesia."],
+["Ethiopian Landrace","eth","Ethiopia (ribuan varietas liar & lokal)","1.500–2.300","Floral, citrus, berry, teh","Beragam","Beragam","Ethiopia adalah pusat keragaman genetik Arabika. Di label sering ditulis “heirloom”, istilah payung untuk ribuan tipe lokal yang belum dipetakan."],
+["74110 / 74112","eth","Seleksi JARC, Ethiopia (1974)","1.700–2.200","Floral, lemon, teh","Tahan Coffee Berry Disease","Sedang","Diseleksi pemerintah Ethiopia untuk melawan penyakit buah. Mendominasi Yirgacheffe & Guji."],
+["Wush Wush","eth","Landrace Ethiopia, populer di Kolombia","1.600–2.000","Buah merah, anggur, floral","Sedang","Rendah","Dibawa ke Kolombia dan jadi favorit kompetisi barista."],
+["Sidra","eth","Ekuador","1.600–2.100","Floral, stone fruit, teh","Sedang","Sedang","Awalnya diduga Bourbon × Typica; riset genetik menunjukkan kerabat landrace Ethiopia. Sering dipakai juara barista dunia."],
+["Pink Bourbon","eth","Huila, Kolombia","1.600–2.000","Floral, citrus, manis, mirip Gesha","Sedang","Sedang","Buah berwarna pink-oranye. Meski namanya Bourbon, uji genetik menunjukkan garis Ethiopia. Lagi naik daun di kalangan specialty."],
+["Timor Hybrid (Tim Tim)","hyb","Silangan alami Arabika × Robusta di Timor (1920-an)","700–1.500","Body tebal, herbal, kurang kompleks","Sangat tahan karat","Tinggi","Penemuan paling penting abad ke-20 di dunia kopi: sumber gen tahan karat untuk hampir semua varietas modern."],
+["Catimor","hyb","Caturra × Timor Hybrid, CIFC Portugal (1959)","700–1.500","Bervariasi, bisa sepet di ketinggian rendah","Tahan karat","Sangat tinggi","Menyebar luas di Asia. Di Indonesia turunannya antara lain Ateng (Aceh Tengah) dan Andungsari."],
+["Sigararutang","hyb","Sumatra Utara (1988), keturunan Timor Hybrid","1.000–1.600","Manis, fruity, body sedang","Tahan karat","Sangat tinggi, cepat berbuah","Namanya dari bahasa Batak: kira-kira “pembayar utang”, karena cepat berbuah. Salah satu varietas paling banyak ditanam petani Sumatra & Jawa Barat."],
+["Ateng Super","hyb","Aceh Tengah, tipe Catimor","1.100–1.600","Fruity, cokelat, bisa sangat eksploratif","Tahan karat","Tinggi","Andalan petani Gayo; diproses eksperimental pun bisa menghasilkan passion fruit & mangga."],
+["S795","hyb","India (1940-an), S288 × Kent","1.000–1.600","Cokelat, rempah, manis","Cukup tahan karat (gen Liberika)","Tinggi","Banyak ditanam di Jawa Timur, Bali (Kintamani), dan Flores. Di Indonesia sering disebut Jember atau Lini S."],
+["Sarchimor","hyb","Villa Sarchi × Timor Hybrid","900–1.600","Cukup bersih, acidity sedang","Tahan karat","Tinggi","Induk banyak varietas modern Amerika Latin: Parainema, Marsellesa, Obatá."],
+["Castillo","hyb","Cenicafé, Kolombia (2005)","1.200–2.000","Bersih, citrus, body sedang","Tahan karat","Tinggi","Varietas nasional Kolombia hasil pemuliaan bertahun-tahun; menyelamatkan produksi saat wabah karat 2008–2011."],
+["Ruiru 11 & Batian","hyb","Kenya (1985 & 2010)","1.400–2.000","Mirip SL28 di Batian, Ruiru lebih sederhana","Tahan karat & CBD","Tinggi","Jawaban Kenya terhadap penyakit buah. Batian dikembangkan biar rasanya setara SL28."],
+["Centroamericano H1 & Starmaya","hyb","F1 hybrid, kolaborasi WCR/CIRAD","800–1.600","Bersih, manis, mendekati Gesha di ketinggian ideal","Tahan karat, tahan panas","Sangat tinggi","Generasi baru: silangan induk Amerika Tengah × landrace Ethiopia. Contoh arah riset kopi tahan iklim."],
+["Klon Robusta (BP42, BP358, SA237)","oth","Puslitkoka Jember, Indonesia","0–800","Cokelat, kacang, pahit","Kuat","Sangat tinggi","Robusta diperbanyak lewat klon (setek/sambung) karena wajib serbuk silang. Petani biasanya menanam campuran beberapa klon."],
+["Liberika Tungkal Komposit","oth","Tanjung Jabung Barat, Jambi","0–100","Nangka, gula, smoky","Tahan gambut & genangan","Sedang","Varietas Liberika yang dilepas resmi untuk lahan gambut."]];
+let vF="all";
+const vR=()=>{const q=$("#vSearch").value.toLowerCase();
+$("#vFilter").innerHTML=[["all",["Semua","#eef3e6"]],...Object.entries(GR)].map(([k,[n]])=>`<button class="${vF===k?"on":""}" data-k="${k}" style="color:#eef3e6"><span>${n}</span></button>`).join("");
+$("#vGrid").innerHTML=V.map((v,i)=>[v,i]).filter(([v])=>(vF==="all"||v[1]===vF)&&(v.join(" ").toLowerCase().includes(q))).map(([v,i])=>`<button class="vcard" data-i="${i}"><span class="tag" style="background:${GR[v[1]][1]}">${GR[v[1]][0]}</span><h4>${v[0]}</h4><div class="small" style="color:#4b5a4e">${v[2]}</div><div style="margin-top:8px;font-size:14px">⛰ ${v[3]} mdpl</div><div style="font-size:14px">${v[4]}</div></button>`).join("")||`<p>Ga ketemu. Coba kata lain.</p>`};
+$("#vFilter").addEventListener("click",e=>{const b=e.target.closest("button");if(b){vF=b.dataset.k;vR()}});
+$("#vSearch").addEventListener("input",vR);
+$("#vGrid").addEventListener("click",e=>{const b=e.target.closest(".vcard");if(!b)return;const v=V[+b.dataset.i];
+$("#vBox").innerHTML=`<span class="tag" style="background:${GR[v[1]][1]}">${GR[v[1]][0]}</span><h3 style="font-size:30px;margin-top:8px">${v[0]}</h3><dl class="dl"><dt>Asal</dt><dd>${v[2]}</dd><dt>Ketinggian</dt><dd>${v[3]} mdpl</dd><dt>Rasa</dt><dd>${v[4]}</dd><dt>Ketahanan</dt><dd>${v[5]}</dd><dt>Produktivitas</dt><dd>${v[6]}</dd></dl><p>${v[7]}</p><button id="vClose" style="color:#1d2a20">Tutup</button>`;
+$("#vModal").classList.add("show");$("#vClose").focus()});
+$("#vModal").addEventListener("click",e=>{if(e.target.id==="vModal"||e.target.id==="vClose")$("#vModal").classList.remove("show")});
+addEventListener("keydown",e=>{if(e.key==="Escape")$("#vModal").classList.remove("show")});
+vR();
+
+/* regions */
+const R=[
+["Yirgacheffe","Ethiopia","ET","af",6.16,38.2,1700,2200,"Landrace, 74110, 74112","Washed, Natural","Melati, bergamot, lemon, teh","Ikon kopi floral dunia. Ditanam petani kecil di kebun pekarangan, dikumpulkan di washing station."],
+["Guji","Ethiopia","ET","af",5.6,38.9,1800,2300,"Landrace, 74110","Natural, Washed","Blueberry, stroberi, peach","Natural Guji jadi patokan rasa “berry bomb”."],
+["Sidama","Ethiopia","ET","af",6.75,38.45,1500,2200,"Landrace, 74110","Washed, Natural, Honey","Jeruk, stone fruit, teh hitam","Banyak lot juara Cup of Excellence Ethiopia datang dari Sidama, lengkap dengan nama petaninya."],
+["Bench Maji (hutan Gesha)","Ethiopia","ET","af",7.0,35.3,1800,2100,"Gesha liar, landrace","Washed, Natural","Melati, mawar, peach","Rumah asal Gesha. Gesha Village ditanam dari benih hutan sekitarnya."],
+["Harrar","Ethiopia","ET","af",9.31,42.12,1500,2100,"Longberry, Shortberry","Natural","Blueberry, anggur, rempah","Tradisi kopi natural tertua, dijemur di iklim kering timur Ethiopia."],
+["Haraz","Yaman","YE","af",15.1,43.6,1500,2500,"Udaini, Dawairi, Tuffahi","Natural","Kismis, cokelat, rempah","Pelabuhan Mocha di Yaman asal kata “mocha”. Kopi tumbuh di teras-teras batu kuno."],
+["Nyeri","Kenya","KE","af",-0.42,36.95,1600,2000,"SL28, SL34, Ruiru 11, Batian","Washed (fermentasi ganda)","Blackcurrant, tomat, grapefruit","Diproses di ‘factory’ milik koperasi lalu dijual lewat lelang Nairobi."],
+["Mt. Elgon (Bugisu)","Uganda","UG","af",1.13,34.5,1600,2300,"SL14, SL28, Nyasaland","Washed, Natural","Cokelat, buah merah","Arabika di lereng gunung; dataran rendah Uganda adalah raksasa Robusta."],
+["Kilimanjaro","Tanzania","TZ","af",-3.2,37.3,1200,1800,"Bourbon, Kent, N39","Washed","Jeruk, blackcurrant","Terkenal dengan peaberry-nya."],
+["Danau Kivu","Rwanda","RW","af",-2.33,29.1,1500,2000,"Red Bourbon","Washed, Natural","Apel merah, teh, floral","Bangkit lewat kopi spesialti; washing station jadi pusat ekonomi desa."],
+["Kayanza","Burundi","BI","af",-2.92,29.62,1700,2000,"Red Bourbon","Washed","Cranberry, kurma, rosella","Produksi kecil, kualitas tinggi, mayoritas petani kecil."],
+["Boquete","Panama","PA","am",8.78,-82.44,1400,2000,"Gesha, Catuai, Pacamara","Washed, Natural","Melati, bergamot, mangga","Episentrum Gesha dan lelang Best of Panama. Rumah Hacienda La Esmeralda & Elida Estate."],
+["Tarrazú","Kosta Rika","CR","am",9.65,-84.02,1200,1900,"Caturra, Catuai, Villa Sarchi","Honey, Washed","Cokelat, jeruk, madu","Revolusi micro-mill: petani memproses kopi sendiri, bukan setor ke pabrik besar."],
+["Antigua","Guatemala","GT","am",14.56,-90.73,1500,1700,"Bourbon, Caturra","Washed","Cokelat, rempah","Lembah yang diapit tiga gunung api."],
+["Huehuetenango","Guatemala","GT","am",15.32,-91.47,1500,2000,"Bourbon, Caturra, Pache","Washed","Fruity, wine","Dataran tinggi non-vulkanik; angin hangat dari Meksiko melindungi dari frost."],
+["Santa Ana","El Salvador","SV","am",13.99,-89.56,1200,1800,"Bourbon, Pacamara, Pacas","Washed, Honey, Natural","Karamel, aprikot","Masih banyak kebun Bourbon tua."],
+["Marcala","Honduras","HN","am",14.15,-88.03,1300,1700,"Catuai, Parainema","Washed","Karamel, apel","Indikasi geografis pertama kopi Honduras."],
+["Jinotega","Nikaragua","NI","am",13.09,-86.0,1100,1700,"Caturra, Maragogype","Washed, Natural","Cokelat susu, almond","Penghasil kopi terbesar Nikaragua."],
+["Chiapas","Meksiko","MX","am",15.6,-92.4,1000,1700,"Typica, Bourbon, Marsellesa","Washed","Kacang, cokelat","Banyak koperasi kopi organik."],
+["Huila","Kolombia","CO","am",2.0,-75.9,1500,2000,"Caturra, Castillo, Pink Bourbon","Washed, eksperimental","Panela, buah merah, floral","Salah satu region paling sering juara Cup of Excellence Kolombia; rumah Pink Bourbon."],
+["Nariño","Kolombia","CO","am",1.2,-77.3,1800,2300,"Caturra, Castillo","Washed","Acidity tinggi, jeruk, floral","Dekat khatulistiwa tapi sangat tinggi."],
+["Cauca","Kolombia","CO","am",2.4,-76.6,1700,2100,"Castillo, Caturra, Gesha","Washed, thermal shock, infused","Tropical fruit, eksotis","Basis produsen eksperimental seperti Granja Paraíso 92."],
+["Loja","Ekuador","EC","am",-4.0,-79.2,1500,2100,"Sidra, Typica Mejorado","Washed, Natural","Floral, stone fruit","Sidra & Typica Mejorado jadi primadona kompetisi barista."],
+["Cajamarca","Peru","PE","am",-5.7,-78.8,1500,2000,"Caturra, Bourbon, Typica","Washed","Karamel, jeruk, kacang","Pengekspor besar kopi organik & fair trade."],
+["Caranavi","Bolivia","BO","am",-15.8,-67.6,1400,2000,"Caturra, Typica, Gesha","Washed, Natural","Gula, buah, floral","Volume kecil, kualitas tinggi di kaki Andes."],
+["Sul de Minas","Brasil","BR","am",-21.8,-45.4,900,1300,"Mundo Novo, Catuai, Yellow Bourbon","Natural, Pulped natural","Kacang, cokelat, low acid","Brasil produsen #1 dunia; banyak panen mekanis di lahan landai."],
+["Cerrado Mineiro","Brasil","BR","am",-18.9,-47.0,800,1300,"Catuai, Mundo Novo","Natural","Cokelat, kacang","Dataran tinggi datar dengan musim kemarau tegas."],
+["Blue Mountains","Jamaika","JM","am",18.05,-76.6,900,1700,"Typica (Blue Mountain)","Washed","Lembut, manis, mild","Legenda kopi premium, banyak diekspor ke Jepang."],
+["Kona","Hawaii, AS","US","am",19.6,-155.9,150,900,"Kona Typica","Washed","Manis, kacang, buah","Bukti efek lintang: jauh dari khatulistiwa, 600 m sudah sejuk."],
+["Chikmagalur","India","IN","as",13.3,75.8,1000,1500,"S795, Chandragiri, Robusta","Washed, Monsoon Malabar","Rempah, cokelat","Legenda Baba Budan menyelundupkan 7 biji dari Yaman. Kopi tumbuh di bawah naungan bersama lada."],
+["Dak Lak","Vietnam","VN","as",12.7,108.0,500,800,"Robusta (TR4, TR9)","Natural","Cokelat gelap, kacang, pahit","Vietnam produsen #2 dunia, mayoritas Robusta.",1],
+["Pu'er, Yunnan","Tiongkok","CN","as",22.8,101.0,1000,2000,"Catimor, Typica","Washed, Anaerobic","Gula merah, buah","Bergeser cepat dari komoditas ke spesialti."],
+["Doi Chang","Thailand","TH","as",19.85,99.6,1200,1600,"Catimor, Typica","Washed, Honey","Cokelat, rempah","Proyek kerajaan mengganti ladang opium dengan kopi."],
+["Eastern Highlands","Papua Nugini","PG","as",-6.08,145.4,1400,1900,"Typica, Bourbon, Arusha","Washed","Fruity, herbal","Mayoritas dari kebun kecil di desa."],
+["Ermera","Timor-Leste","TL","as",-8.75,125.4,1000,1600,"Timor Hybrid, Typica","Washed","Herbal, cokelat","Tempat ditemukannya Hibrido de Timor, sumber gen tahan karat dunia."],
+["Benguet","Filipina","PH","as",16.4,120.6,1200,1600,"Typica, Catimor","Washed","Fruity, cokelat","Filipina juga rumah Liberika “Barako” di Batangas."],
+["Gayo","Aceh","ID","id",4.6,96.85,1200,1700,"Ateng, Tim Tim, Borbor, Abyssinia","Giling basah, Washed, Natural","Herbal, rempah, body tebal","Kebun petani kecil di sekitar Danau Laut Tawar; banyak bersertifikat organik & fair trade."],
+["Mandailing","Sumatra Utara","ID","id",0.7,99.6,1100,1600,"Sigararutang, Ateng, Typica","Giling basah","Cokelat, herbal, earthy","Nama dagang legendaris “Sumatra Mandheling”."],
+["Kerinci","Jambi","ID","id",-1.9,101.3,1400,1700,"Andungsari, Sigararutang","Washed, Natural, Honey","Floral, jeruk","Lereng gunung api tertinggi di Indonesia."],
+["Tanjung Jabung Barat","Jambi","ID","id",-1.0,103.3,0,100,"Liberika Tungkal Komposit","Natural, Honey","Nangka, gula, smoky","Liberika di lahan gambut, hampir setinggi permukaan laut.",1],
+["Lampung","Lampung","ID","id",-5.0,104.2,400,800,"Klon BP42, BP358, SA237","Natural, petik merah","Cokelat, kacang, pahit tegas","Salah satu lumbung Robusta terbesar Indonesia.",1],
+["Preanger (Pangalengan)","Jawa Barat","ID","id",-7.2,107.6,1300,1700,"Sigararutang, Ateng Super, S795","Washed, Natural, Anaerobic","Fruity, teh, gula aren","Kebangkitan Java Preanger. Contoh: Java Frinsa Estate milik Wildan Mustofa & Atieq Mustikaningtyas."],
+["Temanggung","Jawa Tengah","ID","id",-7.3,110.1,500,1100,"Robusta, Arabika lereng Sindoro-Sumbing","Natural","Cokelat, tembakau","Kopi tumbuh berdampingan dengan ladang tembakau.",1],
+["Wonosalam","Jombang","ID","id",-7.7,112.35,500,1000,"Excelsa, Robusta","Natural","Nangka, tropis, sedikit asam","Sentra Excelsa di Jawa Timur.",1],
+["Ijen-Raung","Jawa Timur","ID","id",-8.0,114.0,1100,1600,"S795, Typica","Washed","Kacang, cokelat, jeruk","Perkebunan era Belanda (Blawan, Kayumas) masih beroperasi."],
+["Kintamani","Bali","ID","id",-8.25,115.33,1200,1600,"S795, Kopyol, Typica","Washed, Natural","Jeruk, manis, bersih","Dikelola lewat Subak Abian, ditumpangsari dengan jeruk. Indikasi Geografis kopi pertama di Indonesia (2008)."],
+["Bajawa","Flores","ID","id",-8.8,121.0,1200,1600,"S795, Typica, Juria","Washed, Semi-washed","Cokelat, tembakau manis, rempah","Tanah vulkanik di sekitar Gunung Inerie."],
+["Toraja","Sulawesi Selatan","ID","id",-3.0,119.9,1400,1900,"Typica, S795, Lini S","Giling basah, Washed","Herbal, cokelat gelap, rempah","Lama diekspor ke Jepang dengan merek “Toarco Toraja”."],
+["Wamena (Baliem)","Papua","ID","id",-4.1,138.9,1500,2000,"Typica","Washed","Cokelat, floral, bersih","Ditanam tanpa input kimia oleh petani Lembah Baliem."]];
+const ZN={all:["Semua",null],af:["Afrika & Yaman",["ET","KE","UG","TZ","RW","BI","YE"]],am:["Amerika",["BR","CO","PE","MX","PA","GT"]],as:["Asia-Pasifik",["IN","VN","CN","TH","PG","PH"]],id:["Indonesia",["ID"]]};
+let zone="all",rCur=-1,map=null;
+const altBar=(a,b)=>{const top=v=>100-v/2600*100;return `<div class="alt">${[0,500,1000,1500,2000,2500].map(t=>`<span class="tick" style="top:${top(t)}%">${t} m</span>`).join("")}<div class="rng" style="top:${top(b)}%;height:${Math.max((b-a)/2600*100,5)}%;left:64px">${a.toLocaleString("id")}–${b.toLocaleString("id")} mdpl</div></div>`};
+const showR=i=>{rCur=i;const r=R[i];
+$("#panel").innerHTML=`<div class="k" style="color:#7a6a58">${esc(r[1])}</div><h3 style="font-size:30px">${esc(r[0])}</h3>${altBar(r[6],r[7])}<dl class="dl"><dt>Varietas</dt><dd>${r[8]}</dd><dt>Proses</dt><dd>${r[9]}</dd><dt>Profil rasa</dt><dd>${r[10]}</dd></dl><p style="font-size:15px;margin:0">${r[11]}</p>`;
+document.querySelectorAll("#rList button").forEach(b=>b.classList.toggle("cur",+b.dataset.i===i))};
+const listR=()=>{$("#zoneBtns").innerHTML=Object.entries(ZN).map(([k,[n]])=>`<button class="${zone===k?"on":""}" data-z="${k}" style="color:#e8f0ec"><span>${n}</span></button>`).join("");
+$("#rList").innerHTML=R.map((r,i)=>[r,i]).filter(([r])=>zone==="all"||r[3]===zone).map(([r,i])=>`<button data-i="${i}" class="${i===rCur?"cur":""}">${esc(r[0])}</button>`).join("")};
+$("#zoneBtns").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;zone=b.dataset.z;listR();
+try{if(map){if(ZN[zone][1])map.setFocus({regions:ZN[zone][1],animate:true});else map.setFocus({scale:1,x:.5,y:.5,animate:true})}}catch(err){}
+const first=R.findIndex(r=>zone==="all"||r[3]===zone);if(first>-1)showR(first)});
+$("#rList").addEventListener("click",e=>{const b=e.target.closest("button");if(b)showR(+b.dataset.i)});
+listR();showR(R.findIndex(r=>r[0]==="Gayo"));
+try{
+if(!window.jsVectorMap)throw 0;
+const prodC=[...new Set(R.map(r=>r[2]))].concat(["CI","CM","HT","DO","VE","SL","CD","MG","LA","MM","MY","AU","SR"]);
+map=new jsVectorMap({selector:"#map",map:"world",zoomButtons:true,zoomOnScroll:false,backgroundColor:"transparent",
+ regionStyle:{initial:{fill:"#1d3c40",stroke:"#0b2024",strokeWidth:.4,fillOpacity:1},hover:{fillOpacity:.85},selected:{fill:"#3d6f5c"}},
+ selectedRegions:prodC,regionsSelectable:false,
+ markers:R.map(r=>({name:r[0]+" · "+r[6]+"–"+r[7]+" mdpl",coords:[r[4],r[5]],style:{fill:r[12]?"#e05a4f":"#d39a52"}})),
+ markerStyle:{initial:{r:5,stroke:"#0b2024",strokeWidth:1.5,fill:"#d39a52"},hover:{r:7,stroke:"#fff"},selected:{fill:"#fff"}},
+ onMarkerClick:(e,idx)=>{showR(+idx)}});
+}catch(err){$("#mapFall").style.display="block"}
+
+/* idealis */
+const LB=[["Produsen","Frinsa Estate","Nama produsen di label artinya roaster tahu persis siapa yang menanam & memproses. Ini pondasi direct trade: harga bisa dinegosiasi langsung, bukan ikut harga komoditas."],
+["Region","Weninggalih, Sindangkerta, Jabar","Bukan cuma “Java”, tapi desa. Terroir level desa: tanah, iklim mikro, dan kebiasaan proses tiap desa beda."],
+["Ketinggian","1.300–1.500 mdpl","Indikator densitas & acidity. Di Jawa, 1.300 m ke atas biasanya sudah menghasilkan acidity cerah."],
+["Varietas","Ateng Super","Varietas tunggal (bukan campuran) bikin rasa bisa dilacak dan diulang. Petani idealis memisahkan blok per varietas."],
+["Proses","Lactic Natural","Fermentasi terkontrol dengan bakteri asam laktat sebelum dijemur. Menghasilkan rasa creamy, yogurt, tropis."],
+["Tasting notes","Passion fruit, jeruk, mangga, cokelat","Bukan perasa tambahan. Ini asosiasi aroma alami hasil varietas + proses + roasting."],
+["Roast date","Wajib ada","Kopi paling enak 5–30 hari setelah roasting (filter). Label tanpa tanggal roast = tanda bahaya."]];
+$("#label").innerHTML+=LB.map((l,i)=>`<div class="lrow" tabindex="0" data-i="${i}"><span>${l[0]}</span><span>${l[1]}</span></div>`).join("");
+const pickL=i=>{document.querySelectorAll(".lrow").forEach(r=>r.classList.toggle("sel",+r.dataset.i===i));$("#lexp").innerHTML=`<div class="k">${LB[i][0]}</div><h3>${LB[i][1]}</h3><p>${LB[i][2]}</p>`};
+$("#label").addEventListener("click",e=>{const r=e.target.closest(".lrow");if(r)pickL(+r.dataset.i)});
+$("#label").addEventListener("keydown",e=>{const r=e.target.closest(".lrow");if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pickL(+r.dataset.i)}});
+const TR=[["Negara","“Kopi Sumatra”","Ribuan petani dicampur jadi satu grade ekspor (mis. Grade 1). Rasa ditentukan rata-rata, harga ikut bursa New York/London."],
+["Region","“Kopi Gayo”","Sudah ada identitas terroir & indikasi geografis, tapi masih campuran banyak kebun."],
+["Koperasi / washing station","“Koperasi X, Bener Meriah”","Bisa dilacak ke titik pengumpulan & standar prosesnya. Umum di Ethiopia, Rwanda, Kenya."],
+["Kebun (estate)","“Java Frinsa Estate”","Satu kebun, satu manajemen. Kualitas & proses lebih konsisten."],
+["Petani","“Wildan Mustofa & Atieq Mustikaningtyas”","Nama orang di label. Konsumen bisa kenal ceritanya, roaster bisa balik tiap tahun ke petani yang sama."],
+["Micro-lot","“Blok 3 · Ateng Super · Lactic Natural · panen Juni”","Satu blok, satu varietas, satu hari panen, satu resep proses. Volume kecil (kadang cuma 20–200 kg), dijual mahal, sering lewat lelang."]];
+let trI=4;
+const trR=()=>{$("#trace").innerHTML=TR.map((t,i)=>`<button class="${i===trI?"on":""}" data-i="${i}">${i+1}. ${t[0]}</button>`).join("");$("#traceBox").innerHTML=`<div class="k">Contoh label</div><h3>${TR[trI][1]}</h3><p style="margin:0">${TR[trI][2]}</p><div class="bar" style="margin-top:14px;color:var(--cherry)"><i style="width:${(trI+1)/6*100}%"></i></div><div class="small" style="margin-top:4px">Tingkat keterlacakan</div>`};
+$("#trace").addEventListener("click",e=>{const b=e.target.closest("button");if(b){trI=+b.dataset.i;trR()}});trR();
+const PR=[["Harga komoditas Arabika (Agustus 2025)",6.57],["Best of Panama 2004 · Esmeralda Gesha ($21/lb)",46],["Best of Panama 2024 · Elida (Lamastus) Gesha",10013],["Best of Panama 2025 · Esmeralda washed Gesha, 98 poin",30204]];
+const lg=v=>Math.log10(v)/Math.log10(30204)*100;
+$("#price").innerHTML=PR.map(p=>`<div class="row"><span>${p[0]}</span><div style="display:flex;gap:10px;align-items:center"><div class="bar" style="flex:1"><i style="width:${lg(p[1])}%"></i></div><span class="v">$${p[1].toLocaleString("en-US")}/kg</span></div></div>`).join("");
+const PD=[["Hacienda La Esmeralda","Keluarga Peterson · Boquete, Panama","Pada 2004 mereka memisahkan pohon Gesha dari kebun dan mengikutkannya ke Best of Panama. Dunia kaget. Dua dekade kemudian, washed Gesha mereka mencetak skor 98 dan terjual US$30.204/kg ke Julith Coffee, Dubai."],
+["Elida Estate","Keluarga Lamastus · Boquete, Panama","Kebun keluarga di ketinggian ekstrem dekat Volcán Barú. Pemegang rekor 2024 lewat natural Gesha seharga US$10.013/kg, sebelum dipatahkan tahun berikutnya."],
+["Java Frinsa Estate","Wildan Mustofa & Atieq Mustikaningtyas · Pangalengan, Jawa Barat","Mulai sekitar 2010 di Sindangkerta setelah melihat banjir & longsor merusak lahan. Menanam Sigararutang, Ateng Super, S795; memilih washed & proses eksperimental (lactic, anaerobic) alih-alih giling basah, plus membina petani sekitar lewat Frinsa Collective."],
+["Granja Paraíso 92","Wilton Benitez · Cauca, Kolombia","Produsen berlatar teknik kimia yang memopulerkan fermentasi terkontrol & thermal shock. Kopinya sering dipakai di kompetisi barista, sekaligus memicu debat soal batas “proses” dan “perasa”."],
+["Gesha Village","Rachel Samuel & Adam Overton · Bench Maji, Ethiopia","Membawa Gesha “pulang”: kebun ditanam dari benih hutan Gori Gesha, lalu dijual per blok kebun lewat lelang sendiri."]];
+$("#prod").innerHTML=PD.map(p=>`<div class="card"><h3>${p[0]}</h3><div class="who">${p[1]}</div><p style="font-size:15px;margin:10px 0 0">${p[2]}</p></div>`).join("");
+const EX=[["Anaerobic","Fermentasi di tangki tertutup tanpa oksigen. Rasa: winey, tropis, boozy."],["Carbonic maceration","Tangki diisi CO₂, teknik dari dunia wine. Dipopulerkan di kopi oleh Saša Šestić (juara barista dunia 2015)."],["Thermal shock","Cherry dicuci bergantian air panas-dingin setelah fermentasi untuk ‘mengunci’ aroma."],["Lactic / yeast inoculation","Menambahkan kultur bakteri asam laktat atau ragi pilihan agar fermentasi terarah."],["Koji / Rhizopus","Memakai jamur seperti tempe untuk fermentasi; muncul rasa manis kompleks."],["Infused / co-ferment","Difermentasi bersama buah, rempah, atau aroma. Paling kontroversial: wajib jujur di label."]];
+$("#exp").innerHTML=EX.map(x=>`<div><b>${x[0]}</b><br>${x[1]}</div>`).join("");
+
+/* panen */
+const CH=[["Hijau","#6aa84f","Belum matang. Gula rendah, biji menghasilkan rasa sepet, rumput, dan astringent. Satu biji hijau bisa merusak satu cangkir."],["Kuning-hijau","#b9b83a","Setengah matang. Masih kurang manis."],["Merah","#d2432f","Matang ideal untuk kebanyakan varietas. Brix (kadar gula) buah biasanya sekitar 18–24°."],["Merah tua","#8e1622","Puncak manis; banyak petani spesialti menunggu warna ini, terutama untuk proses natural."],["Kehitaman","#3a1a16","Overripe. Mulai fermentasi di pohon; bisa jadi rasa alkohol, cuka, atau busuk."]];
+let cI=2;const cR=()=>{$("#cRow").innerHTML=CH.map((c,i)=>`<button class="${i===cI?"on":""}" data-i="${i}"><i style="background:${c[1]}"></i>${c[0]}</button>`).join("");$("#cInfo").innerHTML=`<b>${CH[cI][0]}</b><p style="margin:6px 0 0">${CH[cI][2]}</p>`};
+$("#cRow").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cI=+b.dataset.i;cR()}});cR();
+const AN=[["Kulit buah (exocarp)","Kulit merah tipis. Saat dikeringkan jadi cascara yang bisa diseduh seperti teh."],["Daging buah (pulp)","Manis dan berair. Di proses natural, daging ini mengering menempel pada biji."],["Lendir (mucilage)","Lapisan lengket kaya gula. Di proses honey, lapisan ini sengaja ditinggal."],["Kulit tanduk (parchment)","Kulit keras pelindung biji. Kopi “HS/gabah” = masih berkulit tanduk."],["Kulit ari (silverskin)","Lapisan tipis keperakan yang lepas jadi “chaff” saat roasting."],["Biji (endosperm)","Inilah green bean. Normalnya dua biji saling berhadapan; kalau cuma satu dan bulat namanya peaberry."]];
+const aShow=i=>{$("#aInfo").innerHTML=`<b>${AN[i][0]}</b> · ${AN[i][1]}`};
+$("#anat").addEventListener("click",e=>{const p=e.target.closest(".part");if(p)aShow(+p.dataset.p)});aShow(5);
+
+/* proses */
+const PS=[["Washed","Full wash / olah basah",["Sortir cherry di air (yang mengambang dibuang)","Kupas kulit & daging (pulping)","Fermentasi 12–72 jam untuk luruhkan lendir","Cuci bersih","Jemur parchment sampai kadar air ±11%"],[4.5,2.5,3,5,1],"Kenya, Kolombia, Rwanda, Kintamani, Preanger. Rasa paling ‘jujur’ ke varietas & terroir."],
+["Natural","Olah kering / dry process",["Sortir cherry","Jemur utuh dengan kulit di bedeng/patio 2–6 minggu","Bolak-balik rutin biar tidak jamuran","Kupas kulit kering (hulling)"],[3,4.5,4.5,3,3.5],"Ethiopia, Brasil, Yaman. Hemat air, tapi butuh matahari & disiplin."],
+["Honey","Pulped natural",["Kupas kulit, sisakan lendir","Jemur dengan lendir menempel","Yellow = lendir sedikit, Red/Black = lendir banyak & jemur lebih lambat"],[3.5,4,4.5,4,2],"Kosta Rika, El Salvador. Jembatan antara bersihnya washed dan manisnya natural."],
+["Giling basah","Wet hulled / semi-washed khas Indonesia",["Kupas kulit & fermentasi singkat semalam","Jemur sebentar sampai kadar air ±30–50%","Kupas kulit tanduk saat biji masih basah","Jemur green bean sampai kering"],[1.5,5,3,2.5,2],"Gayo, Mandailing, Toraja. Lahir karena musim hujan panjang & kebutuhan cepat jual. Ciri: body tebal, herbal, earthy, biji kehijauan tua."],
+["Anaerobic","Fermentasi tanpa oksigen",["Cherry atau biji tanpa kulit dimasukkan ke tangki tertutup","Fermentasi 24–200+ jam, suhu & pH dipantau","Dilanjutkan dijemur seperti natural atau washed"],[3.5,4,4,3,5],"Dipelopori produsen Kolombia & Kosta Rika, kini juga di Jawa Barat & Gayo. Rasa intens, kadang boozy."]];
+let pI=0;const pR=()=>{const p=PS[pI];$("#pTabs").innerHTML=PS.map((x,i)=>`<button class="${i===pI?"on":""}" data-i="${i}"><span>${x[0]}</span></button>`).join("");
+$("#pTitle").textContent=p[0]+" · "+p[1];$("#pDesc").textContent="";$("#pSteps").innerHTML=p[2].map(s=>`<li>${s}</li>`).join("");
+$("#pFlav").innerHTML=["Acidity","Body","Sweetness","Kebersihan","Funky/fermenty"].map((n,i)=>meter(n,p[3][i])).join("");$("#pWhere").textContent=p[4]};
+$("#pTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pI=+b.dataset.i;pR()}});pR();
+
+/* roasting */
+const RL=[["Green bean","25°C","Belum disangrai","#9fb38a","#20402c","Mentah, rasanya rumput. Keras dan tidak bisa diseduh.",[0,0,0,0]],
+["Drying","150–160°C","Air menguap","#d8c27a","#3a3020","Biji menguning, bau roti/rumput. Belum ada rasa kopi.",[0,0,0,0]],
+["Maillard","170–190°C","Pencokelatan","#b07a3f","#5a3420","Gula & protein bereaksi, aroma karamel dan roti mulai muncul.",[1,1,1,0]],
+["Light (Cinnamon/City)","196–205°C","First crack","#9a6234","#6b3b21","Biji ‘meletup’ pertama karena uap. Acidity paling cerah, floral & fruity. Favorit filter specialty.",[5,2,3,1]],
+["Medium (City+)","210–215°C","Setelah first crack","#7a4625","#6b3b21","Seimbang: masih ada buah, manis karamel naik. Aman untuk filter & espresso.",[4,3,4.5,2]],
+["Medium-dark (Full City)","218–224°C","Jelang second crack","#5c321a","#4a2a18","Cokelat & karamel dominan, acidity turun. Klasik buat espresso kafe & kopi susu.",[2.5,4,4,3]],
+["Dark (Vienna)","225–230°C","Second crack","#3e2112","#2b1a10","Minyak mulai keluar ke permukaan. Pahit manis, smoky.",[1.5,4.5,3,4]],
+["French","235–240°C","Second crack penuh","#2a160c","#1a110c","Karakter origin hampir hilang, rasa roast mendominasi.",[1,4,2,5]],
+["Italian","245°C+","Mendekati gosong","#170c07","#0f0906","Gosong, tipis, pahit tajam. Jarang dipakai di specialty.",[.5,3,1,5]]];
+const rR=v=>{const r=RL[v];$("#rName").textContent=r[0];$("#rTemp").textContent=r[1];$("#rMoment").textContent=r[2];$("#beanBody").setAttribute("fill",r[3]);$("#oil").setAttribute("opacity",v>=6?.35:0);
+$("#roasting").style.background=r[4];$("#rDesc").textContent=r[5];$("#rMeters").innerHTML=["Acidity","Body","Manis","Pahit/roasty"].map((n,i)=>meter(n,r[6][i])).join("")};
+$("#rSlider").addEventListener("input",e=>rR(+e.target.value));rR(4);
+
+/* grind */
+const GD=[["Extra fine","Sehalus tepung, lengket di jari.","Kopi tubruk ala Turki (ibrik), sebagian tubruk",3,1],["Fine","Seperti gula halus.","Espresso",5,2],["Medium-fine","Seperti pasir pantai halus.","V60, AeroPress, Moka pot",7,3],["Medium","Seperti pasir biasa.","Mesin drip, siphon, tubruk lokal",9,4],["Medium-coarse","Seperti pasir kasar.","Chemex, Vietnam drip (phin)",11,5],["Coarse","Seperti garam laut kasar.","French press, cupping",14,7],["Extra coarse","Seperti merica tumbuk kasar.","Cold brew",18,9]];
+const gR=v=>{const g=GD[v];$("#gName").textContent=g[0];$("#gDesc").textContent=g[1];$("#gFor").textContent=g[2];
+const n=Math.round(1400/(g[3]*g[3]));let h="";for(let i=0;i<Math.min(n,400);i++)h+=`<i style="--s:${g[3]+(i%3)}px;--r:${i*37%90}deg"></i>`;$("#gDots").innerHTML=h;$("#gDots").style.setProperty("--gap",g[4]+"px")};
+$("#gSlider").addEventListener("input",e=>gR(+e.target.value));gR(2);
+
+/* metode */
+const M=[["V60","Pour over","1:15–1:16","90–96°C","2:30–3:30","Medium-fine","Bersih, cerah, menonjolkan acidity & aroma. Kunci: bloom 30–45 detik, tuang bertahap.",15],
+["French Press","Immersion","1:15","93–96°C","4 menit","Coarse","Body tebal, ada sedimen halus. Paling gampang buat pemula.",15],
+["AeroPress","Immersion + tekanan","1:12–1:16","80–92°C","1:30–2:30","Medium-fine","Fleksibel, bisa bersih atau pekat. Ada kompetisi dunianya sendiri.",14],
+["Moka Pot","Tekanan uap","1:7–1:10","Air sudah panas","4–5 menit","Fine-medium","Pekat mirip espresso, lebih pahit. Angkat dari api begitu mulai berdesis.",8],
+["Espresso","Tekanan 9 bar","1:2 (18 g → 36 g)","90–94°C","25–30 detik","Fine","Pekat, crema, dasar semua minuman susu.",2],
+["Tubruk","Immersion","1:12–1:15","±95°C","4 menit","Extra fine–medium","Cara Indonesia: bubuk langsung di gelas, tunggu ampas turun. Robust dan nostalgik.",13],
+["Vietnam Drip","Gravitasi lambat","1:5–1:7","±95°C","4–5 menit","Medium-coarse","Tetes pelan ke susu kental manis. Biasanya Robusta dark roast.",6],
+["Cold Brew","Immersion dingin","1:8 (konsentrat) / 1:15","Suhu ruang/kulkas","12–18 jam","Extra coarse","Manis, low acid, halus. Konsentrat bisa diencerkan.",8]];
+const mF=["Semua","Pour over","Immersion","Tekanan"];let mf="Semua";
+const mR=()=>{$("#mFilter").innerHTML=mF.map(f=>`<button class="${mf===f?"on":""}" data-f="${f}" style="color:#f2e4d2"><span>${f}</span></button>`).join("");
+$("#mGrid").innerHTML=M.filter(m=>mf==="Semua"||m[1].toLowerCase().includes(mf.toLowerCase())).map(m=>`<div class="mcard"><div class="mtype">${m[1]}</div><h3>${m[0]}</h3><dl class="specs"><dt>Rasio</dt><dd>${m[2]}</dd><dt>Suhu</dt><dd>${m[3]}</dd><dt>Waktu</dt><dd>${m[4]}</dd><dt>Gilingan</dt><dd>${m[5]}</dd></dl><p style="font-size:14px;margin:0;opacity:.85">${m[6]}</p></div>`).join("")};
+$("#mFilter").addEventListener("click",e=>{const b=e.target.closest("button");if(b){mf=b.dataset.f;mR()}});mR();
+
+/* kalkulator */
+let LS={};try{LS=JSON.parse(localStorage.getItem("kopi101")||"{}")}catch(e){}
+const cG=$("#cG"),cGr=$("#cGr"),cRt=$("#cR"),cC=$("#cC");
+if(LS.g){cG.value=LS.g;cGr.value=LS.g}if(LS.r)cRt.value=LS.r;
+$("#preset").innerHTML=M.map((m,i)=>`<button data-i="${i}"><span>${m[0]}</span></button>`).join("");
+const calc=()=>{const g=+cG.value||0,r=+cRt.value,c=Math.max(1,+cC.value||1);$("#cRv").textContent=r;$("#cOut").textContent=Math.round(g*r*c).toLocaleString("id");
+$("#cNote").textContent=`${(g*c).toLocaleString("id")} g kopi × 1:${r}`+(r<=3?" · ini wilayah espresso: angka di atas adalah berat minuman di cangkir.":r>=17?" · encer & ringan, mendekati golden cup SCA.":"");
+try{localStorage.setItem("kopi101",JSON.stringify({g,r}))}catch(e){}};
+cG.addEventListener("input",()=>{cGr.value=cG.value;calc()});cGr.addEventListener("input",()=>{cG.value=cGr.value;calc()});cRt.addEventListener("input",calc);cC.addEventListener("input",calc);
+$("#preset").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const m=M[+b.dataset.i];cRt.value=m[7];if(m[0]==="Espresso"){cG.value=cGr.value=18}else if(cG.value<10){cG.value=cGr.value=15}calc()});calc();
+
+/* minuman */
+const LC={esp:["Espresso","#4a2a18"],water:["Air","#9cc3d6"],milk:["Susu","#f1e6d2"],foam:["Foam","#fffaf2"],choc:["Cokelat","#5a2e1e"],aren:["Gula aren","#a0612a"],ice:["Es","#d9eef5"]};
+const D=[["Espresso",[["esp",30]],"Satu shot ±30 ml (18 g kopi → 36 g minuman).","Gelas demitasse 60–90 ml"],
+["Ristretto",[["esp",20]],"Espresso yang dihentikan lebih cepat: lebih manis, lebih pekat, kurang pahit.","Demitasse"],
+["Americano",[["water",120],["esp",60]],"Espresso dituang ke air panas. Kuat tapi ringan seperti kopi filter.","Cangkir 180–240 ml"],
+["Macchiato",[["esp",30],["foam",15]],"‘Macchiato’ artinya ‘ditandai’: espresso dengan sesendok foam.","Demitasse"],
+["Cortado",[["esp",40],["milk",40]],"Espresso dan susu hangat 1:1, sedikit foam. Asal Spanyol.","Gelas 120 ml"],
+["Piccolo",[["esp",25],["milk",70],["foam",10]],"Ristretto dengan susu, latte versi mini. Populer di Australia.","Gelas 90–120 ml"],
+["Flat White",[["esp",60],["milk",100],["foam",10]],"Double shot dengan microfoam tipis. Rasa kopi lebih nendang dari latte.","Cangkir 160–180 ml"],
+["Cappuccino",[["esp",30],["milk",60],["foam",60]],"Klasik sepertiga: espresso, susu, foam tebal.","Cangkir 150–180 ml"],
+["Caffè Latte",[["esp",30],["milk",180],["foam",15]],"Paling banyak susunya, foam tipis. Kanvas latte art.","Gelas 240 ml"],
+["Mocha",[["choc",20],["esp",30],["milk",150],["foam",15]],"Latte dengan cokelat. Nama dari pelabuhan Mocha di Yaman.","Gelas 240 ml"],
+["Kopi Susu Gula Aren",[["aren",20],["milk",120],["ice",60],["esp",40]],"Ikon kedai kopi Indonesia: espresso di atas susu dingin & gula aren, plus es.","Gelas plastik 250–300 ml"]];
+let dI=7;const dR=()=>{const d=D[dI];$("#dList").innerHTML=D.map((x,i)=>`<button class="${i===dI?"on":""}" data-i="${i}"><span>${x[0]}</span></button>`).join("");
+const tot=240;$("#glass").innerHTML=d[1].map(([k,ml])=>`<div style="height:${ml/tot*100}%;background:${LC[k][1]};color:${["milk","foam","ice","water"].includes(k)?"#4a2a18":"#fff"}">${ml>=15?LC[k][0]+" "+ml+" ml":""}</div>`).join("");
+$("#lg").innerHTML=d[1].map(([k])=>`<span><i style="background:${LC[k][1]};border:1px solid #ccb"></i>${LC[k][0]}</span>`).join("");
+$("#dName").textContent=d[0];$("#dDesc").textContent=d[2];$("#dSize").textContent="Penyajian umum: "+d[3]+". Proporsi bisa beda tiap kafe."};
+$("#dList").addEventListener("click",e=>{const b=e.target.closest("button");if(b){dI=+b.dataset.i;dR()}});dR();
+
+/* wheel */
+const W=[["Fruity","#c0392b",["Berry (blueberry, stroberi)","Dried fruit (kismis, kurma)","Citrus (lemon, jeruk, grapefruit)","Buah tropis (mangga, nangka, passion fruit)"],"Ethiopia natural, Kenya, proses anaerobic"],
+["Floral","#b86aa6",["Melati","Mawar","Chamomile","Teh hitam"],"Gesha, Yirgacheffe washed"],
+["Sweet","#d6973a",["Gula merah / aren","Vanila","Madu","Karamel"],"Honey process, Brasil, Bourbon"],
+["Nutty/Cocoa","#7a4a2a",["Almond","Kacang tanah","Cokelat susu","Dark chocolate"],"Brasil, Robusta, medium roast"],
+["Spices","#9a5b2e",["Kayu manis","Cengkih","Lada hitam","Pala"],"Gayo, Toraja, Yaman"],
+["Roasted","#3e2617",["Tembakau","Asap","Sereal panggang","Gosong (cacat)"],"Dark roast, giling basah"],
+["Green/Vegetative","#5f8a3a",["Rumput","Kacang polong","Herbal","Mentah (cacat)"],"Under-roast, cherry belum matang"],
+["Sour/Fermented","#b9a530",["Asam asetat (cuka)","Wine","Alkohol","Overripe"],"Natural & anaerobic (kalau berlebihan jadi cacat)"],
+["Other","#7b8794",["Kertas/kardus","Kayu","Karet","Obat/kimia"],"Biasanya tanda cacat atau green bean tua"]];
+const arc=(a0,a1,r0,r1)=>{const p=(a,r)=>[Math.cos(a)*r,Math.sin(a)*r],[x0,y0]=p(a0,r1),[x1,y1]=p(a1,r1),[x2,y2]=p(a1,r0),[x3,y3]=p(a0,r0),l=a1-a0>Math.PI?1:0;return `M${x0} ${y0}A${r1} ${r1} 0 ${l} 1 ${x1} ${y1}L${x2} ${y2}A${r0} ${r0} 0 ${l} 0 ${x3} ${y3}Z`};
+{let s="",st=-Math.PI/2,step=Math.PI*2/W.length;W.forEach((w,i)=>{const a0=st+i*step,a1=a0+step,m=(a0+a1)/2;s+=`<path d="${arc(a0,a1,48,150)}" fill="${w[1]}" data-i="${i}"/>`;
+const tx=Math.cos(m)*100,ty=Math.sin(m)*100;s+=`<text x="${tx}" y="${ty}" fill="#fff" font-size="11" font-weight="700" text-anchor="middle" dominant-baseline="middle" pointer-events="none">${w[0].split("/")[0]}</text>`});
+s+=`<circle r="46" fill="#fbf7ef"/><text text-anchor="middle" dominant-baseline="middle" font-family="Young Serif" font-size="15" fill="#22170f">Rasa</text>`;$("#wheel").innerHTML=s;}
+const wS=i=>{const w=W[i];$("#wInfo").innerHTML=`<h3 style="color:${w[1]}">${w[0]}</h3><div style="display:flex;flex-wrap:wrap;gap:6px">${w[2].map(x=>`<span style="background:${w[1]}22;padding:5px 10px;border-radius:999px;font-size:14px">${x}</span>`).join("")}</div><p class="small" style="margin:10px 0 0">Sering muncul di: ${w[3]}</p>`};
+$("#wheel").addEventListener("click",e=>{const p=e.target.closest("path");if(p)wS(+p.dataset.i)});wS(0);
+const CF=["Fragrance/Aroma","Flavor","Aftertaste","Acidity","Body","Balance","Overall"];const cv=CF.map(()=>7.5);
+$("#cForm").innerHTML=CF.map((c,i)=>`<div class="meter"><label for="cf${i}">${c}</label><input type="range" id="cf${i}" min="6" max="10" step=".25" value="7.5"><b id="cfv${i}">7.5</b></div>`).join("");
+const cS=()=>{const t=cv.reduce((a,b)=>a+b,0)+30;$("#cScore").textContent=t.toFixed(2);$("#cGrade").textContent=t>=90?"Outstanding · level juara lelang":t>=85?"Excellent · specialty premium":t>=80?"Very good · specialty":"Di bawah 80 · commercial grade"};
+$("#cForm").addEventListener("input",e=>{const i=+e.target.id.slice(2);cv[i]=+e.target.value;$("#cfv"+i).textContent=e.target.value;cS()});cS();
+$("#attr").innerHTML=[["Acidity","Kesegaran asam yang menyenangkan, seperti apel atau jeruk. Bukan ‘asam lambung’."],["Body","Berat/tekstur di mulut: tipis seperti teh vs tebal seperti susu."],["Sweetness","Manis alami dari gula biji, bukan gula tambahan."],["Aftertaste","Rasa yang tertinggal setelah ditelan; panjang & manis = bagus."],["Clean cup","Tidak ada rasa cacat (tanah, busuk, kertas)."]].map(a=>`<p style="font-size:15px;margin:0 0 8px"><b>${a[0]}</b> · ${a[1]}</p>`).join("");
+
+/* dokter */
+const SY=[["Asam tajam & asin","Under-extraction",["Giling lebih halus","Naikkan suhu air 2–3°C","Perpanjang waktu seduh","Untuk espresso: naikkan yield (mis. 36 g → 40 g)"]],
+["Pahit & kering di lidah","Over-extraction",["Giling lebih kasar","Turunkan suhu air","Persingkat waktu seduh / kurangi agitasi","Cek roast: mungkin terlalu gelap"]],
+["Encer, tipis, hambar","Rasio terlalu encer atau under",["Tambah dosis kopi (mis. 1:16 → 1:14)","Giling sedikit lebih halus","Pastikan kopi masih segar (< 1 bulan dari roast)"]],
+["Sepet (astringent)","Over-extraction atau channeling",["Tuang air lebih rata (pour over)","Distribusi & tamping rata (espresso)","Cek biji: cherry mentah juga bikin sepet"]],
+["Asam & pahit sekaligus","Ekstraksi tidak merata (channeling)",["Perbaiki distribusi bubuk","Bloom cukup lama untuk degassing","Cek grinder: gilingan tidak seragam (banyak fines)"]],
+["Flat, tidak ada aroma","Kopi basi atau air bermasalah",["Pakai kopi 5–30 hari setelah roasting","Giling sesaat sebelum seduh","Pakai air mineral rendah mineral, bukan air suling/RO murni"]]];
+let sI=0;const sR=()=>{$("#sym").innerHTML=SY.map((s,i)=>`<button class="${i===sI?"on":""}" data-i="${i}"><span>${s[0]}</span></button>`).join("");$("#rx").innerHTML=`<div class="k">Diagnosis</div><h3>${SY[sI][1]}</h3><b>Resep:</b><ul>${SY[sI][2].map(x=>`<li>${x}</li>`).join("")}</ul><p class="small" style="margin:10px 0 0;color:#40574d">Ubah satu variabel saja per percobaan supaya tahu mana yang berpengaruh.</p>`};
+$("#sym").addEventListener("click",e=>{const b=e.target.closest("button");if(b){sI=+b.dataset.i;sR()}});sR();
+
+/* kuis */
+const Q=[["Varietas yang membuat Panama terkenal dan mencetak rekor lelang adalah…",["Catuai","Gesha","Robusta","Typica"],1,"Gesha dari hutan Gori Gesha, Ethiopia; meledak sejak 2004 lewat Hacienda La Esmeralda."],
+["Proses giling basah (wet hulled) paling khas di…",["Kenya","Brasil","Sumatra & Sulawesi","Panama"],2,"Giling basah adalah ciri Gayo, Mandailing, dan Toraja."],
+["Sumber gen tahan karat daun di banyak varietas modern adalah…",["Timor Hybrid","Geisha","Maragogype","SL28"],0,"Hibrido de Timor, silangan alami Arabika × Robusta di Timor."],
+["Rasio espresso klasik kira-kira…",["1:2","1:8","1:15","1:18"],0,"Misalnya 18 g kopi menghasilkan 36 g espresso."],
+["Kopi terasa asam tajam dan asin. Langkah pertama?",["Giling lebih kasar","Giling lebih halus","Turunkan suhu","Pakai lebih banyak air"],1,"Itu tanda under-extraction; gilingan lebih halus mempercepat ekstraksi."],
+["Kenapa kebun tinggi menghasilkan acidity lebih cerah?",["Lebih banyak hujan","Suhu dingin bikin buah matang lebih lambat","Tanahnya lebih asam","Petaninya lebih sedikit"],1,"Pematangan lambat = biji lebih padat dan kaya asam organik serta gula."]];
+let qi=0,sc=0,ans=false;
+const qR=()=>{if(qi>=Q.length){$("#qbox").innerHTML=`<h3>Skor lu: ${sc}/${Q.length}</h3><p>${sc===Q.length?"Gila, siap ambil Q-grader.":sc>=4?"Mantap, tinggal jam terbang nyicip.":"Santai, scroll ulang bab yang kelewat."}</p><button class="qbtn" id="qr">Ulangi kuis</button>`;return}
+const q=Q[qi];ans=false;$("#qbox").innerHTML=`<div class="k">Soal ${qi+1} dari ${Q.length} · skor ${sc}</div><h3>${q[0]}</h3><div class="qopts">${q[1].map((o,i)=>`<button data-i="${i}">${o}</button>`).join("")}</div><p id="qe"></p>`};
+$("#qbox").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+if(b.id==="qr"){qi=0;sc=0;qR();return}if(b.id==="qn"){qi++;qR();return}
+if(ans||!b.dataset.i)return;ans=true;const q=Q[qi],i=+b.dataset.i;if(i===q[2])sc++;
+document.querySelectorAll(".qopts button").forEach((x,j)=>{if(j===q[2])x.classList.add("ok");else if(j===i)x.classList.add("no")});
+$("#qe").innerHTML=`${i===q[2]?"<b>Betul.</b> ":"<b>Belum tepat.</b> "}${q[3]}<br><button class="qbtn" id="qn" style="margin-top:12px">Lanjut</button>`});qR();
+
+/* glosarium */
+const G=[["Bloom","Fase awal seduh saat kopi dibasahi sedikit air dan mengembang karena CO₂ keluar."],["Brix","Ukuran kadar gula, dipakai untuk menentukan kematangan cherry."],["Cascara","Kulit buah kopi kering, diseduh seperti teh."],["Channeling","Air mencari jalur termudah di puck espresso sehingga ekstraksi tidak merata."],["Cherry","Buah kopi."],["Crema","Busa keemasan di atas espresso, berisi minyak & CO₂."],["Cup of Excellence (CoE)","Kompetisi & lelang kopi terbaik per negara, lengkap dengan nama petani."],["Cupping","Metode standar mencicip kopi dengan menyeduh bubuk kasar langsung di mangkuk."],["Degassing","Pelepasan CO₂ dari biji setelah roasting."],["Direct trade","Roaster membeli langsung dari petani/produsen dengan harga yang dinegosiasikan."],["Dose","Jumlah gram kopi yang dipakai."],["First crack","Letupan pertama saat roasting, tanda mulai masuk light roast."],["Green bean","Biji kopi mentah sebelum disangrai."],["Grade 1","Kelas ekspor dengan cacat paling sedikit (sistem nilai cacat)."],["Heirloom","Istilah payung untuk varietas lokal Ethiopia."],["HS / gabah","Kopi masih berkulit tanduk (parchment)."],["Indikasi Geografis","Perlindungan hukum nama daerah asal, mis. Kopi Arabika Kintamani Bali."],["Karat daun","Penyakit jamur Hemileia vastatrix yang pernah menghancurkan kopi Jawa abad ke-19."],["Mdpl","Meter di atas permukaan laut."],["Micro-lot","Lot kecil dari satu blok/hari panen/varietas yang dipisahkan karena kualitasnya."],["Peaberry","Biji tunggal bulat dalam satu cherry."],["Q-grader","Penguji kopi bersertifikat untuk menilai skor cupping."],["Single origin","Kopi dari satu asal (negara, region, atau kebun), bukan blend."],["TDS","Total dissolved solids: kepekatan kopi, diukur dengan refraktometer."],["Tamping","Memadatkan bubuk di portafilter sebelum ekstraksi espresso."],["Yield","Berat minuman hasil seduh (terutama espresso)."]];
+const gR2=()=>{const q=$("#gq").value.toLowerCase();$("#gl").innerHTML=G.filter(g=>(g[0]+g[1]).toLowerCase().includes(q)).map(g=>`<div><b>${g[0]}</b>${g[1]}</div>`).join("")||"<p>Ga ada istilah itu.</p>"};
+$("#gq").addEventListener("input",gR2);gR2();
+}
+</script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const tabs=(el,list,cur,col)=>{el.innerHTML=list.map(t=>`<button class="${t===cur?"on":""}" data-t="${t}"><span>${t}</span></button>`).join("")};
+
+/* timeline */
+const TL=[["±850","Legenda Kaldi","Kisah populer: penggembala Ethiopia bernama Kaldi melihat kambingnya lincah setelah makan buah merah. Ini legenda, bukan catatan sejarah, tapi Ethiopia memang rumah asal Arabika."],
+["1400-an","Sufi Yaman","Bukti tertulis tertua: para Sufi di Yaman minum seduhan biji kopi supaya kuat berjaga saat zikir malam. Dari sinilah kata Arab <i>qahwa</i> dipakai."],
+["1554","Kedai kopi Istanbul","Kedai kopi umum mulai buka di Istanbul dan jadi pusat obrolan, catur, dan politik. Sempat beberapa kali dilarang penguasa karena dianggap sarang gosip."],
+["1650","Eropa ketagihan","Kedai kopi pertama Inggris buka di Oxford. Kedai kopi London dijuluki “penny universities”: bayar satu penny, ikut diskusi apa saja. Lloyd’s of London lahir dari sebuah kedai kopi."],
+["1696–1699","Kopi masuk Jawa","VOC membawa bibit dari Malabar ke Batavia. Percobaan pertama gagal kena banjir, yang kedua berhasil. Dalam beberapa dekade, “Java” jadi sinonim kopi di dunia."],
+["1714–1727","Menyebar ke Amerika","Pohon kopi dari Amsterdam dihadiahkan ke Raja Louis XIV, keturunannya dibawa ke Martinique, lalu Palheta membawa bibit ke Brasil (1727). Kini Brasil produsen #1 dunia."],
+["1830–1870","Tanam paksa","Lewat Cultuurstelsel, petani Jawa wajib menanam kopi untuk Belanda. Untung besar bagi kolonial, penderitaan bagi petani. Kisahnya diangkat Multatuli dalam novel <i>Max Havelaar</i>."],
+["1870–1900","Karat daun","Jamur <i>Hemileia vastatrix</i> menghancurkan Arabika di dataran rendah Jawa. Belanda beralih ke Liberika, lalu Robusta (sekitar 1900). Itu sebabnya Indonesia kini raksasa Robusta."],
+["1884–1948","Lahirnya espresso","Moriondo mematenkan mesin seduh bertekanan di Turin (1884). Mesin tuas Gaggia (sekitar 1948) menghasilkan tekanan tinggi dan crema, cikal bakal espresso modern."],
+["1908","Filter kertas","Melitta Bentz, ibu rumah tangga di Dresden, memakai kertas buku sekolah anaknya untuk menyaring kopi. Lahirlah filter kertas & brand Melitta."],
+["1971","Gelombang kedua","Starbucks buka di Seattle sebagai toko biji kopi, lalu memopulerkan budaya kafe espresso ke seluruh dunia."],
+["2004","Gesha mengguncang","Hacienda La Esmeralda menang Best of Panama dengan Gesha. Dunia sadar varietas & kebun bisa bikin harga meledak."],
+["2015–2019","Kopi susu kekinian","Indonesia boom kedai es kopi susu gula aren: Tuku, Kopi Kenangan, Janji Jiwa, Fore. Kopi lokal naik kelas jadi gaya hidup anak muda."],
+["Sekarang","Era petani & iklim","Micro-lot ber-nama petani, proses eksperimental, lelang puluhan ribu dolar per kg, sekaligus ancaman perubahan iklim terhadap kebun Arabika."]];
+let ti=6;
+const tlR=()=>{$("#tl").innerHTML=TL.map((t,i)=>`<button class="${i===ti?"cur":""}" data-i="${i}">${t[0]}</button>`).join("");
+$("#tlc").innerHTML=`<div class="yr">${TL[ti][0]}</div><h3 style="margin:0">${TL[ti][1]}</h3><p style="margin:0">${TL[ti][2]}</p>`;
+const c=$("#tl .cur");if(c)$("#tl").scrollTo({left:c.offsetLeft-40,behavior:"smooth"})};
+$("#tl").addEventListener("click",e=>{const b=e.target.closest("button");if(b){ti=+b.dataset.i;tlR()}});
+$("#tlp").addEventListener("click",()=>{ti=(ti-1+TL.length)%TL.length;tlR()});
+$("#tln").addEventListener("click",()=>{ti=(ti+1)%TL.length;tlR()});
+$("#sejarah").addEventListener("keydown",e=>{if(e.target.closest(".tl,.tlnav")){if(e.key==="ArrowRight"){ti=(ti+1)%TL.length;tlR()}if(e.key==="ArrowLeft"){ti=(ti-1+TL.length)%TL.length;tlR()}}});
+tlR();
+
+const FL=[["Kopi","Arab <i>qahwa</i> → Turki <i>kahve</i> → Belanda <i>koffie</i> → Indonesia “kopi”. Bahasa Inggris “coffee” lewat jalur yang sama."],
+["Espresso","Bahasa Italia: “ditekan keluar”, juga bermakna “dibuat khusus/cepat untukmu”."],
+["Cappuccino","Dari warna cokelat jubah biarawan ordo Kapusin (Capuchin) di Italia."],
+["Latte","Singkatan <i>caffè latte</i> = kopi susu. Pesan “latte” saja di Italia, yang datang segelas susu."],
+["Macchiato","“Bernoda/ditandai”: espresso yang ditandai sedikit foam susu."],
+["Americano","Konon dari tentara Amerika di Italia saat Perang Dunia II yang mengencerkan espresso supaya mirip kopi di rumah."],
+["Mocha","Dari pelabuhan Mokha di Yaman, gerbang ekspor kopi dunia abad 15–17."],
+["Ristretto","“Dibatasi”: shot espresso dengan air lebih sedikit."],
+["Cortado","Dari kata Spanyol <i>cortar</i>, “memotong”: espresso dipotong susu."],
+["Affogato","“Tenggelam”: es krim vanila yang ditenggelamkan espresso."],
+["Java","Slang Inggris untuk kopi, warisan masa ketika kopi Jawa mendominasi pasar dunia."],
+["Kopi Joss","Dari bunyi “joss!” saat arang membara dicelupkan ke kopi, khas angkringan Yogyakarta."],
+["Sanger","Kopi susu khas Aceh; konon singkatan “sama-sama ngerti”, kompromi harga antara pembeli & penjual kopi."],
+["Kopi Tubruk","Bubuk kopi & gula “ditubruk” air mendidih langsung di gelas, tanpa saringan."]];
+$("#flips").innerHTML=FL.map((f,i)=>`<button class="flip" data-i="${i}" aria-pressed="false"><b>${f[0]}</b><small>tap untuk lihat asal nama</small></button>`).join("");
+$("#flips").addEventListener("click",e=>{const b=e.target.closest(".flip");if(!b)return;const f=FL[+b.dataset.i],o=!b.classList.contains("open");b.classList.toggle("open",o);b.setAttribute("aria-pressed",o);
+b.innerHTML=o?`<b style="font-size:17px">${f[0]}</b><span style="font-size:14px">${f[1]}</span>`:`<b>${f[0]}</b><small>tap untuk lihat asal nama</small>`});
+$("#cult").innerHTML=[["Warung kopi & cangkrukan","Ngopi di Jawa Timur bukan soal kopinya, tapi nongkrongnya. Satu gelas bisa buat ngobrol berjam-jam."],
+["Angkringan & kopi joss","Gerobak malam Yogyakarta dengan nasi kucing dan kopi diberi arang membara."],
+["Kopi saring Aceh","Kopi dimasak lalu “ditarik” tinggi berkali-kali lewat saringan kain. Warung kopi di Aceh buka dari subuh sampai dini hari."],
+["Kopi Tiam & Kopitiam","Pengaruh Tionghoa peranakan: kopi disangrai dengan margarin & gula, disajikan dengan roti srikaya. Contoh legendaris: Tak Kie di Glodok."],
+["Kopi luwak","Biji dari kotoran luwak. Terkenal mahal, tapi banyak yang berasal dari luwak dikandangkan dan dipaksa makan kopi. Kalau beli, pastikan dari luwak liar."],
+["Gelombang kedai lokal","Kini hampir tiap kota punya roaster & kedai spesialti sendiri, dan petani mulai menjual langsung ke kedai."]].map(c=>`<div><b>${c[0]}</b><br>${c[1]}</div>`).join("");
+
+/* merek */
+const MK={"Legenda lokal":[["Kapal Api","Surabaya · sejak 1927","#c8102e","Kopi bubuk sejuta umat, lahir di Surabaya. Satu grup dengan Kopi ABC dan Excelso."],
+["Kopi Aroma","Bandung · sejak 1930","#7a4a2a","Pabrik tua di Jalan Banceuy; biji disimpan bertahun-tahun sebelum disangrai dengan kayu bakar."],
+["Tak Kie","Glodok, Jakarta · sejak 1927","#2f6b4f","Kopitiam legendaris Pecinan Jakarta, terkenal dengan es kopinya."],
+["Liong Bulan","Bogor · sejak 1945","#d6973a","Kopi bubuk naga-bulan kesayangan warga Bogor."],
+["Torabika","Mayora","#b3202c","Pelopor kopi sachet 3-in-1 dan “Torabika Cappuccino”."],
+["Excelso","Grup Kapal Api","#1c1712","Jaringan kafe & kopi premium lokal sejak era mal 1990-an."]],
+"Roaster spesialti Indonesia":[["Tanamera Coffee","Jakarta","#2a5a3a","Roaster & kafe yang aktif mengangkat kopi origin Indonesia ke pasar global."],
+["Anomali Coffee","Jakarta","#6b3b21","Salah satu pelopor kedai kopi single origin Indonesia sejak 2000-an."],
+["Common Grounds","Jakarta","#3b6b8c","Roastery & kafe spesialti dengan program edukasi barista."],
+["Seniman Coffee","Ubud, Bali","#c47a2a","Roastery Ubud yang terkenal dengan pendekatan eksperimental & edukasi."],
+["Kopi Kalyan","Jakarta","#7b4fa0","Kedai & roaster yang fokus pada brew bar dan kopi lokal."],
+["Klinik Kopi","Yogyakarta","#b3202c","Kedai kecil yang bercerita tentang petani di tiap cangkir; populer lewat film AADC 2."],
+["Otten Coffee","Medan","#1c1712","Toko alat & biji kopi online terbesar di Indonesia, sekaligus roaster."]],
+"Chain kopi susu":[["Tuku","Jakarta · 2015","#5a3420","“Kopi Susu Tetangga” yang memicu gelombang es kopi susu gula aren."],
+["Kopi Kenangan","Jakarta · 2017","#b3202c","Chain grab-and-go yang ekspansi besar-besaran, salah satu unicorn F&B Indonesia."],
+["Janji Jiwa","Jakarta · 2018","#1c1712","Ekspansi lewat kemitraan, ribuan gerai di banyak kota."],
+["Fore Coffee","Jakarta · 2018","#2f6b4f","Chain berbasis aplikasi dengan biji kopi Indonesia."]],
+"Roaster dunia":[["Tim Wendelboe","Oslo · 2007","#1c1712","Juara barista dunia yang membangun roastery bergaya Nordic light roast & kerja langsung dengan petani."],
+["La Cabra","Aarhus, Denmark","#c9b23a","Ikon gaya Skandinavia: roast terang, bersih, kemasan minimalis."],
+["Square Mile","London · 2008","#2a2a2a","Didirikan juara barista dunia; berpengaruh besar ke kultur espresso Eropa."],
+["Onyx Coffee Lab","Arkansas, AS","#1c1712","Terkenal dengan lot kompetisi & kemasan desain modern."],
+["Blue Bottle","Oakland, AS · 2002","#3b6b8c","Pelopor gaya pour over di AS, kini punya kafe di Jepang & Asia."],
+["% Arabica","Kyoto · 2014","#9a9a9a","Kafe minimalis dengan antrean panjang di banyak negara, juga punya kebun di Hawaii."]],
+"Merek global":[["Lavazza","Turin · 1895","#16336b","Raksasa kopi Italia, ikon blend espresso supermarket."],
+["illy","Trieste · 1933","#c8102e","Blend 100% Arabika dalam kaleng bertekanan; pelopor kemasan nitrogen."],
+["Nescafé","Swiss · 1938","#b3202c","Mempopulerkan kopi instan ke seluruh dunia."],
+["Starbucks","Seattle · 1971","#00704a","Ikon gelombang kedua; lini Reserve-nya menjual single origin."]]};
+let mk="Legenda lokal";
+const mkR=()=>{tabs($("#mkTabs"),Object.keys(MK),mk);$("#shelf").innerHTML=MK[mk].map(b=>`<div class="bag" style="--c:${b[2]}"><div class="top"></div><div class="in"><h4>${b[0]}</h4><div class="meta">${b[1]}</div><p>${b[3]}</p></div></div>`).join("")};
+$("#mkTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){mk=b.dataset.t;mkR()}});mkR();
+
+/* alat */
+const AL={"Mesin espresso":[["La Marzocco","Firenze, Italia · 1927",3,"Linea & GS3; standar kafe spesialti dunia."],["Victoria Arduino","Italia",3,"Black Eagle, mesin resmi World Barista Championship."],["Slayer","Seattle, AS",3,"Kontrol tekanan untuk eksplorasi rasa."],["Nuova Simonelli","Italia",3,"Appia & Aurelia, kuda beban kafe."],["Rancilio","Italia · 1927",2,"Silvia, mesin rumahan legendaris yang awet."],["Gaggia","Milan · 1947",1,"Pelopor crema; Gaggia Classic favorit pemula."],["Breville / Sage","Australia",1,"Bambino & Barista Express, all-in-one untuk rumah."],["Lelit & Rocket","Italia",2,"Mesin dual boiler/E61 untuk home barista serius."]],
+"Grinder":[["Mahlkönig","Jerman",3,"EK43, grinder yang mengubah cara barista kompetisi bikin espresso."],["Mazzer","Italia",3,"Grinder kafe klasik yang tahan banting."],["Eureka","Italia",2,"Mignon, grinder espresso rumahan senyap."],["Niche Zero","Inggris",2,"Single dosing, retensi nyaris nol."],["Comandante","Jerman",2,"C40, grinder manual ikonik untuk filter."],["Timemore","Tiongkok · 2012",1,"Chestnut C2/C3, grinder manual terjangkau sejuta umat."],["1Zpresso","Taiwan",2,"Grinder manual presisi untuk filter & espresso."],["Baratza","AS",1,"Encore, grinder elektrik pemula yang gampang diservis."]],
+"Alat seduh manual":[["Hario V60","Jepang · 2004",1,"Dripper kerucut berulir spiral; ikon pour over."],["Kalita Wave","Jepang",1,"Dasar datar 3 lubang, lebih pemaaf."],["Origami","Jepang",2,"Dripper keramik lipat yang cantik, bisa pakai filter V60 atau Wave."],["Chemex","AS · 1941",1,"Kaca + kayu, filter tebal; dipajang di MoMA."],["AeroPress","AS · 2005",1,"Ciptaan Alan Adler (penemu frisbee Aerobie)."],["Bialetti Moka","Italia · 1933",1,"Moka pot segi delapan dengan maskot kumis."],["Bodum French Press","Denmark",1,"French press paling dikenal di dunia."],["Hario Switch","Jepang",1,"V60 dengan katup: bisa immersion atau pour over."]],
+"Kettle & timbangan":[["Fellow Stagg","San Francisco, AS",2,"Kettle leher angsa elektrik berdesain ikonik."],["Hario Buono","Jepang",1,"Kettle leher angsa klasik untuk kompor."],["Brewista","AS",2,"Kettle & timbangan dengan mode seduh."],["Acaia","Taiwan/AS",3,"Pearl & Lunar, timbangan kompetisi barista."],["Timemore Black Mirror","Tiongkok",1,"Timbangan + timer terjangkau."]],
+"Mesin roasting":[["Probat","Jerman · 1868",3,"Produsen roaster tertua yang masih aktif."],["Giesen","Belanda",3,"Roaster drum favorit roastery spesialti."],["Loring","AS",3,"Roaster konveksi hemat energi, minim asap."],["Diedrich","AS",3,"Roaster infra merah untuk skala kecil-menengah."],["Aillio Bullet","Taiwan",2,"Roaster 1 kg untuk home roaster & sample."]]};
+let at="Mesin espresso";const TN=["","Pemula","Hobi serius","Kafe/pro"];
+const alR=()=>{tabs($("#alTabs"),Object.keys(AL),at);$("#tools").innerHTML=AL[at].map(t=>`<div class="tool"><span class="tier t${t[2]}">${TN[t[2]]}</span><h4>${t[0]}</h4><div class="meta">${t[1]}</div><div style="font-size:14px">${t[3]}</div></div>`).join("")};
+$("#alTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){at=b.dataset.t;alR()}});alR();
+const KIT={"Pemula hemat":["Dripper V60 plastik atau moka pot","Grinder manual entry (mis. Timemore C2)","Timbangan dapur digital 0,1 g","Kettle biasa + termometer, atau tunggu 30 detik setelah mendidih","Biji kopi segar 200 g dari roaster lokal"],
+"Manual serius":["V60 / Origami / Kalita Wave","Grinder manual premium (Comandante C40 / 1Zpresso)","Kettle leher angsa dengan pengatur suhu","Timbangan dengan timer","Air mineral rendah mineral + beberapa origin buat dibandingkan"],
+"Espresso di rumah":["Mesin entry (Gaggia Classic / Breville Bambino)","Grinder khusus espresso (Eureka Mignon / Niche Zero)","Tamper & distribusi yang pas ukuran basket","Timbangan kecil untuk dose & yield","Milk jug 350 ml buat latihan latte art"]};
+let kt="Pemula hemat";
+const kR=()=>{$("#kitTabs").innerHTML=Object.keys(KIT).map(k=>`<button class="${k===kt?"on":""}" data-t="${k}"><span>${k}</span></button>`).join("");$("#kit").innerHTML=`<ol>${KIT[kt].map(x=>`<li>${x}</li>`).join("")}</ol><p class="small" style="color:#aeb6bb;margin-top:10px">Tips: kalau budget terbatas, prioritaskan grinder. Grinder bagus + dripper murah > dripper mahal + grinder jelek.</p>`};
+$("#kitTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){kt=b.dataset.t;kR()}});kR();
+
+/* dunia */
+const DU=[["Asia","Indonesia","Kopi Tubruk","Bubuk halus + gula diseduh langsung di gelas, tunggu ampas turun.","Diminum pelan dari atas; jangan diaduk setelah ampas mengendap."],
+["Asia","Indonesia","Kopi Joss","Kopi tubruk diberi sebongkah arang membara.","Diklaim menurunkan keasaman; yang pasti, rasanya smoky."],
+["Asia","Indonesia","Sanger Aceh","Kopi saring + susu kental manis sedikit, ditarik hingga berbusa.","Lebih ringan dari kopi susu biasa."],
+["Asia","Indonesia","Es Kopi Susu Gula Aren","Espresso + susu segar + gula aren + es.","Menu wajib hampir semua kedai sejak 2017-an."],
+["Asia","Vietnam","Cà Phê Sữa Đá","Robusta diteteskan lewat phin ke susu kental manis, lalu dituang ke es.","Kuat, manis, pahit; teman siang di Saigon."],
+["Asia","Vietnam","Cà Phê Trứng (egg coffee)","Kuning telur dikocok dengan gula & susu kental jadi krim, di atas kopi.","Lahir di Hanoi 1946 saat susu langka."],
+["Asia","Malaysia & Singapura","Kopi-O / Kopi-C","Kopi kopitiam, biji disangrai dengan margarin & gula.","Kode pesan: O = hitam manis, C = susu evaporasi, Kosong = tanpa gula, Peng = es."],
+["Asia","Hong Kong","Yuenyeung","Campuran kopi dan teh susu ala Hong Kong.","Namanya dari pasangan bebek mandarin: dua yang serasi."],
+["Asia","Korea","Dalgona Coffee","Kopi instan + gula + air dikocok jadi krim, di atas susu.","Viral sedunia di awal pandemi 2020."],
+["Asia","India","South Indian Filter Coffee","Kopi + chicory diseduh dengan filter logam, dicampur susu panas.","Dituang bolak-balik antara tumbler & davara biar berbusa."],
+["Asia","Jepang","Kissaten & Canned Coffee","Pour over & siphon di kafe klasik; kopi kaleng panas/dingin dari mesin otomatis.","Jepang punya budaya kopi kaleng terbesar di dunia."],
+["Timur Tengah & Afrika","Turki","Türk Kahvesi","Bubuk sangat halus direbus di cezve, disajikan dengan ampas.","Diakui UNESCO sebagai warisan budaya tak benda (2013)."],
+["Timur Tengah & Afrika","Arab Saudi & Teluk","Qahwa Arab","Kopi light roast direbus dengan kapulaga, kadang saffron.","Disajikan sedikit-sedikit di cangkir kecil sebagai simbol keramahan."],
+["Timur Tengah & Afrika","Ethiopia","Buna (upacara kopi)","Biji disangrai di depan tamu, ditumbuk, diseduh di jebena, tiga putaran.","Putaran ketiga disebut baraka, “berkah”."],
+["Eropa","Italia","Caffè al banco","Espresso diminum berdiri di bar, cepat, murah.","Cappuccino biasanya cuma diminum pagi hari."],
+["Eropa","Austria","Wiener Melange","Espresso + susu + foam, mirip cappuccino.","Bagian dari budaya kafe Wina yang juga diakui UNESCO."],
+["Eropa","Yunani","Frappé & Freddo","Frappé: kopi instan dikocok dengan es; Freddo: espresso dingin berbusa.","Frappé lahir tak sengaja di Thessaloniki tahun 1957."],
+["Eropa","Irlandia","Irish Coffee","Kopi panas + whiskey + gula, ditutup krim kental.","Diciptakan di bandara Foynes untuk penumpang yang kedinginan."],
+["Eropa","Finlandia & Swedia","Kaffeost","Potongan keju dimasukkan ke kopi panas, dimakan setelah melunak.","Finlandia termasuk peminum kopi terbanyak per kapita."],
+["Eropa","Prancis","Café au Lait","Kopi filter + susu panas, disajikan di mangkuk.","Dicelup croissant saat sarapan."],
+["Amerika","Meksiko","Café de Olla","Kopi direbus di periuk tanah liat dengan piloncillo & kayu manis.","Rasa manis rempah, cocok di udara dingin."],
+["Amerika","Kuba","Cafecito","Espresso dengan espumita: gula dikocok dengan tetesan pertama kopi.","Dibagi ke teman-teman dalam cangkir kecil."],
+["Amerika","Brasil","Cafezinho","Kopi kecil manis ditawarkan sebagai tanda keramahan.","Ditawarkan di rumah, kantor, bahkan bengkel."],
+["Amerika","Kolombia","Tinto","Kopi hitam encer dalam gelas kecil.","Ironisnya, kopi terbaik Kolombia justru diekspor."],
+["Oseania","Australia & Selandia Baru","Flat White","Double shot + microfoam tipis.","Dua negara ini masih saling klaim sebagai penemunya."]];
+let dz="Semua";const DZ=["Semua","Asia","Timur Tengah & Afrika","Eropa","Amerika","Oseania"];
+const duR=()=>{$("#duTabs").innerHTML=DZ.map(t=>`<button class="${t===dz?"on":""}" data-t="${t}"><span>${t}</span></button>`).join("")+`<button class="rnd" id="rnd">Acak</button>`;
+$("#stamps").innerHTML=DU.map((d,i)=>[d,i]).filter(([d])=>dz==="Semua"||d[0]===dz).map(([d,i])=>`<div class="stamp" id="st${i}"><div class="ctry">${d[1]}</div><h4>${d[2]}</h4><p>${d[3]}</p><div class="fun">${d[4]}</div></div>`).join("")};
+$("#duTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+if(b.id==="rnd"){dz="Semua";duR();const i=Math.floor(Math.random()*DU.length),el=$("#st"+i);el.classList.add("hit");el.scrollIntoView({behavior:"smooth",block:"center"});setTimeout(()=>el.classList.remove("hit"),2200);return}
+dz=b.dataset.t;duR()});duR();
+}
+
+</script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const rp=n=>"Rp"+Math.round(n).toLocaleString("id");
+let ST={};try{ST=JSON.parse(localStorage.getItem("kopi101b")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("kopi101b",JSON.stringify(ST))}catch(e){}};
+ST.done=ST.done||{};
+
+/* ===== struktur ===== */
+const PARTS=[["Kenalan","Sejarah, mitos, dan selera lu sendiri","#c47a2a"],["Dari kebun","Tanaman, varietas, origin, panen, proses","#2f7a4c"],["Industri & orangnya","Petani, harga, merek, karier","#b3202c"],["Sangrai & seduh di rumah","Roasting sampai benerin kopi asem","#6b3b21"],["Di cangkir","Menu, latte art, resep, rasa, kafein","#3b6b8c"],["Lulus & buka usaha","HPP, ujian, kamus","#1a110c"]];
+const CH=[["sejarah","Sejarah & budaya",0],["mitos","Mitos atau fakta",0],["selera","Kopi lu yang mana?",0],
+["spesies","Spesies kopi",1],["varietas","Varietas",1],["peta","Peta dunia & ketinggian",1],["indonesia","Indonesia dalam angka",1],["panen","Panen",1],["proses","Proses pascapanen",1],
+["idealis","Era kopi idealis",2],["rantai","Ke mana uangnya?",2],["merek","Merek beans",2],["karier","Karier di kopi",2],
+["roasting","Roasting",3],["simpan","Umur & simpan biji",3],["grind","Gilingan",3],["seduh","Metode seduh",3],["alat","Alat & mesin",3],["rasio","Kalkulator rasio",3],["dokter","Dokter ekstraksi",3],
+["minuman","Menu espresso",4],["latteart","Latte art",4],["dunia","Kopi keliling dunia",4],["resep","Resep signature",4],["pairing","Pairing makanan",4],["cupping","Cupping & roda rasa",4],["kafein","Kalkulator kafein",4],
+["hpp","Kalkulator HPP",5],["kuis","Kuis akhir",5],["glosarium","Glosarium",5]].filter(c=>document.getElementById(c[0]));
+const idx=Object.fromEntries(CH.map((c,i)=>[c[0],i]));
+
+/* part bands */
+PARTS.forEach((p,pi)=>{const first=CH.find(c=>c[2]===pi);if(!first)return;const sec=document.getElementById(first[0]);
+const d=document.createElement("div");d.className="partband";d.id="babak-"+(pi+1);
+d.innerHTML=`<div class="row"><div class="n">${pi+1}</div><div><div class="k" style="color:#b3a28f">Babak ${pi+1} dari ${PARTS.length}</div><h2>${p[0]}</h2><p>${CH.filter(c=>c[2]===pi).map(c=>c[1]).join(" · ")}</p></div></div>`;
+let anchor=sec;const prevStyle=sec.previousElementSibling;if(prevStyle&&prevStyle.tagName==="STYLE")anchor=prevStyle;anchor.before(d)});
+
+/* end-of-chapter bars */
+CH.forEach((c,i)=>{const w=document.querySelector("#"+c[0]+" > .wrap");if(!w)return;const nx=CH[i+1];
+const e=document.createElement("div");e.className="chend";
+e.innerHTML=`<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="done" data-id="${c[0]}">✓ Udah paham</button><button class="share" data-id="${c[0]}" style="color:inherit">Salin link bab</button></div>${nx?`<a href="#${nx[0]}">Lanjut: ${nx[1]} →</a>`:`<a href="#mulai">Balik ke peta belajar ↑</a>`}`;w.appendChild(e)});
+const toast=t=>{const el=$("#toast");el.textContent=t;el.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove("show"),2600)};
+document.addEventListener("click",e=>{const b=e.target.closest(".chend .share");if(!b)return;const url=location.origin+location.pathname+"#"+b.dataset.id,name=CH[idx[b.dataset.id]][1];
+const fb=()=>toast("Salin manual: "+url);try{navigator.clipboard.writeText(url).then(()=>toast("Link “"+name+"” disalin"),fb)}catch(err){fb()}});
+document.addEventListener("click",e=>{const b=e.target.closest(".chend .done");if(!b)return;const id=b.dataset.id;ST.done[id]=!ST.done[id];save();paint()});
+
+const paint=()=>{const n=CH.filter(c=>ST.done[c[0]]).length;$("#wDone").textContent=`${n}/${CH.length} paham`;
+$$(".chend .done").forEach(b=>{const ok=!!ST.done[b.dataset.id];b.classList.toggle("ok",ok);b.textContent=ok?"✓ Udah paham":"Tandai udah paham"});
+$("#parts").innerHTML=PARTS.map((p,pi)=>{const cs=CH.filter(c=>c[2]===pi),d=cs.filter(c=>ST.done[c[0]]).length;
+return `<div class="part" style="--pc:${p[2]}"><div class="pn">${pi+1}</div><h3>${p[0]}</h3><p>${p[1]}</p><div class="pbar"><i style="width:${cs.length?d/cs.length*100:0}%"></i></div><div class="small">${d}/${cs.length} bab</div>${cs.map(c=>`<a href="#${c[0]}"><span>${c[1]}</span>${ST.done[c[0]]?"<i>✓</i>":""}</a>`).join("")}</div>`}).join("");
+$("#dlist").innerHTML=PARTS.map((p,pi)=>`<div class="dpart"><h4>Babak ${pi+1} · ${p[0]}</h4>${CH.filter(c=>c[2]===pi).map(c=>`<a href="#${c[0]}" data-id="${c[0]}"><span>${c[1]}</span>${ST.done[c[0]]?"<i>✓</i>":""}</a>`).join("")}</div>`).join("")};
+paint();
+
+const ROUTES={"Baru banget":["sejarah","selera","spesies","seduh","rasio","minuman"],"Mau seduh di rumah":["simpan","grind","seduh","alat","rasio","dokter"],"Mau buka kedai":["merek","alat","minuman","resep","rantai","hpp"],"Penasaran origin":["varietas","peta","indonesia","proses","idealis","cupping"]};
+let rt="Baru banget";const rR=()=>{$("#routeTabs").innerHTML=Object.keys(ROUTES).map(k=>`<button class="${k===rt?"on":""}" data-t="${k}"><span>${k}</span></button>`).join("");
+$("#rpath").innerHTML=ROUTES[rt].filter(id=>idx[id]!=null).map((id,i)=>`${i?"<em>→</em>":""}<a href="#${id}">${CH[idx[id]][1]}</a>`).join("")};
+$("#routeTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){rt=b.dataset.t;rR()}});rR();
+
+/* drawer + search */
+const dr=$("#drawer"),open=()=>{dr.classList.add("show");paint();setTimeout(()=>$("#gsearch").focus(),50)},close=()=>dr.classList.remove("show");
+$("#tocBtn").addEventListener("click",open);$("#dClose").addEventListener("click",close);
+dr.addEventListener("click",e=>{if(e.target===dr||e.target.closest("a"))close()});
+addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let IX=null;const build=()=>IX=CH.map(c=>[c,(document.getElementById(c[0]).innerText||"").replace(/\s+/g," ")]);
+$("#gsearch").addEventListener("input",e=>{const q=e.target.value.trim().toLowerCase();if(!IX)build();if(q.length<2){$("#sres").innerHTML="";return}
+const hits=IX.map(([c,t])=>{const i=t.toLowerCase().indexOf(q);return i<0?null:[c,t,i]}).filter(Boolean);
+$("#sres").innerHTML=hits.length?hits.slice(0,12).map(([c,t,i])=>{const a=Math.max(0,i-50),sn=t.slice(a,i+q.length+60);const j=i-a;
+return `<a href="#${c[0]}"><b>${c[1]}</b>${a?"…":""}${esc(sn.slice(0,j))}<mark>${esc(sn.slice(j,j+q.length))}</mark>${esc(sn.slice(j+q.length))}…</a>`}).join(""):`<p class="small">Nggak ketemu “${esc(q)}”. Beberapa isi ada di balik tab; coba kata lain.</p>`});
+
+/* where am I */
+const secs=CH.map(c=>document.getElementById(c[0]));
+const where=()=>{let cur=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<140)cur=i});
+if(cur<0){$("#wPart").textContent="Kopi 101";$("#wCh").textContent="Mulai di sini";return}
+$("#wPart").textContent=`Babak ${CH[cur][2]+1} · ${PARTS[CH[cur][2]][0]}`;$("#wCh").textContent=CH[cur][1];
+$$("#dlist a").forEach(a=>a.classList.toggle("cur",a.dataset.id===CH[cur][0]))};
+addEventListener("scroll",where,{passive:true});where();
+
+/* ===== mitos ===== */
+const MY=[["Dark roast kafeinnya lebih tinggi dari light roast.",0,"Per biji kafeinnya hampir sama; roasting nggak banyak merusak kafein. Kalau ditakar pakai sendok, dark roast malah sedikit lebih rendah karena bijinya lebih ringan & mengembang."],
+["Biji kopi sebenarnya adalah biji dari buah.",1,"Betul. Biji kopi adalah inti dari buah “cherry” kopi; biasanya ada dua biji per buah."],
+["Robusta pasti kualitasnya jelek.",0,"Robusta yang dipetik merah dan diproses rapi (fine robusta) bisa manis, bersih, dan dinilai tinggi. Yang bikin jelek biasanya panen asal-asalan."],
+["Espresso adalah salah satu jenis biji kopi.",0,"Espresso itu metode seduh bertekanan. Biji apa pun bisa dibuat espresso."],
+["Rasa asam di kopi berarti kopinya basi.",0,"Acidity cerah seperti jeruk atau apel adalah tanda kualitas, terutama di kopi dataran tinggi. Asam yang tajam dan aneh baru tanda under-extraction atau cacat."],
+["Kopi luwak pasti kopi paling enak.",0,"Harganya mahal karena prosesnya unik, bukan karena pasti paling enak. Banyak luwak dikandangkan dan dipaksa makan kopi, jadi ada masalah etika."],
+["Indonesia termasuk lima besar produsen kopi dunia.",1,"Data USDA 2024/25 menempatkan Indonesia di urutan kelima dengan 10,7 juta karung, mayoritas Robusta."],
+["Kopi paling enak diseduh di hari yang sama dengan roasting.",0,"Biji perlu ‘istirahat’ beberapa hari untuk melepas CO₂. Untuk filter biasanya mulai enak di hari ke-4 sampai ke-30."],
+["Menyimpan biji kopi di kulkas bikin awet.",0,"Kulkas lembap dan penuh bau makanan. Lebih baik wadah kedap di suhu ruang, atau freezer untuk simpan jangka panjang dalam porsi tertutup."],
+["Minum kopi pasti bikin dehidrasi.",0,"Kafein memang sedikit diuretik, tapi dalam jumlah wajar cairan dari kopi tetap ikut menghidrasi."],
+["Nama Mocha berasal dari pelabuhan di Yaman.",1,"Pelabuhan Mokha dulu jadi gerbang utama ekspor kopi dunia."],
+["Arabika punya kafein lebih sedikit daripada Robusta.",1,"Arabika sekitar 1,2–1,5%, Robusta sekitar 2,2–2,7%."]];
+let mi=0,ms=0;
+const mDraw=()=>{if(mi>=MY.length){$("#mstack").innerHTML=`<div class="mycard" style="cursor:default"><div class="q">Skor: ${ms}/${MY.length}</div><div class="hint">${ms>=10?"Lu udah bukan pemula.":"Lumayan! Banyak mitos memang beredar."}</div><button id="mAgain" style="margin-top:16px;color:#2a1520;align-self:start">Main lagi</button></div>`;return}
+$("#mstack").innerHTML=`<div class="mycard" id="mcard"><div class="small" style="color:#7a5a66">Kartu ${mi+1} dari ${MY.length} · skor ${ms}</div><div class="q">${MY[mi][0]}</div><div class="hint">← geser kiri: mitos · geser kanan: fakta →</div></div>`;
+const c=$("#mcard");let x0=null,dx=0;
+c.addEventListener("pointerdown",e=>{x0=e.clientX;c.setPointerCapture(e.pointerId);c.style.transition="none"});
+c.addEventListener("pointermove",e=>{if(x0==null)return;dx=e.clientX-x0;c.style.transform=`translateX(${dx}px) rotate(${dx/20}deg)`});
+const up=()=>{if(x0==null)return;c.style.transition="";x0=null;if(Math.abs(dx)>90)mAns(dx>0?1:0);else c.style.transform="";dx=0};
+c.addEventListener("pointerup",up);c.addEventListener("pointercancel",up)};
+const mAns=a=>{if(mi>=MY.length)return;const m=MY[mi],ok=a===m[1];if(ok)ms++;
+const c=$("#mcard");if(c)c.style.transform=`translateX(${a?400:-400}px) rotate(${a?20:-20}deg)`;
+$("#mres").innerHTML=`<div class="v" style="color:${ok?"#7fd49a":"#ff8f8f"}">${ok?"Betul!":"Kurang tepat."} Ini ${m[1]?"fakta":"mitos"}.</div><p style="margin:8px 0 0">${m[2]}</p>`;
+mi++;setTimeout(mDraw,280)};
+$("#mM").addEventListener("click",()=>mAns(0));$("#mF").addEventListener("click",()=>mAns(1));
+$("#mstack").addEventListener("click",e=>{if(e.target.id==="mAgain"){mi=0;ms=0;$("#mres").innerHTML="";mDraw()}});
+$("#mitos").addEventListener("keydown",e=>{if(e.target.matches("input"))return;if(e.key==="ArrowLeft")mAns(0);if(e.key==="ArrowRight")mAns(1)});
+$("#mres").innerHTML=`<div class="v">Siap?</div><p style="margin:8px 0 0">12 kartu. Penjelasan muncul di sini setelah lu jawab.</p>`;mDraw();
+
+/* ===== selera ===== */
+const PF={fruity:["Si Penjelajah Buah","Lu suka kopi yang segar dan ‘nyala’, kayak jus buah.","Ethiopia Guji/Sidama natural, Kenya, Preanger natural","Natural atau anaerobic","Light","V60 atau AeroPress","Single origin manual brew, atau es kopi hitam pakai beans natural"],
+floral:["Si Elegan","Lu suka yang ringan, wangi, dan bersih kayak teh.","Yirgacheffe washed, Gesha, Kintamani washed","Washed","Light","V60 atau Chemex","Pour over washed, coba Gesha kalau lagi pengin naik level"],
+choco:["Si Cokelat Nyaman","Lu suka manis cokelat-kacang yang aman dan hangat.","Brasil, Toraja, Bajawa Flores, Gayo honey","Natural, honey, giling basah","Medium","French press, moka pot, AeroPress","Americano atau flat white dari blend cokelat"],
+milk:["Si Kopi Susu Garis Keras","Kopi buat lu = teman susu dan gula aren.","Blend Arabika-Robusta, Gayo/Mandailing + Robusta Temanggung","Natural / giling basah","Medium-dark","Espresso atau moka pot + susu","Es kopi susu gula aren, latte, piccolo"],
+bold:["Si Tradisional Tangguh","Lu suka kopi pahit tegas yang nampol.","Robusta Lampung, Temanggung, Dampit; Liberika Jambi","Natural petik merah","Medium-dark","Tubruk, Vietnam drip","Kopi tubruk, kopi joss, Vietnam drip, atau fine robusta"],
+adv:["Si Eksperimentalis","Lu penasaran sama rasa-rasa yang nggak biasa.","Lot anaerobic/thermal shock Kolombia, micro-lot Preanger & Gayo","Anaerobic, carbonic, lactic, yeast","Light","AeroPress, V60, espresso tonic","Signature drink, espresso tonic, atau lot kompetisi"]};
+const SQ=[["Rasa yang paling lu cari?",[["Buah asam segar",{fruity:3,adv:1}],["Bunga & teh",{floral:3}],["Cokelat & kacang",{choco:3}],["Pahit tegas",{bold:3}]]],
+["Kopi lu biasanya…",[["Hitam tanpa apa-apa",{fruity:1,floral:2,adv:1}],["Pakai susu",{milk:3,choco:1}],["Manis pakai gula",{bold:2,milk:1}],["Tergantung mood",{choco:1,adv:1}]]],
+["Alat di rumah?",[["Nggak ada, beli di kedai",{milk:2}],["Tubruk / saringan",{bold:2,choco:1}],["V60 / AeroPress",{fruity:1,floral:1,adv:1}],["Moka pot / mesin espresso",{milk:1,choco:2}]]],
+["Kalau lihat menu aneh (mis. kopi fermentasi rasa wine)…",[["Langsung pesan",{adv:3,fruity:1}],["Coba kalau dikasih tester",{fruity:1,floral:1}],["Mending yang aman",{choco:2,milk:1}],["Ngapain, kopi ya kopi",{bold:3}]]],
+["Lu minum kopi buat…",[["Melek & fokus",{bold:2,milk:1}],["Nikmatin rasa",{floral:2,fruity:1,adv:1}],["Teman nongkrong",{milk:2,choco:1}],["Ritual santai",{choco:2,floral:1}]]]];
+let sq=0,sc={};
+const sR=()=>{if(sq>=SQ.length){const k=Object.entries(sc).sort((a,b)=>b[1]-a[1])[0][0],p=PF[k];
+$("#sbox").innerHTML=`<div class="k">Hasil lu</div><h3 style="font-size:32px">${p[0]}</h3><p>${p[1]}</p><dl class="resgrid"><dt>Origin</dt><dd>${p[2]}</dd><dt>Proses</dt><dd>${p[3]}</dd><dt>Roast</dt><dd>${p[4]}</dd><dt>Seduh</dt><dd>${p[5]}</dd><dt>Pesan di kedai</dt><dd>${p[6]}</dd></dl><button id="sAgain" style="color:#2a1a0c">Ulangi</button>`;return}
+const q=SQ[sq];$("#sbox").innerHTML=`<div class="dots">${SQ.map((_,i)=>`<i class="${i<=sq?"on":""}"></i>`).join("")}</div><h3 style="margin-top:14px">${q[0]}</h3><div class="sopts">${q[1].map((o,i)=>`<button data-i="${i}">${o[0]}</button>`).join("")}</div>`};
+$("#sbox").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.id==="sAgain"){sq=0;sc={};sR();return}
+const o=SQ[sq][1][+b.dataset.i][1];for(const k in o)sc[k]=(sc[k]||0)+o[k];sq++;sR()});sR();
+
+/* ===== indonesia ===== */
+$("#tiles").innerHTML=[["#5","produsen kopi dunia (USDA 2024/25)"],["10,7 jt","karung produksi 2024/25: 9,3 jt Robusta + 1,4 jt Arabika"],["±87%","porsi Robusta dalam produksi nasional"],["#3","produsen Robusta dunia"],["6,1 jt","karung biji hijau diekspor 2024/25 (#7 eksportir dunia)"],["1,25 jt ha","luas kebun kopi 2024 (BPS)"],["US$1,64 M","nilai ekspor kopi 2024, naik 76% dari 2023 (BPS)"],["12,5 jt","karung: proyeksi USDA untuk 2025/26"]].map(t=>`<div class="tile"><b>${t[0]}</b><span>${t[1]}</span></div>`).join("");
+const PV={"Nilai ekspor 2024":[["Lampung",840],["Sumatera Utara",305.8],["Jawa Timur",260.1],["Aceh",155]],"Luas kebun 2024":[["Sumatera Selatan",267.28],["Lampung",152.48]]};
+const PU={"Nilai ekspor 2024":v=>"US$"+v.toLocaleString("id")+" jt","Luas kebun 2024":v=>v.toLocaleString("id")+" rb ha"};
+let pv="Nilai ekspor 2024";const pR=()=>{$("#provTabs").innerHTML=Object.keys(PV).map(k=>`<button class="${k===pv?"on":""}" data-t="${k}"><span>${k}</span></button>`).join("");const mx=Math.max(...PV[pv].map(r=>r[1]));
+$("#hbars").innerHTML=PV[pv].map(r=>`<div class="row"><span>${r[0]}</span><div class="bar"><i style="width:${r[1]/mx*100}%"></i></div><span class="v">${PU[pv](r[1])}</span></div>`).join("")+(pv==="Nilai ekspor 2024"?`<p class="small">Lampung sendiri menyumbang sekitar 51% nilai ekspor kopi nasional.</p>`:`<p class="small">Dua provinsi lumbung Robusta ini saja menguasai sepertiga lebih luas kebun kopi nasional.</p>`)};
+$("#provTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pv=b.dataset.t;pR()}});pR();
+
+/* ===== rantai ===== */
+const RC=[["Petani",5,"#2f7a4c","Menanam, memetik, sering juga memproses."],["Pengepul, prosesor & eksportir",4,"#5b8a3a","Mengumpulkan, sortir, kupas, angkut."],["Roaster",9,"#6b3b21","Biji hijau, sangrai, kemasan, margin roaster."],["Bahan lain",17,"#c47a2a","Susu, gula aren, es, cup, sedotan."],["Sewa & listrik",15,"#3b6b8c","Tempat, listrik mesin, air."],["Gaji",16,"#7b4fa0","Barista & staf."],["Aplikasi, pajak, promo",14,"#8a8f96","Komisi ojol, pajak, marketing."],["Laba kedai",20,"#b3202c","Sisa sebelum cicilan alat & balik modal."]];
+const rcR=()=>{const v=+$("#rpr").value;$("#rprv").textContent=rp(v);
+$("#sbar").innerHTML=RC.map(r=>`<div style="flex:${r[1]};background:${r[2]}">${r[1]>=9?r[1]+"%":""}</div>`).join("");
+$("#chain").innerHTML=RC.map(r=>`<div style="--c:${r[2]}"><span class="small" style="color:#b9c6cd">${r[0]} · ±${r[1]}%</span><b>${rp(v*r[1]/100)}</b>${r[3]}</div>`).join("")};
+$("#rpr").addEventListener("input",rcR);rcR();
+
+/* ===== karier ===== */
+$("#jobs").innerHTML=[["Barista","Menyeduh, kalibrasi espresso, melayani tamu.","Mulai: kursus barista / magang di kedai"],["Head barista / trainer","Menyusun resep, melatih tim, jaga konsistensi.","Mulai: 2–3 tahun di bar + SCA Barista"],["Roaster","Mengatur profil sangrai, QC, konsistensi batch.","Mulai: asisten roaster, SCA Roasting"],["Q-grader / QC","Menilai mutu biji lewat cupping & analisis cacat.","Mulai: latihan sensory, ujian CQI"],["Green buyer / sourcing","Cari & beli biji langsung ke petani dan eksportir.","Mulai: cupping rutin, kenal origin, bahasa Inggris"],["Processor / produsen","Mengelola kebun & proses pascapanen.","Mulai: kerja di washing station / kebun"],["Teknisi mesin","Servis mesin espresso & grinder.","Mulai: elektro/mekanik + pelatihan brand mesin"],["Pemilik kedai / brand","Konsep, menu, keuangan, tim.","Mulai: hitung HPP dulu (lihat babak 6)"]].map(j=>`<div class="job"><h4>${j[0]}</h4><div style="font-size:14px">${j[1]}</div><div class="s">${j[2]}</div></div>`).join("");
+
+/* ===== simpan ===== */
+const fR=()=>{const d=+$("#fd").value;$("#fdv").textContent=d;let s,t,c;
+if(d<4){s="Terlalu segar";c="#c9b23a";t="Masih banyak CO₂: bloom meledak-ledak, ekstraksi nggak rata, rasa tajam. Tunggu beberapa hari."}
+else if(d<=30){s="Masa emas";c="#3d8a5a";t=d<7?"Mulai enak untuk filter. Untuk espresso biasanya masih perlu istirahat sampai ±7 hari.":"Aroma dan rasa di puncak. Habiskan di periode ini."}
+else if(d<=60){s="Mulai pudar";c="#c47a2a";t="Masih layak, tapi aroma buah & bunga mulai hilang. Cocok buat kopi susu atau cold brew."}
+else{s="Basi";c="#8a6a58";t="Rasa datar, kertas, kadang tengik karena minyak teroksidasi. Kalau masih ada, jadikan cold brew atau penyerap bau kulkas."}
+$("#fst").textContent=s;$("#fst").style.color=c;$("#fdesc").textContent=t};
+$("#fd").addEventListener("input",fR);fR();
+
+/* ===== latte art ===== */
+const W="#fbf3e6",CR="#8a4f25";
+const cup=`<circle cx="100" cy="100" r="96" fill="#e9e2d6"/><circle cx="100" cy="100" r="80" fill="${CR}"/><circle cx="100" cy="100" r="80" fill="none" stroke="#6b3a19" stroke-width="3"/>`;
+let ros="";for(let i=0;i<8;i++){const y=150-i*12,w=46-i*5;ros+=`<path d="M${100-w} ${y} Q100 ${y-18} ${100+w} ${y}" stroke="${W}" stroke-width="7" fill="none" stroke-linecap="round"/>`}
+const LA=[["Heart (hati)",`<path d="M100 150 C58 122 44 96 60 76 C73 60 93 63 100 82 C107 63 127 60 140 76 C156 96 142 122 100 150Z" fill="${W}"/>`,["Tuang espresso, miringkan cangkir ±45°.","Tuang susu agak tinggi dan pelan ke tengah sampai cangkir setengah penuh (susu ‘tenggelam’).","Turunkan pitcher sedekat mungkin ke permukaan, percepat aliran: bulatan putih mulai muncul.","Saat hampir penuh, tegakkan cangkir dan tetap tuang di titik yang sama sampai bulatan membesar.","Angkat pitcher sedikit lalu tarik garis lurus menembus bulatan ke depan."]],
+["Tulip",`<ellipse cx="100" cy="128" rx="44" ry="22" fill="${W}"/><ellipse cx="100" cy="123" rx="32" ry="12" fill="${CR}"/><ellipse cx="100" cy="98" rx="38" ry="18" fill="${W}"/><ellipse cx="100" cy="94" rx="26" ry="9" fill="${CR}"/><ellipse cx="100" cy="72" rx="26" ry="14" fill="${W}"/><path d="M100 52 L100 150" stroke="${CR}" stroke-width="3"/>`,["Mulai sama seperti heart sampai cangkir setengah penuh.","Turunkan pitcher, tuang bulatan pertama, lalu hentikan aliran sebentar.","Tuang bulatan kedua sedikit di belakang yang pertama, dorong pelan ke depan.","Ulangi untuk bulatan ketiga (atau lebih).","Angkat pitcher dan tarik garis menembus semua lapisan."]],
+["Rosetta",ros+`<path d="M100 40 L100 158" stroke="${CR}" stroke-width="3"/>`,["Isi setengah cangkir dengan tuangan tinggi dan pelan.","Turunkan pitcher dekat permukaan di bagian depan cangkir.","Goyangkan pergelangan tangan kiri-kanan dengan ritme stabil sampai muncul zig-zag.","Sambil goyang, mundurkan pitcher pelan ke belakang cangkir.","Di ujung belakang, angkat pitcher dan tarik garis ke depan membelah daun."]]];
+let li=0;const lR=()=>{$("#laTabs").innerHTML=LA.map((l,i)=>`<button class="${i===li?"on":""}" data-i="${i}"><span>${l[0]}</span></button>`).join("");
+$("#laSvg").innerHTML=cup+LA[li][1];$("#laName").textContent=LA[li][0];$("#laSteps").innerHTML=LA[li][2].map(s=>`<li>${s}</li>`).join("")};
+$("#laTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){li=+b.dataset.i;lR()}});lR();
+
+/* ===== resep ===== */
+$("#rgrid").innerHTML=[["Espresso Tonic","#3b6b8c",["150 ml tonic water dingin","Es batu","1 shot espresso (±36 g), atau 50 ml cold brew konsentrat","Irisan jeruk nipis (opsional)"],["Isi gelas dengan es, tuang tonic.","Tuang espresso pelan-pelan di atasnya biar berlapis.","Kasih irisan jeruk. Paling enak pakai beans fruity/natural."]],
+["Es Kopi Susu Gula Aren","#a0612a",["20–25 ml sirup gula aren","120 ml susu segar dingin","2 shot espresso / 60 ml kopi moka pot","Es batu"],["Sirup aren: 100 g gula aren + 70 ml air, panaskan sampai larut, dinginkan.","Masukkan sirup, susu, lalu es ke gelas.","Tuang espresso terakhir di atas es. Aduk sebelum minum."]],
+["Pandan Latte","#2f7a4c",["20 ml sirup pandan","150 ml susu","1–2 shot espresso"],["Sirup pandan: 5 lembar daun pandan simpul + 100 g gula + 100 ml air, didihkan 10 menit, saring.","Panaskan susu dengan sirup pandan, kocok berbusa.","Tuang ke espresso. Bisa dibuat versi es."]],
+["Kopi Rempah","#9a5b2e",["15 g kopi bubuk (tubruk)","1 batang kayu manis kecil, 2 cengkih, 2 kapulaga memar","1 iris jahe bakar","Gula merah secukupnya","250 ml air mendidih"],["Rebus rempah + jahe + gula merah dengan air 3–5 menit.","Matikan api, masukkan kopi, aduk, diamkan 4 menit.","Saring. Hangat buat malam atau musim hujan."]],
+["Kopi Kelapa","#6aa0a8",["150 ml air kelapa muda dingin","50 ml cold brew konsentrat atau 2 shot espresso","Es batu, serutan kelapa muda (opsional)"],["Isi gelas dengan es dan air kelapa.","Tuang kopi di atasnya.","Rasa segar manis alami, nggak perlu gula."]],
+["Affogato","#b3202c",["1 scoop es krim vanila","1–2 shot espresso panas"],["Taruh es krim di gelas kecil.","Siram espresso panas tepat sebelum disajikan.","Makan pakai sendok selagi setengah meleleh."]]].map(r=>`<div class="rcard" style="--c:${r[1]}"><h4>${r[0]}</h4><div class="small">Bahan</div><ul>${r[2].map(x=>`<li>${x}</li>`).join("")}</ul><details><summary>Cara bikin</summary><ol>${r[3].map(x=>`<li>${x}</li>`).join("")}</ol></details></div>`).join("");
+
+/* ===== pairing ===== */
+const PA={"Fruity & cerah":["Kopi asam-buah cocok dikontraskan dengan yang manis-lemak, atau diselaraskan dengan buah.",[["Cheesecake","Kontras","Asam kopi memotong lemak keju."],["Tart buah / pai apel","Selaras","Sama-sama buah."],["Croissant mentega","Kontras","Lemak mentega bikin kopi terasa lebih manis."],["Dark chocolate 70%","Kontras","Buah ketemu kakao."]]],
+"Floral & ringan":["Kopi halus gampang ketutup rasa. Pilih camilan yang ringan.",[["Madeleine / financier","Selaras","Manis ringan, nggak menenggelamkan aroma."],["Buah segar","Selaras","Pir, melon, stroberi."],["Kue sus vla","Kontras","Lembut & creamy tanpa terlalu manis."]]],
+"Cokelat & kacang":["Paling gampang dipasangkan; selaraskan dengan manis karamel & kacang.",[["Pisang goreng","Selaras","Karamelisasi pisang + cokelat kopi."],["Martabak manis cokelat-kacang","Selaras","Juara Indonesia."],["Brownies","Selaras","Cokelat ketemu cokelat."],["Roti bakar srikaya","Kontras","Pandan-kelapa bikin kopi lebih bulat."]]],
+"Herbal & earthy":["Kopi Gayo, Toraja, Mandailing cocok dengan rempah dan gurih.",[["Lapis legit","Selaras","Rempah ketemu rempah."],["Kue cubit / serabi","Kontras","Gurih santan menyeimbangkan pahit."],["Banana bread kayu manis","Selaras","Hangat & rempah."]]],
+"Kopi susu & robusta":["Manis-pahit tegas, cocok dengan gorengan & jajanan pasar.",[["Mendoan / tahu isi","Kontras","Gurih asin vs manis kopi susu."],["Klepon","Kontras","Gula merah meledak + pandan."],["Donat gula","Selaras","Manis ketemu manis, comfort food."],["Roti maryam","Kontras","Berlemak & gurih."]]]};
+let pa="Cokelat & kacang";const paR=()=>{$("#paTabs").innerHTML=Object.keys(PA).map(k=>`<button class="${k===pa?"on":""}" data-t="${k}"><span>${k}</span></button>`).join("");
+$("#paIntro").textContent=PA[pa][0];$("#pair").innerHTML=PA[pa][1].map(p=>`<div><span class="tag2">${p[1]}</span><b>${p[0]}</b>${p[2]}</div>`).join("")};
+$("#paTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pa=b.dataset.t;paR()}});paR();
+
+/* ===== kafein ===== */
+const KF=[["Espresso single","±30 ml",63],["Kopi susu / latte (2 shot)","kedai",126],["Americano (2 shot)","kedai",126],["Kopi filter / V60","240 ml",95],["Cold brew","240 ml",150],["Kopi tubruk Robusta","1 gelas",140],["Kopi sachet / instan","1 bungkus",60],["Kopi decaf","240 ml",3],["Teh hitam","240 ml",47],["Minuman energi","250 ml",80],["Cola","330 ml",34]];
+ST.kf=ST.kf||KF.map(()=>0);
+const kR=()=>{$("#klist").innerHTML=KF.map((k,i)=>`<div class="krow"><span>${k[0]}<small>${k[1]} · ±${k[2]} mg</small></span><div class="kctl"><button data-i="${i}" data-d="-1" aria-label="Kurangi ${k[0]}">−</button><b>${ST.kf[i]}</b><button data-i="${i}" data-d="1" aria-label="Tambah ${k[0]}">+</button></div></div>`).join("");
+const t=KF.reduce((a,k,i)=>a+k[2]*ST.kf[i],0);$("#ktv").textContent=t;const p=Math.min(t/400*100,100);
+$("#kbar").style.width=p+"%";$("#kbar").style.background=t>400?"#ff6b6b":t>300?"#e2b866":"#7fd49a";
+$("#kmsg").textContent=t===0?"Belum ada. Tambah minuman di kiri.":t<=300?`Masih aman: ${Math.round(t/4)}% dari patokan 400 mg.`:t<=400?"Mendekati batas harian umum. Cukup dulu ya.":"Lewat 400 mg. Kalau deg-degan atau susah tidur, itu tanda kebanyakan."};
+$("#klist").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const i=+b.dataset.i;ST.kf[i]=Math.max(0,ST.kf[i]+ +b.dataset.d);save();kR()});
+$("#kreset").addEventListener("click",()=>{ST.kf=KF.map(()=>0);save();kR()});kR();
+
+/* ===== HPP ===== */
+const HF=[["beanKg","Harga biji roasted / kg",250000],["dose","Dosis kopi per gelas (g)",18],["milkL","Harga susu / liter",22000],["milkMl","Susu per gelas (ml)",150],["sweet","Gula aren / sirup per gelas (Rp)",1000],["pack","Cup + tutup + sedotan (Rp)",1500],["ice","Es per gelas (Rp)",500],["over","Overhead per gelas (Rp)",3000]];
+const HP={"Es kopi susu aren":{dose:18,milkMl:150,sweet:1000,ice:500},"Americano":{dose:18,milkMl:0,sweet:0,ice:500},"Latte panas":{dose:18,milkMl:200,sweet:0,ice:0},"Manual brew V60":{dose:15,milkMl:0,sweet:0,ice:0}};
+ST.h=ST.h||Object.fromEntries(HF.map(f=>[f[0],f[2]]));ST.fc=ST.fc||30;
+$("#hf").innerHTML=HF.map(f=>`<div><label for="h_${f[0]}">${f[1]}</label><input type="number" inputmode="numeric" min="0" id="h_${f[0]}" value="${ST.h[f[0]]}"></div>`).join("");
+$("#hpTabs").innerHTML=Object.keys(HP).map(k=>`<button data-t="${k}"><span>${k}</span></button>`).join("");$("#fc").value=ST.fc;
+const hR=()=>{const h=ST.h,coffee=h.beanKg/1000*h.dose,milk=h.milkL/1000*h.milkMl;
+const items=[["Kopi",coffee],["Susu",milk],["Pemanis",+h.sweet],["Kemasan",+h.pack],["Es",+h.ice],["Overhead",+h.over]];
+const tot=items.reduce((a,b)=>a+b[1],0),fc=+$("#fc").value,sell=Math.ceil(tot/(fc/100)/1000)*1000;
+$("#hpv").textContent=rp(tot);$("#hpl").innerHTML=items.filter(x=>x[1]>0).map(x=>`<div class="hl"><span>${x[0]}</span><b>${rp(x[1])}</b></div>`).join("");
+$("#fcv").textContent=fc;$("#hsell").textContent=rp(sell);$("#hgm").textContent=rp(sell-tot)+` (${Math.round((sell-tot)/sell*100)}%)`};
+$("#hf").addEventListener("input",e=>{const k=e.target.id.slice(2);ST.h[k]=Math.max(0,+e.target.value||0);save();hR()});
+$("#fc").addEventListener("input",e=>{ST.fc=+e.target.value;save();hR()});
+$("#hpTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;Object.assign(ST.h,HP[b.dataset.t]);for(const k in HP[b.dataset.t])$("#h_"+k).value=ST.h[k];save();hR()});hR();
+
+/* rebuild search index after everything rendered */
+setTimeout(build,600);
+}
+
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Kopi 101: Dari Kebun ke Cangkir
 
-Situs belajar kopi interaktif berbahasa Indonesia, satu file HTML statis.
+Situs belajar kopi interaktif berbahasa Indonesia oleh **Pakis 1919**, satu file HTML statis.
 
 **Live:** https://ilik7.github.io/kopi-101/
 

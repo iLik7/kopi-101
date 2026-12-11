@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kopi 101: Dari Kebun ke Cangkir</title>
 <meta name="claude:search" content="Situs belajar kopi interaktif berbahasa Indonesia, disusun dalam enam babak dengan daftar isi, pencarian, dan progres belajar: sejarah, mitos vs fakta, kuis selera, varietas dan peta dunia, data kopi Indonesia, rantai harga, merek dan alat, roasting, seduh, latte art, resep, pairing, kalkulator kafein dan HPP kedai. Warna tiap bab mengikuti perjalanan biji kopi, mirip buku panduan barista.">
-<meta name="description" content="Situs belajar kopi interaktif berbahasa Indonesia: sejarah, varietas, peta dunia, proses, roasting, seduh, latte art, resep, sampai kalkulator HPP kedai.">
+<meta name="description" content="Situs belajar kopi interaktif berbahasa Indonesia oleh Pakis 1919: sejarah, varietas, peta dunia, proses, roasting, seduh, latte art, resep, sampai kalkulator HPP kedai.">
 <meta property="og:title" content="Kopi 101: Dari Kebun ke Cangkir">
 <meta property="og:description" content="6 babak, 30 bab. Belajar kopi dari pohon, nama petani, sampai cangkir lu. Interaktif dan gratis.">
 <meta property="og:image" content="https://ilik7.github.io/kopi-101/og.png">
 <meta property="og:url" content="https://ilik7.github.io/kopi-101/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Pakis 1919">
 <meta name="theme-color" content="#1f4a32">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -97,7 +98,7 @@ input[type=range]{width:100%;accent-color:var(--crema);height:44px}
   <div class="prog"><i id="prog"></i></div>
   <div class="navbar"><button id="tocBtn" aria-controls="drawer">Daftar isi</button><div class="where"><span id="wPart">Kopi 101</span><b id="wCh">Mulai di sini</b></div><span id="wDone">0 paham</span></div>
 </nav>
-<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Daftar isi"><div class="dpanel"><div class="dhead"><input id="gsearch" type="search" placeholder="Cari di seluruh situs…" aria-label="Cari di seluruh situs"><button id="dClose">Tutup</button></div><div class="sres" id="sres"></div><div id="dlist"></div></div></div>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Daftar isi"><div class="dpanel"><div class="dhead"><input id="gsearch" type="search" placeholder="Cari di seluruh situs…" aria-label="Cari di seluruh situs"><button id="dClose">Tutup</button></div><div class="sres" id="sres"></div><div id="dlist"></div><div class="dpart"><a href="#sumber"><span>Sumber & catatan</span></a></div></div></div>
 
 <header class="band hero" id="top">
   <div class="wrap" style="max-width:600px;margin:0">
@@ -811,7 +812,39 @@ footer{background:var(--esp);color:#b3a28f;padding:28px max(5vw,16px);font-size:
   <div class="gl" id="gl"></div>
 </div></section>
 
-<footer><div class="wrap">Kopi 101 · Angka seduh mengacu ke panduan umum SCA; rentang ketinggian adalah kisaran umum per region dan bisa berbeda per kebun. Data lelang: Best of Panama 2024–2025.</div></footer>
+<style>
+footer{background:var(--esp);color:#cdbca8;padding:clamp(36px,5vw,64px) max(5vw,16px) 28px;font-size:14px}
+footer .fg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr);gap:32px}
+footer h3{color:#f2e4d2;font-size:22px}
+footer a{color:var(--crema)}
+footer ul{margin:0;padding-left:18px}footer li{margin:5px 0}
+.credit{margin-top:34px;padding-top:18px;border-top:1px solid #3a2518;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center}
+.credit b{font-family:"Young Serif",serif;font-weight:400;font-size:24px;color:#f2e4d2}
+@media(max-width:760px){footer .fg{grid-template-columns:1fr}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:999px;font-weight:600;z-index:99;transition:transform .3s;max-width:90vw;text-align:center}
+.toast.show{transform:translateX(-50%) translateY(0)}
+</style>
+<footer id="sumber"><div class="wrap">
+  <div class="fg">
+    <div><h3>Catatan</h3>
+      <p>Angka seduh mengacu ke panduan umum Specialty Coffee Association (SCA). Rentang ketinggian adalah kisaran umum per region dan bisa beda per kebun.</p>
+      <p>Tahun berdiri merek dan beberapa cerita asal nama minuman (Americano, Sanger, Kaldi) adalah versi populer yang beredar, bukan catatan sejarah yang pasti.</p>
+      <p>Rincian biaya di bab “Ke mana uangnya?” dan angka awal kalkulator HPP adalah ilustrasi, bukan data satu usaha. Daftar merek dan alat adalah contoh, bukan peringkat atau endorse.</p>
+      <p>Progres belajar dan isian kalkulator cuma tersimpan di browser lu sendiri.</p></div>
+    <div><h3>Sumber data</h3><ul>
+      <li>USDA Foreign Agricultural Service: <a href="https://www.fas.usda.gov/data/indonesia-coffee-annual-8">Indonesia Coffee Annual</a> & laporan semi-annual 2024–2025</li>
+      <li>Katadata Databoks (olahan data USDA & BPS): <a href="https://databoks.katadata.co.id/en/agroindustry/statistics/6861f215ec541/indonesia-enters-the-list-of-the-worlds-largest-coffee-producers-20242025">produsen kopi dunia 2024/25</a>, <a href="https://databoks.katadata.co.id/en/agroindustry/multiple/669e9045e017a/luas-tanaman-kopi-menurut-provinsi">luas tanaman kopi per provinsi</a></li>
+      <li>BPS via <a href="https://www.antaranews.com/berita/4864081/bps-ekspor-kopi-indonesia-meningkat-7633-persen-pada-2024">Antara: ekspor kopi Indonesia 2024</a></li>
+      <li>Daily Coffee News: <a href="https://dailycoffeenews.com/2026/01/06/indonesia-coffee-report-robusta-booming-as-demand-builds/">proyeksi Indonesia 2025/26</a></li>
+      <li>Best of Panama 2024–2025: <a href="https://www.gcrmag.com/best-of-panama-auction-sees-world-record-price">GCR</a>, <a href="https://perfectdailygrind.com/2025/08/roasting-at-coffee-competitions-auctions/">Perfect Daily Grind</a>, <a href="https://freshcup.com/record-breaking-panama-gesha-stirs-praise-and-criticism-at-auction/">Fresh Cup</a></li>
+      <li>Rantai nilai: <a href="https://www.soas.ac.uk/about/blogs/hidden-cost-your-ps4-coffee-explained-soas-economist">SOAS</a>, Coffee Barometer 2026, <a href="https://idhsustainabletrade.com/uploaded/2024/06/The-Grounds-for-Sharing_A-Study-of-Value-Distribution-in-the-Coffee-Industry.pdf">IDH: The Grounds for Sharing</a></li>
+      <li>Java Frinsa Estate: <a href="https://www.ipb.ac.id/?p=71201">IPB</a>, <a href="https://kompas.id/baca/english/2018/05/28/best-coffee-with-flavor-of-happiness/">Kompas</a></li>
+      <li>Varietas: katalog World Coffee Research</li>
+    </ul></div>
+  </div>
+  <div class="credit"><div><span class="small" style="color:#a8957f">Dibuat oleh</span><br><b>Pakis 1919</b></div><div>Kopi 101 · Dari kebun ke cangkir · 2026</div></div>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/jsvectormap@1.6.0/dist/jsvectormap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jsvectormap@1.6.0/dist/maps/world.js"></script>
@@ -1301,7 +1334,10 @@ let anchor=sec;const prevStyle=sec.previousElementSibling;if(prevStyle&&prevStyl
 /* end-of-chapter bars */
 CH.forEach((c,i)=>{const w=document.querySelector("#"+c[0]+" > .wrap");if(!w)return;const nx=CH[i+1];
 const e=document.createElement("div");e.className="chend";
-e.innerHTML=`<button class="done" data-id="${c[0]}">✓ Udah paham</button>${nx?`<a href="#${nx[0]}">Lanjut: ${nx[1]} →</a>`:`<a href="#mulai">Balik ke peta belajar ↑</a>`}`;w.appendChild(e)});
+e.innerHTML=`<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="done" data-id="${c[0]}">✓ Udah paham</button><button class="share" data-id="${c[0]}" style="color:inherit">Salin link bab</button></div>${nx?`<a href="#${nx[0]}">Lanjut: ${nx[1]} →</a>`:`<a href="#mulai">Balik ke peta belajar ↑</a>`}`;w.appendChild(e)});
+const toast=t=>{const el=$("#toast");el.textContent=t;el.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove("show"),2600)};
+document.addEventListener("click",e=>{const b=e.target.closest(".chend .share");if(!b)return;const url=location.origin+location.pathname+"#"+b.dataset.id,name=CH[idx[b.dataset.id]][1];
+const fb=()=>toast("Salin manual: "+url);try{navigator.clipboard.writeText(url).then(()=>toast("Link “"+name+"” disalin"),fb)}catch(err){fb()}});
 document.addEventListener("click",e=>{const b=e.target.closest(".chend .done");if(!b)return;const id=b.dataset.id;ST.done[id]=!ST.done[id];save();paint()});
 
 const paint=()=>{const n=CH.filter(c=>ST.done[c[0]]).length;$("#wDone").textContent=`${n}/${CH.length} paham`;
